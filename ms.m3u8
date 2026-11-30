@@ -1,24 +1,24 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="MixSpor", beinsports 1
-https://css.d6e3ess4e065k2.help//beyin1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="MixSpor", beinsports 1-a
 https://css.d6e3ess4e065k2.help//beyin1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="MixSpor", beinsports 1-b
+https://css.d6e3ess4e065k2.help//beyin1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="MixSpor", beinsports 1-c
+#EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
+https://andro.evrenesoglu151.click/checklist/androstreamliveexn.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="MixSpor", beinsports 1-d
+#EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
+https://andro.evrenesoglu151.click/checklist/androstreamliveexn1.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="MixSpor", beinsports 1-e
+https://andro.evrenesoglu251.click/checklist/androstreamlivebiraz1.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="MixSpor", beinsports 1-f
+https://andro.evrenesoglu251.click/checklist/androstreamlivebs1.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-1-HD.png" group-title="MixSpor", beinsports 1-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.evrenesoglu151.click/checklist/androstreamlivebiraz1.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-1-HD.png" group-title="MixSpor", beinsports 1-M2
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.evrenesoglu151.click/checklist/androstreamlivebs1.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="MixSpor", beinsports 1-a
-#EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
-https://andro.evrenesoglu151.click/checklist/androstreamliveexn.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="MixSpor", beinsports 1-b
-#EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
-https://andro.evrenesoglu151.click/checklist/androstreamliveexn1.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="MixSpor", beinsports 1-c
-https://andro.evrenesoglu251.click/checklist/androstreamlivebiraz1.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="MixSpor", beinsports 1-d
-https://andro.evrenesoglu251.click/checklist/androstreamlivebs1.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-2-HD.png" group-title="MixSpor", beinsports 2-M
 #EXTVLCOPT:http-referrer=https://mahsunsports34.xyz/
 https://andro.evrenesoglu151.click/checklist/androstreamlivebs2.m3u8
