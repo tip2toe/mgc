@@ -279,12 +279,8 @@ http://176.65.153.40:6004/play/a01j/index.m3u8
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 group-title="7/24flm",SDM SiNEMA
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="7/24flm",TELEON
-https://cdn-teleonchannels.yayin.com.tr/teleonchannels/teleonchannels/playlist.m3u8
 #EXTINF:-1 group-title="7/24flm",SiRiUS
 https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/1siriustv.m3u8
-#EXTINF:-1 group-title="7/24flm",BASKATV
-https://raw.githubusercontent.com/sahind01/kubra/refs/heads/main/streams/baskatv-kick.m3u8
 #EXTINF:-1 group-title="7/24flm",TUKUZPLAY
 https://raw.githubusercontent.com/Zankyu1w0/xorak/refs/heads/main/catcast/turkuzplay1.m3u8
 #EXTINF:-1 group-title="7/24flm",SABANTV
@@ -295,12 +291,8 @@ https://i41.ozelip.com:3269/hybrid/play.m3u8?checkedby:MyWay
 https://yayin.rizeturk.com:3777/hybrid/play.m3u8
 #EXTINF:-1 group-title="7/24flm",Resurrection
 https://raw.githubusercontent.com/seyityavuz/yavuznet/refs/heads/main/streams/resurrection-channel-tv.m3u8
-#EXTINF:-1 group-title="7/24flm",FluxTV
-https://a8.radyotelekom.com.tr:3232/stream/play.m3u8
 #EXTINF:-1 group-title="7/24flm",FIX
 https://yayin.venomlink.com/live/mystream/main_stream.m3u8
-#EXTINF:-1 group-title="7/24flm",Yansima Nostalji
-http://162.212.179.32/akamaissh101/ssh101/ymdanstv/chunks.m3u8
 #EXTINF:-1 group-title="7/24flm",AKKON TV
 https://ip.akkontv.com:3205/stream/play.m3u8
 #EXTINF:-1 group-title="7/24flm",isviçre TV
@@ -311,8 +303,6 @@ https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
 http://nrttn172.kesintisizyayin.com:29010/nrttn/nrttn/playlist.m3u8?app=supersat_token_741852
 #EXTINF:-1 group-title="7/24flm",Göpsen Tv
 https://canli.gopsentv.com:3604/stream/play.m3u8
-#EXTINF:-1 group-title="7/24flm",Deniztv
-http://162.212.179.32/akamaissh101/ssh101/denizradyotv/chunks.m3u8
 #EXTINF:-1 group-title="7/24flm",Tabii TV
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8
 #EXTINF:-1 group-title="7/24flm",DENiZ POSTASi
@@ -368,10 +358,6 @@ http://176.65.153.35:6005/play/a020/index.m3u8
 #EXTINF:-1 group-title="haber",haberturk
 https://ciner.daioncdn.net/haberturktv/haberturktv_1080p.m3u8?sid=8b65nnyxpdwm&app=c98ab0b0-50cc-495b-bb37-778e91f5ff5b&ce=2
 #EXTINF:-1 group-title="haber",haberTurk
-https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/haberturktv/haberturktv_1080p.m3u8
-#EXTINF:-1 group-title="haber",haberTurk
-http://176.65.153.35:6002/play/a01d/index.m3u8
-#EXTINF:-1 group-title="haber",haberTurk
 http://176.65.153.40:6002/play/a01b/index.m3u8
 #EXTINF:-1 group-title="haber",haberTurk
 http://176.65.153.66:6002/play/a00w/index.m3u8
@@ -409,8 +395,6 @@ https://ensonhaber-live.ercdn.net/haberglobal/haberglobal.m3u8
 http://176.65.153.35:6005/play/a023/index.m3u8
 #EXTINF:-1 group-title="haber",MK Tv
 https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist.m3u8
-#EXTINF:-1 group-title="haber",TV 24
-https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
 #EXTINF:-1 group-title="haber",Flash haber
 https://flashhaber-live.ercdn.net/flashhaber/flashhaber.m3u8
 #EXTINF:-1 group-title="haber",TBMM TV
@@ -437,30 +421,6 @@ https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk_720p.m3u8
 #EXTINF:-1 group-title="minik",Minika Go
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago_720p.m3u8
-#EXTINF:-1 group-title="minik",sihirli-annem
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/sihirli-annem.m3u8
-#EXTINF:-1 group-title="minik",Furkistv
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Furkistv.m3u8
-#EXTINF:-1 group-title="minik",Robocar
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Robocar.m3u8
-#EXTINF:-1 group-title="minik",Booba
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Booba.m3u8
-#EXTINF:-1 group-title="minik",Cartoon-nito
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Cartoon-nito.m3u8
-#EXTINF:-1 group-title="minik",Cartoon
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Cartoon.m3u8
-#EXTINF:-1 group-title="minik",Kukuli
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Kukuli.m3u8
-#EXTINF:-1 group-title="minik",Rafadan-tayfa
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Rafadan-tayfa.m3u8
-#EXTINF:-1 group-title="minik",Lolo-kids
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Lolo-kids.m3u8
-#EXTINF:-1 group-title="minik",Niloya
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Niloya.m3u8
-#EXTINF:-1 group-title="minik",Ponny
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Ponny.m3u8
-#EXTINF:-1 group-title="minik",Muhafiz
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/noutube1/Muhafiz.m3u8
 #EXTINF:-1 group-title="minik",SpaceTOON
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 #EXTINF:-1 group-title="minik",Tom ve Jerry
@@ -471,8 +431,6 @@ https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fa
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikkidspepee.m3u8
 #EXTINF:-1 group-title="minik",Kids Sarkilar
 https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikkidsarkilar.m3u8
-#EXTINF:-1 group-title="spor",TRT-Spor
-https://tv-trtspor1.medya.trt.com.tr/master_1440.m3u8
 #EXTINF:-1 group-title="spor",TRT-Spor Yildiz
 https://tv-trtspor2.medya.trt.com.tr/master_1440.m3u8
 #EXTINF:-1 group-title="spor",ASpor
@@ -483,8 +441,6 @@ http://176.65.153.66:6001/play/a01t/index.m3u8
 http://176.65.153.35:6005/play/a01u/index.m3u8
 #EXTINF:-1 group-title="spor",HT Spor
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/ht-spor/ht-spor.m3u8
-#EXTINF:-1 group-title="spor",HT Spor
-http://176.65.153.35:6002/play/a01f/index.m3u8
 #EXTINF:-1 group-title="spor",beinsport haber
 http://176.65.153.66:6003/play/a00y/index.m3u8
 #EXTINF:-1 group-title="spor",FB TV
@@ -501,14 +457,6 @@ https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
 #EXTINF:-1 group-title="yerel",Egemax TV
 http://egemaxtv.radyotelekom.com.tr:29010/egemaxtv/egemaxtv/playlist.m3u8
-#EXTINF:-1 group-title="yerel",Efsane TV
-https://raw.githubusercontent.com/k33n26/catcast/refs/heads/main/out/master/efsanetv.m3u8
-#EXTINF:-1 group-title="yerel",SGTV TV
-https://raw.githubusercontent.com/k33n26/catcast/refs/heads/main/out/master/sgtvstream.m3u8
-#EXTINF:-1 group-title="yerel",DemTV
-https://raw.githubusercontent.com/k33n26/catcast/refs/heads/main/out/master/demtvglobal.m3u8
-#EXTINF:-1 group-title="yerel",Kanal ADA
-http://ip252.ozelip.com:28008/kanalada/kanalada/sec-f5-v1-a1.m3u8
 #EXTINF:-1 group-title="yerel",Kanal Avrupa
 http://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/index.m3u8
 #EXTINF:-1 group-title="yabanci",Persiana Turkiye
@@ -573,8 +521,6 @@ https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8
 https://tv-trtmuzik.medya.trt.com.tr/master_1440.m3u8
 #EXTINF:-1 group-title="music",Powerturk TV
 https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
-#EXTINF:-1 group-title="music",NUMBER ONE TÜRK
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e187770143.smil/playlist.m3u8
 #EXTINF:-1 group-title="music",NUMBER ONE TÜRK ASK
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
 #EXTINF:-1 group-title="music",NUMBER ONE TÜRK RAP
