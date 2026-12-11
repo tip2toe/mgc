@@ -3,8 +3,6 @@
 https://rtmp.streams.ovh:1936/barazarelax/barazarelax/playlist.m3u8
 #EXTINF:-1 ,travel hd
 http://cdn10.live-tv.od.ua:8081/leonovtv/test-abr/playlist.m3u8
-#EXTINF:-1 ,relax hd
-https://raw.githubusercontent.com/Zankyu1w0/xorak/refs/heads/main/catcast/relax-tvhd.m3u8
 #EXTINF:-1 ,Dronetv 1
 https://airvuz-dronetv-1-de.tcl.wurl.tv/playlist.m3u8
 #EXTINF:-1 ,Dronetv 2
@@ -161,27 +159,5 @@ http://iptv.prosto.tv:7000/ch347/video.m3u8
 http://iptv.prosto.tv:7000/ch349/video.m3u8
 #EXTINF:-1 ,HABITAT
 http://iptv.prosto.tv:7000/ch351/video.m3u8
-#EXTINF:-1 ,village
-http://outbound-production.explore.org/stream-production-23/.m3u8
 #EXTINF:-1 ,Aqvarium1
 http://iptv.prosto.tv:7000/ch325/video.m3u8
-#EXTINF:-1 ,aqvarium2
-https://outbound-production.explore.org/stream-production-11/.m3u8
-#EXTINF:-1 ,aqvarium3
-https://outbound-production.explore.org/stream-production-16/.m3u8
-#EXTINF:-1 ,aqvarium4
-http://outbound-production.explore.org/stream-production-10/.m3u8
-#EXTINF:-1 ,aqvarium5
-http://outbound-production.explore.org/stream-production-13/.m3u8
-#EXTINF:-1 ,aqvarium6
-http://outbound-production.explore.org/stream-production-15/.m3u8
-#EXTINF:-1 ,aqvarium7
-http://outbound-production.explore.org/stream-production-18/.m3u8
-#EXTINF:-1 ,denizler1
-https://outbound-production.explore.org/stream-production-4/.m3u8
-#EXTINF:-1 ,denizler2
-https://outbound-production.explore.org/stream-production-5/.m3u8
-#EXTINF:-1 ,denizler3
-https://outbound-production.explore.org/stream-production-6/.m3u8
-#EXTINF:-1 ,denizler4
-https://outbound-production.explore.org/stream-production-7/.m3u8
