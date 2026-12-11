@@ -95,6 +95,25 @@ https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="7/24flm",SiRiUS
 https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/1siriustv.m3u8
+#EXTINF:-1 ,Sirius Planet
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/siriusplanet.m3u8
+#EXTINF:-1 ,Sirius NATURE
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/siriusnature.m3u8
+#EXTINF:-1 ,Maxyesilcam
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/fanatikyesilcam.m3u8
+#EXTINF:-1 ,SenerSEN
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/senersen.m3u8
+#EXTINF:-1 ,Kemalsunal
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/ksunal.m3u8
+#EXTINF:-1 ,Kemalsunal_2
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/kemalsunal.m3u8
+#EXTINF:-1 ,Kemalsunal_3  
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/kemalsunal2.m3u8
+#EXTINF:-1 ,Kemalsunal_4
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/kemalsunal3.m3u8
+#EXTINF:-1 ,Hababam_Sinifi
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/hababam.m3u8
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/yansimanostalji.m3u8
 #EXTINF:-1 group-title="7/24flm",SABANTV
 http://cineplus-yesilcam.supersatadmin.workers.dev/cineplusyesilcam.m3u8
 #EXTINF:-1 group-title="7/24flm",YESiLCAM TV
@@ -109,6 +128,24 @@ https://yayin.venomlink.com/live/mystream/main_stream.m3u8
 https://ip.akkontv.com:3205/stream/play.m3u8
 #EXTINF:-1 group-title="7/24flm",isviçre TV
 https://i41.ozelip.com:3269/hybrid/play.m3u8
+#EXTINF:-1 ,RAMBO
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/rambo.m3u8
+#EXTINF:-1 ,ROCKY
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/rocky.m3u8
+#EXTINF:-1 ,Jason_Statham
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/jasonstatham.m3u8
+#EXTINF:-1 ,Jackechan
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/jackiechan1.m3u8
+#EXTINF:-1 ,KVadisi
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/kurtlarvadisi.m3u8
+#EXTINF:-1 ,AVRPYakasi
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/avrupayakasi.m3u8
+#EXTINF:-1 ,Bizimkiler
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/bizimkiler2.m3u8
+#EXTINF:-1 ,Cennet-Mahallesi
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/cennetmah2.m3u8
+#EXTINF:-1 ,filmboxcocuk
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/filmboxcocuk.m3u8
 #EXTINF:-1 group-title="7/24flm",Cine-5 TV
 https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="7/24flm",Viyana TV
