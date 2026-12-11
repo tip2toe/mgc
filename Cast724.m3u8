@@ -1,1 +1,83 @@
-
+﻿#EXTM3U
+#EXTINF:-1 group-title="Catcast",Sirius Planet
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/siriusplanet.m3u8
+#EXTINF:-1 group-title="Catcast",Sirius NATURE
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/siriusnature.m3u8
+#EXTINF:-1 group-title="Catcast",Maxyesilcam
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/fanatikyesilcam.m3u8
+#EXTINF:-1 group-title="Catcast",SenerSEN
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/senersen.m3u8
+#EXTINF:-1 group-title="Catcast",Kemalsunal
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/ksunal.m3u8
+#EXTINF:-1 group-title="Catcast",Kemalsunal_2
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/kemalsunal.m3u8
+#EXTINF:-1 group-title="Catcast",Kemalsunal_3  
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/kemalsunal2.m3u8
+#EXTINF:-1 group-title="Catcast",Kemalsunal_4
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/kemalsunal3.m3u8
+#EXTINF:-1 group-title="Catcast",Hababam_Sinifi
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/hababam.m3u8
+#EXTINF:-1 group-title="Catcast",yansimanostalji
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/yansimanostalji.m3u8
+#EXTINF:-1 group-title="Catcast",ed-stafford
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/ed-stafford.m3u8
+#EXTINF:-1 group-title="Catcast",RAMBO
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/rambo.m3u8
+#EXTINF:-1 group-title="Catcast",ROCKY
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/rocky.m3u8
+#EXTINF:-1 group-title="Catcast",Jason_Statham
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/jasonstatham.m3u8
+#EXTINF:-1 group-title="Catcast",Jackechan
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/jackiechan1.m3u8
+#EXTINF:-1 group-title="Catcast",SDM SiNEMA
+https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Catcast",SiRiUS
+https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/1siriustv.m3u8
+#EXTINF:-1 group-title="Catcast",SABANTV
+http://cineplus-yesilcam.supersatadmin.workers.dev/cineplusyesilcam.m3u8
+#EXTINF:-1 group-title="Catcast",YESiLCAM TV
+https://i41.ozelip.com:3269/hybrid/play.m3u8?checkedby:MyWay
+#EXTINF:-1 group-title="Catcast",RiZETURK
+https://yayin.rizeturk.com:3777/hybrid/play.m3u8
+#EXTINF:-1 group-title="Catcast",Resurrection
+https://raw.githubusercontent.com/seyityavuz/yavuznet/refs/heads/main/streams/resurrection-channel-tv.m3u8
+#EXTINF:-1 group-title="Catcast",FIX
+https://yayin.venomlink.com/live/mystream/main_stream.m3u8
+#EXTINF:-1 group-title="Catcast",AKKON TV
+https://ip.akkontv.com:3205/stream/play.m3u8
+#EXTINF:-1 group-title="Catcast",isviçre TV
+https://i41.ozelip.com:3269/hybrid/play.m3u8
+#EXTINF:-1 group-title="Catcast",Cine-5 TV
+https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Catcast",Viyana TV
+http://nrttn172.kesintisizyayin.com:29010/nrttn/nrttn/playlist.m3u8?app=supersat_token_741852
+#EXTINF:-1 group-title="Catcast",Göpsen Tv
+https://canli.gopsentv.com:3604/stream/play.m3u8
+#EXTINF:-1 group-title="Catcast",Tabii TV
+https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8
+#EXTINF:-1 group-title="Catcast",DENiZ POSTASi
+https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
+#EXTINF:-1 group-title="Catcast",TiVi6
+https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
+#EXTINF:-1 group-title="Catcast",TVB
+https://ip44.radyotelekomtv.com:3958/stream/play.m3u8?checkedby:MyWay
+#EXTINF:-1 group-title="Catcast",DiZiTV
+https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0.m3u8
+#EXTINF:-1 group-title="Catcast",LiFE TV
+https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8?checkedby:MyWay
+#EXTINF:-1 group-title="Catcast",CiNE1
+https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8?checkedby:MyWay
+#EXTINF:-1 group-title="Catcast",FilmScreen international
+https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
+#EXTINF:-1 group-title="Catcast",Bi Kanal
+https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
+#EXTINF:-1 group-title="Catcast",KVadisi
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/kurtlarvadisi.m3u8
+#EXTINF:-1 group-title="Catcast",AVRPYakasi
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/avrupayakasi.m3u8
+#EXTINF:-1 group-title="Catcast",Bizimkiler
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/bizimkiler2.m3u8
+#EXTINF:-1 group-title="Catcast",Cennet-Mahallesi
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/cennetmah2.m3u8
+#EXTINF:-1 group-title="Catcast",filmboxcocuk
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/filmboxcocuk.m3u8
