@@ -13,36 +13,46 @@ https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/siriusna
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/fanatikyesilcam.m3u8
 #EXTINF:-1 group-title="Catcast",SenerSEN
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/senersen.m3u8
-#EXTINF:-1 group-title="Catcast",Kemalsunal
-https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/ksunal.m3u8
-#EXTINF:-1 group-title="Catcast",Kemalsunal_2
+#EXTINF:-1 group-title="Catcast",Kemalsunal_1
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/kemalsunal.m3u8
-#EXTINF:-1 group-title="Catcast",Kemalsunal_3  
+#EXTINF:-1 group-title="Catcast",Kemalsunal_2  
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/kemalsunal2.m3u8
-#EXTINF:-1 group-title="Catcast",Kemalsunal_4
+#EXTINF:-1 group-title="Catcast",Kemalsunal_3
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/kemalsunal3.m3u8
 #EXTINF:-1 group-title="Catcast",Hababam_Sinifi
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/hababam.m3u8
+#EXTINF:-1 group-title="Catcast",Saban Tv1
+https://yt1-m3u8-redirect.onrender.com/sunarproje/sabantv.m3u8
+#EXTINF:-1 group-title="Catcast",Saban Tv2
+https://yt1-m3u8-redirect.onrender.com/sunarproje/sabantv2.m3u8
+#EXTINF:-1 group-title="Catcast",Saban Tv3
+http://cineplus-yesilcam.supersatadmin.workers.dev/cineplusyesilcam.m3u8
+#EXTINF:-1 group-title="Catcast",YESiLCAM TV
+https://i41.ozelip.com:3269/hybrid/play.m3u8?checkedby:MyWay
+#EXTINF:-1 group-title="Catcast",Arzu Film
+https://yt1-m3u8-redirect.onrender.com/sunarproje/arzufilm.m3u8
+#EXTINF:-1 group-title="Catcast",Gülsah Film
+https://yt1-m3u8-redirect.onrender.com/sunarproje/gulsahfilm.m3u8
 #EXTINF:-1 group-title="Catcast",yansimanostalji
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/yansimanostalji.m3u8
+#EXTINF:-1 group-title="Catcast",Güldür Güldür
+https://yt1-m3u8-redirect.onrender.com/sunarproje/guldur-guldur.m3u8
+#EXTINF:-1 group-title="Catcast",Tasacak Bu Deniz
+https://yt1-m3u8-redirect.onrender.com/sunarproje/tasacak-bu-deniz.m3u8
+#EXTINF:-1 group-title="Catcast",Jason_Statham
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/jasonstatham.m3u8
 #EXTINF:-1 group-title="Catcast",ed-stafford
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/ed-stafford.m3u8
 #EXTINF:-1 group-title="Catcast",RAMBO
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/rambo.m3u8
 #EXTINF:-1 group-title="Catcast",ROCKY
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/rocky.m3u8
-#EXTINF:-1 group-title="Catcast",Jason_Statham
-https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/jasonstatham.m3u8
 #EXTINF:-1 group-title="Catcast",Jackechan
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/jackiechan1.m3u8
 #EXTINF:-1 group-title="Catcast",SDM SiNEMA
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Catcast",SiRiUS
 https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/1siriustv.m3u8
-#EXTINF:-1 group-title="Catcast",SABANTV
-http://cineplus-yesilcam.supersatadmin.workers.dev/cineplusyesilcam.m3u8
-#EXTINF:-1 group-title="Catcast",YESiLCAM TV
-https://i41.ozelip.com:3269/hybrid/play.m3u8?checkedby:MyWay
 #EXTINF:-1 group-title="Catcast",RiZETURK
 https://yayin.rizeturk.com:3777/hybrid/play.m3u8
 #EXTINF:-1 group-title="Catcast",Resurrection
@@ -77,8 +87,20 @@ https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8?
 https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
 #EXTINF:-1 group-title="Catcast",Bi Kanal
 https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
+#EXTINF:-1 group-title="Catcast",Eskiya Dünyaya Hükümdar Olmaz
+https://yt1-m3u8-redirect.onrender.com/sunarproje/eskiya-dunyaya-hukumdar-olmaz.m3u8
+#EXTINF:-1 group-title="Catcast",Sifir Bir
+https://yt1-m3u8-redirect.onrender.com/sunarproje/sifirbir.m3u8
 #EXTINF:-1 group-title="Catcast",KVadisi
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/kurtlarvadisi.m3u8
+#EXTINF:-1 group-title="Catcast",Mehmed: Fetihler Sultani
+https://yt1-m3u8-redirect.onrender.com/sunarproje/mehmed-fetihler-sultani.m3u8
+#EXTINF:-1 group-title="Catcast",Çukur
+https://yt1-m3u8-redirect.onrender.com/sunarproje/cukur.m3u8
+#EXTINF:-1 group-title="Catcast",Alti Üstü Istanbul
+https://yt1-m3u8-redirect.onrender.com/sunarproje/alti-ustu-istanbul.m3u8
+#EXTINF:-1 group-title="Catcast",Seksenler
+https://yt1-m3u8-redirect.onrender.com/sunarproje/seksenler.m3u8
 #EXTINF:-1 group-title="Catcast",AVRPYakasi
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/avrupayakasi.m3u8
 #EXTINF:-1 group-title="Catcast",Bizimkiler
@@ -95,10 +117,6 @@ https://yt1-m3u8-redirect.onrender.com/sunarproje/yaprak-dokumu.m3u8
 https://yt1-m3u8-redirect.onrender.com/sunarproje/kuzey-guney.m3u8
 #EXTINF:-1 group-title="Catcast",Kardes Payi
 https://yt1-m3u8-redirect.onrender.com/sunarproje/kardes-payi.m3u8
-#EXTINF:-1 group-title="Catcast",Çukur
-https://yt1-m3u8-redirect.onrender.com/sunarproje/cukur.m3u8
-#EXTINF:-1 group-title="Catcast",Eskiya Dünyaya Hükümdar Olmaz
-https://yt1-m3u8-redirect.onrender.com/sunarproje/eskiya-dunyaya-hukumdar-olmaz.m3u8
 #EXTINF:-1 group-title="Catcast",Emret Komutanim
 https://yt1-m3u8-redirect.onrender.com/sunarproje/emret-komutanim.m3u8
 #EXTINF:-1 group-title="Catcast",Ask-i Memnu
@@ -113,14 +131,10 @@ https://yt1-m3u8-redirect.onrender.com/sunarproje/leyla-ile-mecnun.m3u8
 https://yt1-m3u8-redirect.onrender.com/sunarproje/yasak-elma.m3u8
 #EXTINF:-1 group-title="Catcast",Sihirli Annem
 https://yt1-m3u8-redirect.onrender.com/sunarproje/sihirli-annem.m3u8
-#EXTINF:-1 group-title="Catcast",Seksenler
-https://yt1-m3u8-redirect.onrender.com/sunarproje/seksenler.m3u8
 #EXTINF:-1 group-title="Catcast",Söz
 https://yt1-m3u8-redirect.onrender.com/sunarproje/soz.m3u8
 #EXTINF:-1 group-title="Catcast",Yedi Numara
 https://yt1-m3u8-redirect.onrender.com/sunarproje/yedi-numara.m3u8
-#EXTINF:-1 group-title="Catcast",Alti Üstü Istanbul
-https://yt1-m3u8-redirect.onrender.com/sunarproje/alti-ustu-istanbul.m3u8
 #EXTINF:-1 group-title="Catcast",Avrupa Yakasi
 https://yt1-m3u8-redirect.onrender.com/sunarproje/avrupa-yakasi.m3u8
 #EXTINF:-1 group-title="Catcast",Ask Yeniden
@@ -135,8 +149,6 @@ https://yt1-m3u8-redirect.onrender.com/sunarproje/alemin-kirali.m3u8
 https://yt1-m3u8-redirect.onrender.com/sunarproje/savasci.m3u8
 #EXTINF:-1 group-title="Catcast",Çiçek Taksi
 https://yt1-m3u8-redirect.onrender.com/sunarproje/cicek-taksi.m3u8
-#EXTINF:-1 group-title="Catcast",Tasacak Bu Deniz
-https://yt1-m3u8-redirect.onrender.com/sunarproje/tasacak-bu-deniz.m3u8
 #EXTINF:-1 group-title="Catcast",Türk Mali
 https://yt1-m3u8-redirect.onrender.com/sunarproje/turk-mali.m3u8
 #EXTINF:-1 group-title="Catcast",Sakarya Firat
@@ -163,33 +175,15 @@ https://yt1-m3u8-redirect.onrender.com/sunarproje/yuksek-sosyete.m3u8
 https://yt1-m3u8-redirect.onrender.com/sunarproje/hudutsuz-sevda.m3u8
 #EXTINF:-1 group-title="Catcast",Sevkat Yerimdar
 https://yt1-m3u8-redirect.onrender.com/sunarproje/sevkat-yerimdar.m3u8
-#EXTINF:-1 group-title="Catcast",Mehmed: Fetihler Sultani
-https://yt1-m3u8-redirect.onrender.com/sunarproje/mehmed-fetihler-sultani.m3u8
 #EXTINF:-1 group-title="Catcast",Sokagin Çocuklari
 https://yt1-m3u8-redirect.onrender.com/sunarproje/sokagin-cocuklari.m3u8
 #EXTINF:-1 group-title="Catcast",Aile
 https://yt1-m3u8-redirect.onrender.com/sunarproje/aile.m3u8
 #EXTINF:-1 group-title="Catcast",Cennet Mahallesi
 https://yt1-m3u8-redirect.onrender.com/sunarproje/cennet-mahallesi.m3u8
-#EXTINF:-1 group-title="Catcast",Güldür Güldür
-https://yt1-m3u8-redirect.onrender.com/sunarproje/guldur-guldur.m3u8
-#EXTINF:-1 group-title="Catcast",Doktorlar
-https://yt1-m3u8-redirect.onrender.com/sunarproje/doktorlar.m3u8
-#EXTINF:-1 group-title="Catcast",Tolgshow
-https://yt1-m3u8-redirect.onrender.com/sunarproje/tolgshow.m3u8
 #EXTINF:-1 group-title="Catcast",Kizilcik Serbeti
 https://yt1-m3u8-redirect.onrender.com/sunarproje/kizilcil-serbeti.m3u8
-#EXTINF:-1 group-title="Catcast",Sifir Bir
-https://yt1-m3u8-redirect.onrender.com/sunarproje/sifirbir.m3u8
 #EXTINF:-1 group-title="Catcast",Kanal D Arsiv
 https://yt1-m3u8-redirect.onrender.com/sunarproje/kanald-arsiv.m3u8
-#EXTINF:-1 group-title="Catcast",Saban Tv
-https://yt1-m3u8-redirect.onrender.com/sunarproje/sabantv.m3u8
-#EXTINF:-1 group-title="Catcast",Saban Tv 2
-https://yt1-m3u8-redirect.onrender.com/sunarproje/sabantv2.m3u8
-#EXTINF:-1 group-title="Catcast",Arzu Film
-https://yt1-m3u8-redirect.onrender.com/sunarproje/arzufilm.m3u8
-#EXTINF:-1 group-title="Catcast",Gülsah Film
-https://yt1-m3u8-redirect.onrender.com/sunarproje/gulsahfilm.m3u8
 #EXTINF:-1 group-title="Catcast",Zengin Kiz Fakir Oglan
 https://yt1-m3u8-redirect.onrender.com/sunarproje/zenginkiz.m3u8
