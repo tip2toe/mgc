@@ -1,6 +1,18 @@
-#EXTM3U
+﻿#EXTM3U
 #EXTINF:-1 group-title="ulusal",TRT1
 http://176.65.153.35:6001/play/a01z/index.m3u8
+#EXTINF:-1 group-title="ulusal"tvg-id="TRT1 HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/trt4k.png",TRT1
+https://b.xaomi.workers.dev/trt4k
+#EXTINF:-1 group-title="ulusal"tvg-id="TRT1 HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/trt1.png",TRT1
+https://b.xaomi.workers.dev/trt1
+#EXTINF:-1 group-title="ulusal",Now TV
+http://176.65.153.40:6002/play/a01p/index.m3u8
+#EXTINF:-1 group-title="ulusal",Now TV
+http://176.65.153.35:6002/play/a016/index.m3u8
+#EXTINF:-1 group-title="ulusal"tvg-id="NOW.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/now.png",NOW
+https://b.xaomi.workers.dev/now
+#EXTINF:-1 group-title="ulusal"tvg-id="KANAL D HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/kanald.png",KANAL D
+https://b.xaomi.workers.dev/kanald
 #EXTINF:-1 group-title="ulusal",Kanal D
 http://176.65.153.35:6002/play/a01h/index.m3u8
 #EXTINF:-1 group-title="ulusal",Kanal D
@@ -9,56 +21,72 @@ http://176.65.153.40:6002/play/a011/index.m3u8
 http://176.65.153.66:6002/play/a00z/index.m3u8
 #EXTINF:-1 group-title="ulusal",Kanal D
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
-#EXTINF:-1 group-title="ulusal",Show TV
-http://176.65.153.40:6002/play/a01a/index.m3u8
 #EXTINF:-1 group-title="ulusal",Star TV
 https://dogus.daioncdn.net/startv/startv.m3u8?app=startv_web
 #EXTINF:-1 group-title="ulusal",Star TV
 http://176.65.153.66:6001/play/a01u/index.m3u8
+#EXTINF:-1 group-title="ulusal"tvg-id="STAR TV HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/startv.png",STAR TV
+https://b.xaomi.workers.dev/startv
 #EXTINF:-1 group-title="ulusal",Star TV
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
+#EXTINF:-1 group-title="ulusal",Show TV
+http://176.65.153.40:6002/play/a01a/index.m3u8
+#EXTINF:-1 group-title="ulusal"tvg-id="SHOW TV HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/showtv.png",SHOW TV
+https://b.xaomi.workers.dev/showtv
 #EXTINF:-1 group-title="ulusal",atvhd
 http://176.65.153.66:6001/play/a01r/index.m3u8
 #EXTINF:-1 group-title="ulusal",atvhd
 http://176.65.153.35:6005/play/a01s/index.m3u8
-#EXTINF:-1 group-title="ulusal",Now TV
-http://176.65.153.40:6002/play/a01p/index.m3u8
-#EXTINF:-1 group-title="ulusal",Now TV
-http://176.65.153.35:6002/play/a016/index.m3u8
+#EXTINF:-1 group-title="ulusal"tvg-id="ATV HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/atv.png",ATV
+https://b.xaomi.workers.dev/atv
+#EXTINF:-1 group-title="ulusal"tvg-id="ATV HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/atv.png",ATV (Yedek 1)
+https://b.xaomi.workers.dev/atvyedek1
+#EXTINF:-1 group-title="ulusal"tvg-id="ATV HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/atv.png",ATV (Yedek 2)
+https://b.xaomi.workers.dev/atvyedek2
 #EXTINF:-1 group-title="ulusal",tv8
 http://176.65.153.40:6003/play/a01q/index.m3u8
+#EXTINF:-1 group-title="ulusal"tvg-id="TV8 HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/tv8.png",TV8
+https://b.xaomi.workers.dev/tv8
 #EXTINF:-1 group-title="ulusal",Beyaz TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
 #EXTINF:-1 group-title="ulusal",Beyaz TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
 #EXTINF:-1 group-title="ulusal",Beyaz TV
 http://176.65.153.49:6004/play/a005/index.m3u8
+#EXTINF:-1 group-title="ulusal"tvg-id="BEYAZ TV HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beyaztv.png",BEYAZ TV
+https://b.xaomi.workers.dev/beyaztv
 #EXTINF:-1 group-title="ulusal",Kanal 7
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
 #EXTINF:-1 group-title="ulusal",8.5
 https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk.m3u8
 #EXTINF:-1 group-title="ulusal",8.5
 http://176.65.153.40:6003/play/a01r/index.m3u8
+#EXTINF:-1 group-title="ulusal"tvg-id="TV8,5 HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/tv85.png",TV8.5
+https://b.xaomi.workers.dev/tv8bucuk
 #EXTINF:-1 group-title="ulusal",TRT TURK
 https://tv-trtturk.medya.trt.com.tr/master_1440.m3u8
-#EXTINF:-1 group-title="ulusal",TV2
-http://176.65.153.35:6002/play/a01i/index.m3u8
+#EXTINF:-1 group-title="ulusal"tvg-id="TEVE2 HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/tv2.png",TEVE2
+https://b.xaomi.workers.dev/teve2
 #EXTINF:-1 group-title="ulusal",TV2
 http://176.65.153.40:6002/play/a012/index.m3u8
 #EXTINF:-1 group-title="ulusal",TV2
 http://176.65.153.66:6002/play/a011/index.m3u8
+#EXTINF:-1 group-title="ulusal",TV2
+http://176.65.153.35:6002/play/a01i/index.m3u8
 #EXTINF:-1 group-title="ulusal",a2
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
-#EXTINF:-1 group-title="ulusal",a2
-http://176.65.153.35:6005/play/a01w/index.m3u8
 #EXTINF:-1 group-title="ulusal",360 TV
 http://176.65.153.35:6002/play/a01b/index.m3u8
 #EXTINF:-1 group-title="ulusal",360 TV
 http://176.65.153.40:6002/play/a01m/index.m3u8
+#EXTINF:-1 group-title="ulusal"tvg-id="360 HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/360tv.png",360 TV
+https://b.xaomi.workers.dev/360tv
 #EXTINF:-1 group-title="ulusal",TV4
 http://176.65.153.35:6002/play/a01c/index.m3u8
 #EXTINF:-1 group-title="ulusal",TV4
 http://176.65.153.40:6002/play/a01n/index.m3u8
+#EXTINF:-1 group-title="ulusal"tvg-id="TV 4.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/tv4.png",TV 4
+https://b.xaomi.workers.dev/tv4
 #EXTINF:-1 group-title="ulusal",ekoltv
 http://176.65.153.40:6002/play/a01g/index.m3u8
 #EXTINF:-1 group-title="ulusal",ekoltv
@@ -71,10 +99,12 @@ http://176.65.153.40:6002/play/a01e/index.m3u8
 http://176.65.153.66:6001/play/a01v/index.m3u8
 #EXTINF:-1 group-title="ulusal",TLC HD
 http://176.65.153.49:6004/play/a003/index.m3u8
+#EXTINF:-1 group-title="ulusal"tvg-id="TLC.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/tlc.png",TLC
+https://b.xaomi.workers.dev/tlc
 #EXTINF:-1 group-title="ulusal",DMAX HD
 http://176.65.153.49:6004/play/a004/index.m3u8
-#EXTINF:-1 group-title="ulusal",TRT-2
-https://tv-trt2.medya.trt.com.tr/master_1440.m3u8
+#EXTINF:-1 group-title="ulusal"tvg-id="DMAX HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/dmax.png",DMAX
+https://b.xaomi.workers.dev/dmax
 #EXTINF:-1 group-title="ulusal",eurostar
 http://176.65.153.35:6003/play/a01b/index.m3u8
 #EXTINF:-1 group-title="ulusal",eurostar
@@ -95,24 +125,21 @@ https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="7/24flm",SiRiUS
 https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/1siriustv.m3u8
-#EXTINF:-1 ,Sirius Planet
-https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/siriusplanet.m3u8
-#EXTINF:-1 ,Sirius NATURE
-https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/siriusnature.m3u8
-#EXTINF:-1 ,Maxyesilcam
+#EXTINF:-1 group-title="7/24flm"Maxyesilcam
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/fanatikyesilcam.m3u8
-#EXTINF:-1 ,SenerSEN
+#EXTINF:-1 group-title="7/24flm"SenerSEN
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/senersen.m3u8
-#EXTINF:-1 ,Kemalsunal
+#EXTINF:-1 group-title="7/24flm"Kemalsunal
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/ksunal.m3u8
-#EXTINF:-1 ,Kemalsunal_2
+#EXTINF:-1 group-title="7/24flm"Kemalsunal_2
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/kemalsunal.m3u8
-#EXTINF:-1 ,Kemalsunal_3  
+#EXTINF:-1 group-title="7/24flm"Kemalsunal_3
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/kemalsunal2.m3u8
-#EXTINF:-1 ,Kemalsunal_4
+#EXTINF:-1 group-title="7/24flm"Kemalsunal_4
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/kemalsunal3.m3u8
-#EXTINF:-1 ,Hababam_Sinifi
+#EXTINF:-1 group-title="7/24flm"Hababam_Sinifi
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/hababam.m3u8
+#EXTINF:-1 group-title="7/24flm"yansimanostalji
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/yansimanostalji.m3u8
 #EXTINF:-1 group-title="7/24flm",SABANTV
 http://cineplus-yesilcam.supersatadmin.workers.dev/cineplusyesilcam.m3u8
@@ -128,23 +155,23 @@ https://yayin.venomlink.com/live/mystream/main_stream.m3u8
 https://ip.akkontv.com:3205/stream/play.m3u8
 #EXTINF:-1 group-title="7/24flm",isviçre TV
 https://i41.ozelip.com:3269/hybrid/play.m3u8
-#EXTINF:-1 ,RAMBO
+#EXTINF:-1 group-title="7/24flm",RAMBO
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/rambo.m3u8
-#EXTINF:-1 ,ROCKY
+#EXTINF:-1 group-title="7/24flm",ROCKY
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/rocky.m3u8
-#EXTINF:-1 ,Jason_Statham
+#EXTINF:-1 group-title="7/24flm",Jason_Statham
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/jasonstatham.m3u8
-#EXTINF:-1 ,Jackechan
+#EXTINF:-1 group-title="7/24flm",Jackechan
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/jackiechan1.m3u8
-#EXTINF:-1 ,KVadisi
+#EXTINF:-1 group-title="7/24flm",KVadisi
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/kurtlarvadisi.m3u8
-#EXTINF:-1 ,AVRPYakasi
+#EXTINF:-1 group-title="7/24flm",AVRPYakasi
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/avrupayakasi.m3u8
-#EXTINF:-1 ,Bizimkiler
+#EXTINF:-1 group-title="7/24flm",Bizimkiler
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/bizimkiler2.m3u8
-#EXTINF:-1 ,Cennet-Mahallesi
+#EXTINF:-1 group-title="7/24flm",Cennet-Mahallesi
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/cennetmah2.m3u8
-#EXTINF:-1 ,filmboxcocuk
+#EXTINF:-1 group-title="7/24flm",filmboxcocuk
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/filmboxcocuk.m3u8
 #EXTINF:-1 group-title="7/24flm",Cine-5 TV
 https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
@@ -172,6 +199,10 @@ https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/m
 https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
 #EXTINF:-1 group-title="belgesel",TRT-belgesel
 http://176.65.153.35:6001/play/a021/index.m3u8
+#EXTINF:-1 group-title="belgesel",Sirius Planet
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/siriusplanet.m3u8
+#EXTINF:-1 group-title="belgesel",Sirius NATURE
+https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/siriusnature.m3u8
 #EXTINF:-1 group-title="belgesel",Wild Earth
 https://wildearth-plex.amagi.tv/masterR1080p.m3u8
 #EXTINF:-1 group-title="belgesel",Naturetime1 TURK
@@ -198,6 +229,8 @@ https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 https://outsidetv-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="belgesel",DocuBox
 https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
+#EXTINF:-1 group-title="haber"tvg-id="CNN TÜRK HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/cnnturk.png",CNN TURK
+https://b.xaomi.workers.dev/cnnturk
 #EXTINF:-1 group-title="haber",haberturk
 https://ciner.daioncdn.net/haberturktv/haberturktv_1080p.m3u8?sid=8b65nnyxpdwm&app=c98ab0b0-50cc-495b-bb37-778e91f5ff5b&ce=2
 #EXTINF:-1 group-title="haber",haberTurk
@@ -226,8 +259,6 @@ http://176.65.153.40:6004/play/a01i/index.m3u8
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
 #EXTINF:-1 group-title="haber",A haber
 http://176.65.153.66:6001/play/a01s/index.m3u8
-#EXTINF:-1 group-title="haber",A haber
-http://176.65.153.35:6005/play/a01t/index.m3u8
 #EXTINF:-1 group-title="haber",Ulke TV
 https://livetv.radyotvonline.net/kanal7live/ulketv/chunklist.m3u8
 #EXTINF:-1 group-title="haber",haber Global
@@ -262,22 +293,76 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk_72
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago_720p.m3u8
 #EXTINF:-1 group-title="minik",SpaceTOON
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
-#EXTINF:-1 group-title="minik",Tom ve Jerry
-https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikkidstomjerry.m3u8
-#EXTINF:-1 group-title="minik",Kids Caillou
-https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikkidscaillou.m3u8
-#EXTINF:-1 group-title="minik",Kids Pepee
-https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikkidspepee.m3u8
-#EXTINF:-1 group-title="minik",Kids Sarkilar
-https://raw.githubusercontent.com/kadirsener1/catcast/refs/heads/main/catcast/fanatikkidsarkilar.m3u8
+#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports1.png",beIN Sports 1
+https://b.xaomi.workers.dev/beinsports1
+#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports1.png",beIN Sports 1
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-1.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 1" group-title="spor",beIN Sports 1
+#EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
+https://ds.s4r1tss9e06500.help//beyin1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 2" group-title="spor",beIN Sports 2
+#EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
+https://ds.s4r1tss9e06500.help//b2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports2.png",beIN Sports 2
+https://b.xaomi.workers.dev/beinsports2
+#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports2.png",beIN Sports 2
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-2.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 3" group-title="spor",beIN Sports 3
+#EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
+https://ds.s4r1tss9e06500.help//b3/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports3.png",beIN Sports 3
+https://b.xaomi.workers.dev/beinsports3
+#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports3.png",beIN Sports 3
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-3.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 4" group-title="spor",beIN Sports 4
+#EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
+https://ds.s4r1tss9e06500.help//b4/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports4.png",beIN Sports 4
+https://b.xaomi.workers.dev/beinsports4
+#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports4.png",beIN Sports 4
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-4.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 5" group-title="spor",beIN Sports 5
+#EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
+https://ds.s4r1tss9e06500.help//b5/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports5.png",beIN Sports 5
+https://b.xaomi.workers.dev/beinsports5
+#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports5.png",beIN Sports 5
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-5.m3u8
+#EXTINF:-1 tvg-name="beIN Sports Max 1" group-title="spor",beIN Sports Max 1
+#EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
+https://ds.s4r1tss9e06500.help//bm1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsportsmax1.png",beIN Sports Max 1
+https://b.xaomi.workers.dev/beinsportsmax
+#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsportsmax1.png",beIN Sports Max 1
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-max-1.m3u8
+#EXTINF:-1 tvg-name="beIN Sports Max 2" group-title="spor",beIN Sports Max 2
+#EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
+https://ds.s4r1tss9e06500.help//bm2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsportsmax2.png",beIN Sports Max 2
+https://b.xaomi.workers.dev/beinsportsmax2
+#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsportsmax2.png",beIN Sports Max 2
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-max-2.m3u8
+#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/ssport1.png",Ssport1
+#EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
+https://ds.s4r1tss9e06500.help//ss/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/ssport1.png",Ssport1
+https://b.xaomi.workers.dev/ssport
+#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/ssport1.png",Ssport1
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/s-sport.m3u8
+#EXTINF:-1 tvg-name="S Sport 2" group-title="spor",Ssport2
+#EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
+https://ds.s4r1tss9e06500.help//ss2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/ssport2.png",Ssport2
+https://b.xaomi.workers.dev/ssport2
+#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/ssport2.png",Ssport2
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/s-sport-2.m3u8
+#EXTINF:-1 tvg-name="A Spor" group-title="spor",A Spor
+#EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
+https://ds.s4r1tss9e06500.help//aspor/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="spor",TRT-Spor Yildiz
 https://tv-trtspor2.medya.trt.com.tr/master_1440.m3u8
 #EXTINF:-1 group-title="spor",ASpor
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-#EXTINF:-1 group-title="spor",ASpor
 http://176.65.153.66:6001/play/a01t/index.m3u8
-#EXTINF:-1 group-title="spor",ASpor
-http://176.65.153.35:6005/play/a01u/index.m3u8
 #EXTINF:-1 group-title="spor",HT Spor
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/ht-spor/ht-spor.m3u8
 #EXTINF:-1 group-title="spor",beinsport haber
@@ -290,12 +375,32 @@ https://edge1.socialsmart.tv/metropoltv/smil/metropoltv/bant1/chunks.m3u8
 http://canli.tvden.com.tr/hls/live.m3u8
 #EXTINF:-1 group-title="yerel",MUGLA TÜRK TV
 https://edge1.socialsmart.tv/muglaturk/bant1/chunks.m3u8
-#EXTINF:-1 group-title="yerel",FORTUNA TV
-https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8
 #EXTINF:-1 group-title="yerel",AS TV
 https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
 #EXTINF:-1 group-title="yerel",Kanal Avrupa
 http://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/index.m3u8
+#EXTINF:-1 group-title="4K-UHD",Love_Nature_4K UHD
+https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8
+#EXTINF:-1 group-title="4K-UHD",Home 4K UHD
+http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8
+#EXTINF:-1 group-title="4K-UHD",Bein Sports 4K UHD
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_4k_hdr/index.m3u8
+#EXTINF:-1 group-title="4K-UHD",CANAL+ 4K UHD 
+http://edge01.cdn.omxx.net:80/live/fr/fr/unit/canal_4k_ultra/index.m3u8
+#EXTINF:-1 group-title="Azerbaycan TV",AzTV HD
+https://str2.yodacdn.net/azertv/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Azerbaycan TV",Medeniyyet TV
+https://str2.yodacdn.net/medeniyyettele/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Azerbaycan TV",ATV Azerbaijan HD
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+#EXTINF:-1 group-title="Azerbaycan TV",Az Star TV
+https://live.livestreamtv.ca/azstar/amlst:azstar/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Azerbaycan TV",Baku TV HD
+https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
+#EXTINF:-1 group-title="Azerbaycan TV",Apa TV
+http://stream.apa.tv/apastream/video1_stream.m3u8
+#EXTINF:-1 group-title="Azerbaycan TV",Show Plus az
+https://rtmp.showplus.tv/hls/myshow.m3u8
 #EXTINF:-1 group-title="yabanci",Persiana Turkiye
 https://turkhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 group-title="yabanci",Persiana Cinema
@@ -544,16 +649,6 @@ https://live.powerapp.com.tr/powerdeep/abr/powerdeep/256/chunks.m3u8
 https://live.radyofenomen.com/istanbulfm/128/chunks.m3u8
 #EXTINF:-1 group-title="webradio",DamarTürk FM
 https://live.radyositesihazir.com/7000/stream
-#EXTINF:-1 group-title="webradio",Süper FM
-https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_SC?/;
-#EXTINF:-1 group-title="webradio",Radyo Efkar
-https://playerservices.streamtheworld.com/api/livestream-redirect/EFKAR128AAC.aac
-#EXTINF:-1 group-title="webradio",SlowTürk
-https://radyo.duhnet.tv/ak_dtvh_slowturk
-#EXTINF:-1 group-title="webradio",Radyo Sampiyon Bursa
-https://radyo.yayin.com.tr:4106/;
-#EXTINF:-1 group-title="webradio",Dostlar FM Denizli
-https://radyo.yayin.com.tr:5114/;
 #EXTINF:-1 group-title="webradio",Radyo Hazar Elazig
 https://radyo.yayin.com.tr:8286/;
 #EXTINF:-1 group-title="webradio",Radyo Deva Adana
@@ -572,8 +667,6 @@ https://rd-trtnagme.medya.trt.com.tr/master_128.m3u8
 https://rd-trtturku.medya.trt.com.tr/master_128.m3u8
 #EXTINF:-1 group-title="webradio",Star Arti FM
 https://ritim.80.yayin.com.tr/;stream.mp3
-#EXTINF:-1 group-title="webradio",balkanradio.com
-https://samcloud.spacial.com/api/listen?sid=99064&m=sc&rid=175019&t=ssl
 #EXTINF:-1 group-title="webradio",Radyo Mavi Gebze
 https://sslyayin.netyayin.net/8070/stream
 #EXTINF:-1 group-title="webradio",Dost FM Hatay
