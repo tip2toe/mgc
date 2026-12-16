@@ -1,14 +1,14 @@
 ﻿#EXTM3U
 #EXTINF:-1 ,braza cafe
 https://rtmp.streams.ovh:1936/barazarelax/barazarelax/playlist.m3u8
+#EXTINF:-1 ,relax hd
+https://raw.githubusercontent.com/Zankyu1w0/xorak/refs/heads/main/catcast/relax-tvhd.m3u8
 #EXTINF:-1 ,travel hd
 http://cdn10.live-tv.od.ua:8081/leonovtv/test-abr/playlist.m3u8
 #EXTINF:-1 ,Dronetv 1
 https://airvuz-dronetv-1-de.tcl.wurl.tv/playlist.m3u8
 #EXTINF:-1 ,Dronetv 2
 https://airvuz-dronetv-1-au.tcl.wurl.tv/playlist.m3u8
-#EXTINF:-1 ,Dronetv 3
-https://airvuz-dronetv-1-us.tcl.wurl.tv/playlist.m3u8
 #EXTINF:-1 ,Dronetv 4
 https://airvuz-dronetv-1-mx.tcl.wurl.tv/playlist.m3u8
 #EXTINF:-1 ,Dronetv 5
@@ -21,6 +21,8 @@ https://airvuz-dronetv-1-br.tcl.wurl.tv/playlist.m3u8
 https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8
 #EXTINF:-1 ,Dronetv 9
 https://airvuz-dronetv-1-us.tcl.wurl.tv/playlist.m3u8
+#EXTINF:-1,doga
+http://185.57.68.33:8091/232/tracks-v1a1/index.m3u8
 #EXTINF:-1 ,RecreatiON
 http://iptv.prosto.tv:7000/ch324/video.m3u8
 #EXTINF:-1 ,Relaxon
