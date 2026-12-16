@@ -1,18 +1,10 @@
 ﻿#EXTM3U
 #EXTINF:-1 group-title="ulusal",TRT1
 http://176.65.153.35:6001/play/a01z/index.m3u8
-#EXTINF:-1 group-title="ulusal"tvg-id="TRT1 HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/trt4k.png",TRT1
-https://b.xaomi.workers.dev/trt4k
-#EXTINF:-1 group-title="ulusal"tvg-id="TRT1 HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/trt1.png",TRT1
-https://b.xaomi.workers.dev/trt1
 #EXTINF:-1 group-title="ulusal",Now TV
 http://176.65.153.40:6002/play/a01p/index.m3u8
 #EXTINF:-1 group-title="ulusal",Now TV
 http://176.65.153.35:6002/play/a016/index.m3u8
-#EXTINF:-1 group-title="ulusal"tvg-id="NOW.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/now.png",NOW
-https://b.xaomi.workers.dev/now
-#EXTINF:-1 group-title="ulusal"tvg-id="KANAL D HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/kanald.png",KANAL D
-https://b.xaomi.workers.dev/kanald
 #EXTINF:-1 group-title="ulusal",Kanal D
 http://176.65.153.35:6002/play/a01h/index.m3u8
 #EXTINF:-1 group-title="ulusal",Kanal D
@@ -25,48 +17,30 @@ https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 https://dogus.daioncdn.net/startv/startv.m3u8?app=startv_web
 #EXTINF:-1 group-title="ulusal",Star TV
 http://176.65.153.66:6001/play/a01u/index.m3u8
-#EXTINF:-1 group-title="ulusal"tvg-id="STAR TV HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/startv.png",STAR TV
-https://b.xaomi.workers.dev/startv
 #EXTINF:-1 group-title="ulusal",Star TV
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
 #EXTINF:-1 group-title="ulusal",Show TV
 http://176.65.153.40:6002/play/a01a/index.m3u8
-#EXTINF:-1 group-title="ulusal"tvg-id="SHOW TV HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/showtv.png",SHOW TV
-https://b.xaomi.workers.dev/showtv
 #EXTINF:-1 group-title="ulusal",atvhd
 http://176.65.153.66:6001/play/a01r/index.m3u8
 #EXTINF:-1 group-title="ulusal",atvhd
 http://176.65.153.35:6005/play/a01s/index.m3u8
-#EXTINF:-1 group-title="ulusal"tvg-id="ATV HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/atv.png",ATV
-https://b.xaomi.workers.dev/atv
-#EXTINF:-1 group-title="ulusal"tvg-id="ATV HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/atv.png",ATV (Yedek 1)
-https://b.xaomi.workers.dev/atvyedek1
-#EXTINF:-1 group-title="ulusal"tvg-id="ATV HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/atv.png",ATV (Yedek 2)
-https://b.xaomi.workers.dev/atvyedek2
 #EXTINF:-1 group-title="ulusal",tv8
 http://176.65.153.40:6003/play/a01q/index.m3u8
-#EXTINF:-1 group-title="ulusal"tvg-id="TV8 HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/tv8.png",TV8
-https://b.xaomi.workers.dev/tv8
 #EXTINF:-1 group-title="ulusal",Beyaz TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
 #EXTINF:-1 group-title="ulusal",Beyaz TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
 #EXTINF:-1 group-title="ulusal",Beyaz TV
 http://176.65.153.49:6004/play/a005/index.m3u8
-#EXTINF:-1 group-title="ulusal"tvg-id="BEYAZ TV HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beyaztv.png",BEYAZ TV
-https://b.xaomi.workers.dev/beyaztv
 #EXTINF:-1 group-title="ulusal",Kanal 7
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
 #EXTINF:-1 group-title="ulusal",8.5
 https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk.m3u8
 #EXTINF:-1 group-title="ulusal",8.5
 http://176.65.153.40:6003/play/a01r/index.m3u8
-#EXTINF:-1 group-title="ulusal"tvg-id="TV8,5 HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/tv85.png",TV8.5
-https://b.xaomi.workers.dev/tv8bucuk
 #EXTINF:-1 group-title="ulusal",TRT TURK
 https://tv-trtturk.medya.trt.com.tr/master_1440.m3u8
-#EXTINF:-1 group-title="ulusal"tvg-id="TEVE2 HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/tv2.png",TEVE2
-https://b.xaomi.workers.dev/teve2
 #EXTINF:-1 group-title="ulusal",TV2
 http://176.65.153.40:6002/play/a012/index.m3u8
 #EXTINF:-1 group-title="ulusal",TV2
@@ -79,14 +53,10 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
 http://176.65.153.35:6002/play/a01b/index.m3u8
 #EXTINF:-1 group-title="ulusal",360 TV
 http://176.65.153.40:6002/play/a01m/index.m3u8
-#EXTINF:-1 group-title="ulusal"tvg-id="360 HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/360tv.png",360 TV
-https://b.xaomi.workers.dev/360tv
 #EXTINF:-1 group-title="ulusal",TV4
 http://176.65.153.35:6002/play/a01c/index.m3u8
 #EXTINF:-1 group-title="ulusal",TV4
 http://176.65.153.40:6002/play/a01n/index.m3u8
-#EXTINF:-1 group-title="ulusal"tvg-id="TV 4.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/tv4.png",TV 4
-https://b.xaomi.workers.dev/tv4
 #EXTINF:-1 group-title="ulusal",ekoltv
 http://176.65.153.40:6002/play/a01g/index.m3u8
 #EXTINF:-1 group-title="ulusal",ekoltv
@@ -99,12 +69,8 @@ http://176.65.153.40:6002/play/a01e/index.m3u8
 http://176.65.153.66:6001/play/a01v/index.m3u8
 #EXTINF:-1 group-title="ulusal",TLC HD
 http://176.65.153.49:6004/play/a003/index.m3u8
-#EXTINF:-1 group-title="ulusal"tvg-id="TLC.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/tlc.png",TLC
-https://b.xaomi.workers.dev/tlc
 #EXTINF:-1 group-title="ulusal",DMAX HD
 http://176.65.153.49:6004/play/a004/index.m3u8
-#EXTINF:-1 group-title="ulusal"tvg-id="DMAX HD.tr" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/dmax.png",DMAX
-https://b.xaomi.workers.dev/dmax
 #EXTINF:-1 group-title="ulusal",eurostar
 http://176.65.153.35:6003/play/a01b/index.m3u8
 #EXTINF:-1 group-title="ulusal",eurostar
@@ -294,8 +260,6 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago_720p.m3u8
 #EXTINF:-1 group-title="minik",SpaceTOON
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 #EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports1.png",beIN Sports 1
-https://b.xaomi.workers.dev/beinsports1
-#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports1.png",beIN Sports 1
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-1.m3u8
 #EXTINF:-1 tvg-name="beIN Sports 1" group-title="spor",beIN Sports 1
 #EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
@@ -304,56 +268,40 @@ https://ds.s4r1tss9e06500.help//beyin1/tracks-v1a1/mono.m3u8
 #EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
 https://ds.s4r1tss9e06500.help//b2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports2.png",beIN Sports 2
-https://b.xaomi.workers.dev/beinsports2
-#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports2.png",beIN Sports 2
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-2.m3u8
 #EXTINF:-1 tvg-name="beIN Sports 3" group-title="spor",beIN Sports 3
 #EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
 https://ds.s4r1tss9e06500.help//b3/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports3.png",beIN Sports 3
-https://b.xaomi.workers.dev/beinsports3
 #EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports3.png",beIN Sports 3
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-3.m3u8
 #EXTINF:-1 tvg-name="beIN Sports 4" group-title="spor",beIN Sports 4
 #EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
 https://ds.s4r1tss9e06500.help//b4/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports4.png",beIN Sports 4
-https://b.xaomi.workers.dev/beinsports4
-#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports4.png",beIN Sports 4
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-4.m3u8
 #EXTINF:-1 tvg-name="beIN Sports 5" group-title="spor",beIN Sports 5
 #EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
 https://ds.s4r1tss9e06500.help//b5/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports5.png",beIN Sports 5
-https://b.xaomi.workers.dev/beinsports5
 #EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports5.png",beIN Sports 5
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-5.m3u8
 #EXTINF:-1 tvg-name="beIN Sports Max 1" group-title="spor",beIN Sports Max 1
 #EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
 https://ds.s4r1tss9e06500.help//bm1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsportsmax1.png",beIN Sports Max 1
-https://b.xaomi.workers.dev/beinsportsmax
-#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsportsmax1.png",beIN Sports Max 1
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-max-1.m3u8
 #EXTINF:-1 tvg-name="beIN Sports Max 2" group-title="spor",beIN Sports Max 2
 #EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
 https://ds.s4r1tss9e06500.help//bm2/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsportsmax2.png",beIN Sports Max 2
-https://b.xaomi.workers.dev/beinsportsmax2
 #EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsportsmax2.png",beIN Sports Max 2
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-max-2.m3u8
 #EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/ssport1.png",Ssport1
 #EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
 https://ds.s4r1tss9e06500.help//ss/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/ssport1.png",Ssport1
-https://b.xaomi.workers.dev/ssport
-#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/ssport1.png",Ssport1
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/s-sport.m3u8
 #EXTINF:-1 tvg-name="S Sport 2" group-title="spor",Ssport2
 #EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
 https://ds.s4r1tss9e06500.help//ss2/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/ssport2.png",Ssport2
-https://b.xaomi.workers.dev/ssport2
 #EXTINF:-1 group-title="spor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/ssport2.png",Ssport2
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/s-sport-2.m3u8
 #EXTINF:-1 tvg-name="A Spor" group-title="spor",A Spor
