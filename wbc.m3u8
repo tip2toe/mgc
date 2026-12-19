@@ -1,611 +1,1631 @@
-#EXTM3U
-#EXTINF:-1 group-title="IBB Turistik Kameralar",ANADOLU HISARI
+﻿#EXTM3U
+#EXTINF:-1 group-title="istanbul CAM",ANADOLU HISARI
 https://kamerayayin.ibb.istanbul/turistikcam/anadoluhisari.stream/chunklist_w1877353674.m3u8
-#EXTINF:-1 group-title="IBB Turistik Kameralar",BEYAZIT KULESI 2
+#EXTINF:-1 group-title="istanbul CAM",BEYAZIT KULESI 2
 https://kamerayayin.ibb.istanbul/turistikcam/beyazitkulesi2.stream/chunklist_w15437168.m3u8
-#EXTINF:-1 group-title="IBB Turistik Kameralar",BEYAZIT MEYDANI
+#EXTINF:-1 group-title="istanbul CAM",BEYAZIT MEYDANI
 https://kamerayayin.ibb.istanbul/turistikcam/beyazitmeydan.stream/chunklist_w1530095445.m3u8
-#EXTINF:-1 group-title="IBB Turistik Kameralar",BÜYÜK ÇAMLICA
+#EXTINF:-1 group-title="istanbul CAM",BÜYÜK ÇAMLICA
 https://kamerayayin.ibb.istanbul/turistikcam/buyukcamlica.stream/chunklist_w607999958.m3u8
-#EXTINF:-1 group-title="IBB Turistik Kameralar",DRAGOS
+#EXTINF:-1 group-title="istanbul CAM",DRAGOS
 https://kamerayayin.ibb.istanbul/turistikcam/dragos.stream/playlist.m3u8
-#EXTINF:-1 group-title="IBB Turistik Kameralar",EMINÖNÜ
+#EXTINF:-1 group-title="istanbul CAM",EMINÖNÜ
 https://kamerayayin.ibb.istanbul/turistikcam/eminonu.stream/chunklist_w819635481.m3u8
-#EXTINF:-1 group-title="IBB Turistik Kameralar",EMIRGAN
+#EXTINF:-1 group-title="istanbul CAM",EMIRGAN
 https://kamerayayin.ibb.istanbul/turistikcam/emirgan.stream/chunklist_w358486726.m3u8
-#EXTINF:-1 group-title="IBB Turistik Kameralar",KIZ KULESI
+#EXTINF:-1 group-title="istanbul CAM",KIZ KULESI
 https://kamerayayin.ibb.istanbul/turistikcam/kizkulesi.stream/chunklist_w1638219554.m3u8
-#EXTINF:-1 group-title="IBB Turistik Kameralar",KÜÇÜKÇEKMECE
+#EXTINF:-1 group-title="istanbul CAM",KÜÇÜKÇEKMECE
 https://kamerayayin.ibb.istanbul/turistikcam/kucukcekmece.stream/playlist.m3u8
-#EXTINF:-1 group-title="IBB Turistik Kameralar",PIERRE LOTI
+#EXTINF:-1 group-title="istanbul CAM",PIERRE LOTI
 https://kamerayayin.ibb.istanbul/turistikcam/pierreloti.stream/chunklist_w615690742.m3u8
-#EXTINF:-1 group-title="IBB Turistik Kameralar",SALACAK
+#EXTINF:-1 group-title="istanbul CAM",SALACAK
 https://kamerayayin.ibb.istanbul/turistikcam/salacak.stream/chunklist_w108055488.m3u8
-#EXTINF:-1 group-title="IBB Turistik Kameralar",SARAÇHANE
+#EXTINF:-1 group-title="istanbul CAM",SARAÇHANE
 https://kamerayayin.ibb.istanbul/turistikcam/sarachane.stream/chunklist_w1212513480.m3u8
-#EXTINF:-1 group-title="IBB Turistik Kameralar",SULTANAHMET 2
+#EXTINF:-1 group-title="istanbul CAM",SULTANAHMET 2
 https://kamerayayin.ibb.istanbul/turistikcam/sultanahmet2.stream/chunklist_w2138675844.m3u8
-#EXTINF:-1 group-title="IBB Turistik Kameralar",TAKSIM MEYDAN
+#EXTINF:-1 group-title="istanbul CAM",TAKSIM MEYDAN
 https://kamerayayin.ibb.istanbul/turistikcam/taksim.stream/chunklist_w438961806.m3u8
-#EXTINF:-1 group-title="IBB Turistik Kameralar",ULUS PARKI
+#EXTINF:-1 group-title="istanbul CAM",ULUS PARKI
 https://kamerayayin.ibb.istanbul/turistikcam/ulusparki.stream/chunklist_w103152354.m3u8
-#EXTINF:-1 group-title="WORLD_webcam_MIX",DüsseldorfCam1
+#EXTINF:-1 group-title="worldCam",DüsseldorfCam1
 https://stream-5gw.1000eyes.de/cupertino/dusfcae.stream/chunklist_w1025293403.m3u8
-#EXTINF:-1 group-title="WORLD_webcam_MIX",DüsseldorfCam2
+#EXTINF:-1 group-title="worldCam",DüsseldorfCam2
 https://stream-5gw.1000eyes.de/cupertino/dus5abb.stream/chunklist_w1942450320.m3u8
-#EXTINF:-1 group-title="WORLD_webcam_MIX",DüsseldorfCam3
+#EXTINF:-1 group-title="worldCam",DüsseldorfCam3
 https://stream-5gw.1000eyes.de/cupertino/dused0c.stream/chunklist_w1591282663.m3u8
-#EXTINF:-1 group-title="WORLD_webcam_MIX",DüsseldorfCam4
+#EXTINF:-1 group-title="worldCam",DüsseldorfCam4
 https://stream-5gw.1000eyes.de/cupertino/dus1ba9.stream/chunklist_w442896135.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Almograve - New
-https://video-auth1.iol.pt/beachcam/bcalmograve/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Alvor
-https://video-auth1.iol.pt/beachcam/alvor/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Alvor Nascente
-https://video-auth1.iol.pt/beachcam/bcalvornascente/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Apúlia
-https://video-auth1.iol.pt/beachcam/bcapulia/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Areia Branca
-https://video-auth1.iol.pt/beachcam/bcareiabranca/playlist.m3u8
-#EXTINF:-1 group-title="LATINO_CAM",Armação de Pêra
-https://video-auth1.iol.pt/beachcam/armacaodepera/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Arrifana
-https://video-auth1.iol.pt/beachcam/arrifana/playlist.m3u8
-#EXTINF:-1 group-title="GERMAN_DACH_WEBCAM",Austria 1
-http://stream1.panocloud.com/KlagenfurtNeuerPlatz/KlagenfurtNeuerPlatz.stream/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Baía de Cascais
+#EXTINF:-1 group-title="worldCam",Athens I65 and HWY72
+https://s117.ipcamlive.com/streams/75g43orlyd6eepjvu/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Australia - Darwin Harbour
+https://s62.ipcamlive.com/streams/3ezkxf5ogy8mv0lwj/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Beach Cam
+https://s73.ipcamlive.com/streams/49mx4ara0q7th9lug/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Botswana - Chobe River
+https://s173.ipcamlive.com/streams/adrk7nj96vqzs0bek/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Brighton and Seacliff Yacht Club
+https://s127.ipcamlive.com/streams/7fm90uqomxeyb7ps3/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Broadway Camera 2
+https://s175.ipcamlive.com/streams/afyvxzyjb2mghsiwk/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Cedar Cove Resort
+https://s69.ipcamlive.com/streams/45gcd1h4es0seapr2/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Central
+https://s42.ipcamlive.com/streams/2axw0yitof98crsbu/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Chorwacja - Kovacine
+https://s21.ipcamlive.com/streams/15zeqfxyrcdcgtsto/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Church Camera
+https://s74.ipcamlive.com/streams/4aiqit142ne5hzffn/stream.m3u8
+#EXTINF:-1 group-title="worldCam",City Hall Demo Cam 2
+https://s36.ipcamlive.com/streams/24b8f1c9rzs4lgdam/stream.m3u8
+#EXTINF:-1 group-title="worldCam",CNB Beach
+https://s33.ipcamlive.com/streams/21obkvuewj61mnryy/stream.m3u8
+#EXTINF:-1 group-title="spor merkezleri",Courthouse Plaza
+https://s54.ipcamlive.com/streams/36ski1qxp2zeucnvr/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Decatur
+https://s42.ipcamlive.com/streams/2a9mzb0itkq72k3nr/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Dock Cam
+https://s31.ipcamlive.com/streams/1fyj6guasbqdzthbx/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Downtown Bismarck
+https://s94.ipcamlive.com/streams/5ekypcxodijljqxyc/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Emerald Grande Crab Island Destin Florida Cam
+https://s30.ipcamlive.com/streams/1e2rwkmgytsjhqqye/stream.m3u8
+#EXTINF:-1 group-title="spor merkezleri",Far Grass Parking
+https://s5.ipcamlive.com/streams/05di9fxjdtiz06rj1/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Fasoula
+https://s44.ipcamlive.com/streams/2cnavgt3kjlvmp9rp/stream.m3u8
+#EXTINF:-1 group-title="spor merkezleri",Florida Tech Olin Quad
+https://s33.ipcamlive.com/streams/21qwmdsstlqxgfakm/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Francja - Saintes-Maries-de-la-Mer
+https://s169.ipcamlive.com/streams/a9fdwuxe6gbtw8lju/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Gaylord Elk View Park
+https://s142.ipcamlive.com/streams/8eraglrhpx1oivfmq/stream.m3u8
+#EXTINF:-1 group-title="spor merkezleri",GJ Pickleball Court Camera
+https://s100.ipcamlive.com/streams/64z9qgzdpjc7u3gw4/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Grecja - Rodos
+https://s177.ipcamlive.com/streams/b1j5rkvsnjhclifwz/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Hiszpania - Llafranc - plaza
+https://s61.ipcamlive.com/streams/3dfb20mfsxyiovawr/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Hiszpania - Llafranc - port
+https://s169.ipcamlive.com/streams/a9k3z0r6duaph4sbz/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Hiszpania - Port Torredembarra
+https://s169.ipcamlive.com/streams/a9si9szavo0643ndd/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Hvar Panorama
+https://s58.ipcamlive.com/streams/3afxetwspjk0vgkme/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Kite
+https://s65.ipcamlive.com/streams/41gz1pejah8wgm0ck/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Kootzcam
+https://s135.ipcamlive.com/streams/87qketxc8nbjgvlpy/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Lake Geneva Yacht Club
+https://s47.ipcamlive.com/streams/2f7dqx0sjya9b8mva/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Laurelwood Golf - green
+https://s73.ipcamlive.com/streams/49etpxkifi84hn5cn/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Laurelwood Golf - panorama
+https://s73.ipcamlive.com/streams/499fuvngcynydo7ba/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Lodowisko Park Slupna
+https://s29.ipcamlive.com/streams/1d9qvear10837tn4c/stream.m3u8
+#EXTINF:-1 group-title="worldCam",LOLK Runway 12
+https://s68.ipcamlive.com/streams/447rkfadhhs2y41pz/stream.m3u8
+#EXTINF:-1 group-title="worldCam",North Beach Kiten Atliman
+https://s168.ipcamlive.com/streams/a8zk0hm7nou6hqbdw/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Ottens Harbor
+https://s158.ipcamlive.com/streams/9eralxsfwo6ci1lkq/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Piazza Bonefro
+https://s169.ipcamlive.com/streams/a90wuclnbzsqrt9pu/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Plaza Sierra Pambley
+https://s170.ipcamlive.com/streams/aaxl4nbmy8schipmg/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Polska - Boleslawiec - panorama
+https://s123.ipcamlive.com/streams_storage/2bvvus9ew20bliela/stream.m3u8
+#EXTINF:-1 group-title="worldCam",PR Downtown Hwy 59 North
+https://s152.ipcamlive.com/streams/98ftm4rlps85ekvyv/stream.m3u8
+#EXTINF:-1 group-title="worldCam",PR Downtown Hwy 59 South
+https://s69.ipcamlive.com/streams/45zf3kpahzrvxrua7/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Public IPCamLive camera
+https://s32.ipcamlive.com/streams/20ewvuxiwjqjl54xm/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Public IPCamLive camera
+https://s111.ipcamlive.com/streams/6fpb5r2jz6clcaohf/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Public IPCamLive camera
+https://s63.ipcamlive.com/streams/3fvrnygcfqcobnrai/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Public IPCamLive page
+https://s141.ipcamlive.com/streams/8dhjeahdtctzxky4f/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Public IPCamLive page
+https://s125.ipcamlive.com/streams/7dpczv4coo8dluitn/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Public IPCamLive page
+https://s81.ipcamlive.com/streams/517qfvr5unble1led/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Public IPCamLive page
+https://s154.ipcamlive.com/streams/9aovqgubcdvsepkj8/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Public IPCamLive page
+https://s168.ipcamlive.com/streams/a8oqd1v6bracjsu5u/stream.m3u8
+#EXTINF:-1 group-title="spor merkezleri",3 & 4
+https://s175.ipcamlive.com/streams/af3ckwjvefaer2g0m/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Aero Club - Fuel Bowser North
+https://s46.ipcamlive.com/streams/2ef57jnqcuvobiz3a/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Astoria
+https://s31.ipcamlive.com/streams/1fxifkud9qaxgbpch/stream.m3u8
+#EXTINF:-1 group-title="polska",Publiczna strona IPCamLive - nazwa nieznana
+https://s172.ipcamlive.com/streams/ac3oxqae2zwntyul8/stream.m3u8
+#EXTINF:-1 group-title="polska",Publiczna strona IPCamLive - nazwa nieznana
+https://s60.ipcamlive.com/streams/3c6shzud1qktcudoo/stream.m3u8
+#EXTINF:-1 group-title="polska",Publiczna strona IPCamLive - nazwa nieznana
+https://s110.ipcamlive.com/streams/6ewebaevlbg54ljt3/stream.m3u8
+#EXTINF:-1 group-title="polska",Publiczna strona IPCamLive - nazwa nieznana
+https://s117.ipcamlive.com/streams/75m3ev2z08zay9igt/stream.m3u8
+#EXTINF:-1 group-title="polska",Publiczna strona IPCamLive - nazwa nieznana
+https://s169.ipcamlive.com/streams/a9zrdl2dgn8vqtgxt/stream.m3u8
+#EXTINF:-1 group-title="polska",Publiczna strona IPCamLive - nazwa nieznana
+https://s158.ipcamlive.com/streams/9eun6fzj4pj85ekwv/stream.m3u8
+#EXTINF:-1 group-title="polska",Publiczna strona IPCamLive - nazwa nieznana
+https://s29.ipcamlive.com/streams/1d3o7vbzaae9phicf/stream.m3u8
+#EXTINF:-1 group-title="polska",Publiczna strona IPCamLive - nazwa nieznana
+https://s168.ipcamlive.com/streams/a8j82yb6y9fcivwem/stream.m3u8
+#EXTINF:-1 group-title="polska",Publiczna strona IPCamLive - nazwa nieznana
+https://s106.ipcamlive.com/streams/6achg1l8pwgbhilqz/stream.m3u8
+#EXTINF:-1 group-title="polska",Publiczny player IPCamLive - nazwa nieznana
+https://s75.ipcamlive.com/streams/4bvon1iz2a4qgkwpm/stream.m3u8
+#EXTINF:-1 group-title="worldCam",SC Gym Camera
+https://s53.ipcamlive.com/streams/35hypy7vkl5deupmg/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Sea Club Hadera
+https://s173.ipcamlive.com/streams/ad0ctlju3xyywltzi/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Slowenia - Planina nad Vrhniko
+https://s24.ipcamlive.com/streams/18ytzl1hnlphkx4jb/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Smokovac
+https://s168.ipcamlive.com/streams/a8mhrpgczdkgti9lu/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Snow
+https://s46.ipcamlive.com/streams/2e8chvlstcihkrpyv/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Solvalla - kamera toru
+https://s76.ipcamlive.com/streams/4clmtnd3cf50pjjbw/stream.m3u8
+#EXTINF:-1 group-title="spor merkezleri",St. Helena Solar Construction
+https://s117.ipcamlive.com/streams/75s6zlg9mhwzxuv4d/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Street Cam
+https://s54.ipcamlive.com/streams/36f60umwwet91daxq/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Sunset Cam
+https://s54.ipcamlive.com/streams/362qjf4krj8hwiqbs/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Tisno - most
+https://s21.ipcamlive.com/streams/15aevrbbm7qtwai4t/stream.m3u8
+#EXTINF:-1 group-title="spor merkezleri",Trilogy Pickleball Courts
+https://s42.ipcamlive.com/streams/2aclgioajnru2nsqm/stream.m3u8
+#EXTINF:-1 group-title="worldCam",USA - 5th Avenue Beach
+https://s158.ipcamlive.com/streams/9epkqvmil4qcawhmg/stream.m3u8
+#EXTINF:-1 group-title="worldCam",USA - Bay Head Yacht Club
+https://s164.ipcamlive.com/streams/a4axehqzbk9dwfhui/stream.m3u8
+#EXTINF:-1 group-title="worldCam",USA - Lost Lake Woods
+https://s93.ipcamlive.com/streams/5dlywx5hpkayfzn0n/stream.m3u8
+#EXTINF:-1 group-title="worldCam",USA - Old Saybrook - rybolów
+https://s92.ipcamlive.com/streams_storage/3bu1fpyciotbym536/stream.m3u8
+#EXTINF:-1 group-title="worldCam",USA - Pine Grove Resort
+https://s96.ipcamlive.com/streams/60iwf3ligd6kxb8oz/stream.m3u8
+#EXTINF:-1 group-title="worldCam",USA - Royal Mountain
+https://s157.ipcamlive.com/streams/9dfkbpr6wzsypntml/stream.m3u8
+#EXTINF:-1 group-title="worldCam",USA - Sandpiper Cove Beach
+https://s141.ipcamlive.com/streams_storage/8d6jswloksbrnlc2u/stream.m3u8
+#EXTINF:-1 group-title="worldCam",USA - Seneca Lake Pier
+https://s162.ipcamlive.com/streams/a2ixuxswljlrpqz39/stream.m3u8
+#EXTINF:-1 group-title="worldCam",USA - Stone Harbor Beach South
+https://s162.ipcamlive.com/streams/a20i2nmznzelmck1g/stream.m3u8
+#EXTINF:-1 group-title="worldCam",USA - Stone Harbor Yacht Club
+https://s87.ipcamlive.com/streams/570bru7aiv6nwjp4x/stream.m3u8
+#EXTINF:-1 group-title="worldCam",USA - Stuarts Draft Weather
+https://s156.ipcamlive.com/streams/9clwarhpf2rbkjxkg/stream.m3u8
+#EXTINF:-1 group-title="worldCam",USA - Ventura Harbor Entrance
+https://s92.ipcamlive.com/streams_storage/5cnqjslzsobitdc5m/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Valaská Belá Homôlka - wyciag
+https://s168.ipcamlive.com/streams/a8kx9vvdzchyjzqb6/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Weather Cam
+https://s94.ipcamlive.com/streams/5excn3yxm9hoskvrk/stream.m3u8
+#EXTINF:-1 group-title="worldCam",West Topeka
+https://s152.ipcamlive.com/streams/98leoqzhiulxcgzdg/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Wlochy - Diano Marina
+https://s76.ipcamlive.com/streams/4ctyqz9dgi6kqcso4/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Wlochy - Rimini
+https://s166.ipcamlive.com/streams_storage/a6hsxtafovykggm9l/stream.m3u8
+#EXTINF:-1 group-title="spor merkezleri",Court 1
+https://s94.ipcamlive.com/streams/5e3mec6l17fxa0hvs/stream.m3u8
+#EXTINF:-1 group-title="spor merkezleri",Court 2
+https://s2.ipcamlive.com/streams/02v0hicamzpp9gwet/stream.m3u8
+#EXTINF:-1 group-title="spor merkezleri",Court 3
+https://s156.ipcamlive.com/streams/9ccxzlki2v7r1oium/stream.m3u8
+#EXTINF:-1 group-title="spor merkezleri",Court 4
+https://s47.ipcamlive.com/streams/2fjfpyxedi1ckrkj4/stream.m3u8
+#EXTINF:-1 group-title="spor merkezleri",Court 5
+https://s155.ipcamlive.com/streams/9brfmutjw9jezkkhw/stream.m3u8
+#EXTINF:-1 group-title="spor merkezleri",Court 6
+https://s32.ipcamlive.com/streams/20pht7i9ebo3vgfp0/stream.m3u8
+#EXTINF:-1 group-title="spor merkezleri",Court 7
+https://s133.ipcamlive.com/streams/85entgajfsdzqxcwr/stream.m3u8
+#EXTINF:-1 group-title="spor merkezleri",Court 8
+https://s87.ipcamlive.com/streams/57g5zctmni6c7ewjn/stream.m3u8
+#EXTINF:-1 group-title="worldCam",Mountains
+https://webcams.sympact.cz/spindl/cam4/webcam.m3u8
+#EXTINF:-1 group-title="worldCam",Kirgistan - Ala-Too Square
+https://webcam.elcat.kg/Bishkek_Ala-Too_Square/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="polska",Zakliczyn - Rynek
+https://videocdn.km-net.pl/Zakliczyn_Rynek_3/video.m3u8
+#EXTINF:-1 group-title="polska",Tegoborze
+https://videocdn.km-net.pl/Tegoborze/index.fmp4.m3u8
+#EXTINF:-1 group-title="natura polska",Melsztyn – widok z Zamku /tarnowski
+https://videocdn.km-net.pl/Melsztyn_Zamek/video.m3u8
+#EXTINF:-1 group-title="natura polska",Gródek nad Dunajcem – Jezioro
+https://videocdn.km-net.pl/Grodek_Gmina/video.m3u8
+#EXTINF:-1 group-title="natura polska",LKS Dunajec Zakliczyn
+https://videocdn.km-net.pl/Zakliczyn_Stadion/index.fmp4.m3u8
+#EXTINF:-1 group-title="worldCam",Nerja - Praia da Ribeira
 https://video-auth1.iol.pt/beachcam/praiadospescadores/playlist.m3u8
-#EXTINF:-1 group-title="WORLD_webcam_MIX",Canada
+#EXTINF:-1 group-title="polska",Racibórz
+https://video.raciborz24.pl/hls/rynek.m3u8
+#EXTINF:-1 group-title="polska",Zamek w Raciborzu
+https://video.raciborz24.pl/hls/zamek.m3u8
+#EXTINF:-1 group-title="polska",Kamera Miedzyzdroje – Online
+https://streaming.airmax.pl/apiconnect2_alejagwiazd/index.m3u8
+#EXTINF:-1 group-title="polska",Debrzno
+https://streaming.airmax.pl/urzaddebrzno/index.m3u8
+#EXTINF:-1 group-title="polska",Kalisz Rynek
+https://streaming.airmax.pl/cambox_20251128/index.m3u8
+#EXTINF:-1 group-title="polska",Wrzesnia
+https://streaming.airmax.pl/03umigwrzesnia/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="polska",Legnica
+https://streaming.airmax.pl/legnica_panorama/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="polska",Polanica Zdrój
+https://streaming.airmax.pl/02polanica/index.m3u8
+#EXTINF:-1 group-title="polska",Miedzylesie
+https://streaming.airmax.pl/miedzylesie/index.m3u8
+#EXTINF:-1 group-title="polska",Wroclaw Panorama
+https://streaming.airmax.pl/wroclaw_fabryczna_panorama/index.m3u8
+#EXTINF:-1 group-title="polska",Wroclaw Panorama 2
+https://streaming.airmax.pl/wroclawpanorama/index.m3u8
+#EXTINF:-1 group-title="polska",Brzeg
+https://streaming.airmax.pl/brzegk1/index.m3u8
+#EXTINF:-1 group-title="polska",Opole - Ratusz
+https://streaming.airmax.pl/ratuszopole3/index.m3u8
+#EXTINF:-1 group-title="polska",Opole Panorama - Panorama wieza Piastowska
+https://streaming.airmax.pl/ratuszopole1/index.m3u8
+#EXTINF:-1 group-title="polska",Mieroszów - Rynek
+https://streaming.airmax.pl/umwmieroszowie/index.m3u8
+#EXTINF:-1 group-title="polska",Walbrzych Plac Na Rozdrozu
+https://streaming.airmax.pl/walbrzychpa/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="polska",Glogówek - Ratusz
+https://streaming.airmax.pl/ratuszglogowek2/index.m3u8
+#EXTINF:-1 group-title="polska",Kedzierzyn Kozle
+https://streaming.airmax.pl/kedzierzynkozleplwolnosci/index.m3u8
+#EXTINF:-1 group-title="polska",Nysa Rynek Panorama
+https://streaming.airmax.pl/nysa_panorama/index.m3u8
+#EXTINF:-1 group-title="polska",Otmuchów
+https://streaming.airmax.pl/otmuchow3/index.m3u8
+#EXTINF:-1 group-title="polska",Bedzin
+https://streaming.airmax.pl/bedzin2/index.m3u8
+#EXTINF:-1 group-title="polska",Cisna
+https://streaming.airmax.pl/informacjaturystycznacisna/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="polska",Serock
+https://streaming.airmax.pl/umserock1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="natura polska",Srebrna Góra
+https://streaming.airmax.pl/srebrnatwierdza3/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="natura polska",Bielawa
+https://streaming.airmax.pl/bielawa3/index.m3u8
+#EXTINF:-1 group-title="natura polska",Kamera krajobrazowa przy wspólpracy ze wspólnota Molo Miedzyzdroje
+https://streaming.airmax.pl/apiconnect4_molo1/index.m3u8
+#EXTINF:-1 group-title="beach",Miedzyzdroje - Molo Miedzyzdroje
+https://streaming.airmax.pl/apiconnect4_molo1/index.m3u8
+#EXTINF:-1 group-title="natura polska",Jezioro Zegrzynskie 2
+https://streaming.airmax.pl/umserock2/index.m3u8
+#EXTINF:-1 group-title="natura polska",Osieczna - Jezioro Loniewskie /Leszno
+https://streaming.airmax.pl/systemri1/index.m3u8
+#EXTINF:-1 group-title="polska",Radom
+https://stream6.nadaje.com:34766/live/Xkd808.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Transmisja na zywo mariny nad jeziorem Wdzydze z tarasu karczmy Largo
+https://stream6.nadaje.com:32648/live/oTn1369.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Lancut - Zamek
+https://stream5.mat-sat.pl/str/zamek.m3u8
+#EXTINF:-1 group-title="polska",Lancut - Plac Sobieskiego
+https://stream5.mat-sat.pl/str/placsobieskiego.m3u8
+#EXTINF:-1 group-title="polska",Lancut - Ogrody Zamkowe
+https://stream5.mat-sat.pl/str/zamekogrody.m3u8
+#EXTINF:-1 group-title="polska",Lubaczów - Rynek
+https://stream5.mat-sat.pl/str/1lubaczow.m3u8
+#EXTINF:-1 group-title="worldCam",Mondsee Abbey Austria
+https://stream1.panocloud.com/mondseewredeplatz/mondseewredeplatz.stream/playlist.m3u8
+#EXTINF:-1 group-title="worldCam",Wlochy - Marina di Venezia
+https://stream1.panocloud.com/marinadivenezia/marinadivenezia.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Rypin
+https://stream.profnet.com.pl:1936/liverec/rondo.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Port Keja
+https://stream.mazury24.eu/m_keja/index.m3u8
+#EXTINF:-1 group-title="natura polska",Port PTTK Wilkasy
+https://stream.mazury24.eu/m_wilkasy1/index.m3u8
+#EXTINF:-1 group-title="natura polska",Uzdrowisko Horyniec Sp. z o.o.
+https://stream.mat-sat.pl/str/horynieczdroj.m3u8
+#EXTINF:-1 group-title="polska",Nowy Dwór Gdanski
+https://stream.malborskieswiatlowody.pl:18850/NDG_urzad/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="polska",Malbork - widok na Zamek Krzyzacki
+https://stream.malborskieswiatlowody.pl:18850/Zamek_Parkowa_WEB1/index.m3u8
+#EXTINF:-1 group-title="polska",Malbork
+https://stream.malborskieswiatlowody.pl:18850/MC-Fontamma/index.m3u8
+#EXTINF:-1 group-title="polska",Malbork 2
+https://stream.malborskieswiatlowody.pl:18850/Wybickiego_strazpozarna/index.m3u8
+#EXTINF:-1 group-title="polska",Jantar - Bar Karmazyn
+https://stream.malborskieswiatlowody.pl:18850/Jantar_Karmazyn/index.m3u8
+#EXTINF:-1 group-title="polska",Sztum - Widok z Urzedu Miasta i Gminy
+https://stream.malborskieswiatlowody.pl:18850/Sztum_urzad_2/index.m3u8
+#EXTINF:-1 group-title="polska",Milówka
+https://stream.arkomnet.eu/mrondo/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="polska",Sanok
+https://str.metrosan.pl/grodka/hls/live.stream.m3u8
+#EXTINF:-1 group-title="polska",Sanok 2
+https://str.metrosan.pl/rynek/hls/live.stream.m3u8
+#EXTINF:-1 group-title="polska",Zalewo
+https://s1.worldcam.live:8082/zalewo-fontanna/tracks-v1/mono.ts.m3u8?token=628319b0c72f0eee3b3248b60ccb93e5230391cfb21cc2c3669483091671ace1
+#EXTINF:-1 group-title="polska",Grajewo
+https://s1.worldcam.live:8082/grajewo/tracks-v1/mono.ts.m3u8?token=81d82f29b41dd388d3966984cd3e42ac450e8a3646175063b7379577de26fed9
+#EXTINF:-1 group-title="polska",Bydgoszcz - Panorama
+https://s1.worldcam.live:8082/bydgoszcz-panorama/tracks-v1/mono.ts.m3u8?token=bdb95604f731942c78137b4060f049d570e6cb7c9c957158f58dcf7f56f6898e
+#EXTINF:-1 group-title="polska",Cekcyn - Bory Tucholskie
+https://s1.worldcam.live:8082/cekcyn/tracks-v1/mono.ts.m3u8?token=0085db0ef16a3fb504f89cfb42717623377b6394b6c28dcd1c1906174aad3cf4
+#EXTINF:-1 group-title="polska",Gniezno - Rynek
+https://s1.worldcam.live:8082/gniezno3/tracks-v1/mono.ts.m3u8?token=3a9cc27333fde6c597492e6d31d01ace930ca5bc0fa775abda23172856120b36
+#EXTINF:-1 group-title="polska",Glogów
+https://s1.worldcam.live:8082/glogow2/tracks-v1/mono.ts.m3u8?token=0339fdf947f3a933b710da7b2baf12691bd719f12ea5b2724a3ad01a4e3b668a
+#EXTINF:-1 group-title="polska",Rymanów - Rynek
+https://s1.worldcam.live:8082/rymanow/tracks-v1a1/mono.ts.m3u8?token=521940ce015b0545984233173ee32094a8767d61991898431ec129f0c57ec048
+#EXTINF:-1 group-title="polska",Narol
+https://s1.worldcam.live:8082/narol/index.m3u8?token=8fa2696c8dc5d1fd4e90eb5afc9a7774cd79f8c651f4f5c682954e70cc6b5737
+#EXTINF:-1 group-title="polska",Swidnik - Galeria Venus
+https://s1.worldcam.live:8082/swidnik3/tracks-v1/mono.ts.m3u8?token=54a22184369a8e40b10cdea1c5c6461760e09a3b7f7fb0a193b70f888044dcde
+#EXTINF:-1 group-title="polska",Swidnik - Plac Konstytucji 3 Maja
+https://s1.worldcam.live:8082/swidnik/tracks-v1/mono.ts.m3u8?token=02c50470e9b86db80c85e412cee7a15592213e61ccc2023965c38f9bbf0fd3e2
+#EXTINF:-1 group-title="polska",Ostrowiec Swietokrzyski
+https://s1.worldcam.live:8082/ostrowiec-swietokrzyski/tracks-v1/mono.ts.m3u8?token=65b39bceff530d7e2e35ee8f7e9ba0f77cdc82ae104a2543261ef0a505b4f6e2
+#EXTINF:-1 group-title="polska",Zgierz
+https://s1.worldcam.live:8082/zgierzlive2/tracks-v1/mono.ts.m3u8?token=cc4aeb1a93a0f0ca3689941d4ec21e591211e6ceafac7264d045e8d86d407b5e
+#EXTINF:-1 group-title="natura polska",Debowiec - Teznia solankowa
+https://s1.worldcam.live:8082/debowieccn/tracks-v1/mono.ts.m3u8?token=18312537945c67a2590b5233ca41720cec452b0c8ef62d6b7a5221e239eb62da
+#EXTINF:-1 group-title="natura polska",Stowarzyszenie "Szansa dla Bociana" w Kozubszczyznie obok Lublina
+https://s1.worldcam.live:8082/kozubszczyzna1/tracks-v1a1/mono.ts.m3u8?token=1cac79036ba0e4798e2a9f1ed1e3085e7c79380c622d64cae0d7ca82925b86cb
+#EXTINF:-1 group-title="natura polska",Stowarzyszenie "Szansa dla Bociana" w Kozubszczyznie obok Lublina 2
+https://s1.worldcam.live:8082/kozubszczyzna2/tracks-v1a1/mono.ts.m3u8?token=da51c7915c57dc7e0d4bd9c5ae89e3ed2c1d2c62ccd1fe1cd8828169ba5b76ef
+#EXTINF:-1 group-title="natura polska",Pasieka przy ZTPO w Krakowie
+https://s1.worldcam.live:8082/pasieka/tracks-v1a1/mono.ts.m3u8?token=3552a0dbcec7670df9e67743a4b2a8d29ff0709f2a3dd3d68dc295de63f49e71
+#EXTINF:-1 group-title="natura polska",Woliery na zywo - MWG Mazury w Popowie
+https://s1.worldcam.live:8082/mwgmazury/tracks-v1/mono.ts.m3u8?token=fd3319191813fd8fef298e406b9eddc8321010b1defbf7315f8f05a0258eed1d
+#EXTINF:-1 group-title="natura polska",Widok ogólny - MWG Mazury w Popowie
+https://s1.worldcam.live:8082/mwgmazury2/tracks-v1/mono.ts.m3u8?token=895ea737640a5847986b3a787f48af80994923bc926ed522cfbebb9ac8900535
+#EXTINF:-1 group-title="natura polska",Mikuszowice Krakowskie - Bielsko Biala
+https://s1.worldcam.live:8082/neptun/tracks-v1a1/mono.ts.m3u8?token=0b4f27194edaf5d760942c045ccd6eb0cde6b32433b7dab83397cf89b610e236
+#EXTINF:-1 group-title="natura polska",Widok na Lubawke z Domu Weselnego Na Wzgórzu.
+https://s1.worldcam.live:8082/lubawka2/tracks-v1/mono.ts.m3u8?token=bf534b8286975530b21833a6e1a38c4329b550c69f5782811d42c74570c97e67
+#EXTINF:-1 group-title="natura polska",Karpacz - Karkonoskie Tajemnice na zywo
+https://s1.worldcam.live:8082/karpacz/tracks-v1/mono.ts.m3u8?token=4433be2dcd8f57636ac94a82eae38690e9cc4c462f850768a73079ca89ff2328
+#EXTINF:-1 group-title="natura polska",
+https://s1.worldcam.live:8082/strzelce-krajenskie-jezioro-lipie/tracks-v1/mono.ts.m3u8?token=294bc4dfbf5ff3b5b021649a8e87f64fc5c7a0d99fdfe101b37d0abea8248c75
+#EXTINF:-1 group-title="natura polska",Jezioro Wielkie Cekcynskie - Bory Tucholskie
+https://s1.worldcam.live:8082/cekcyn-bory-tucholskie/tracks-v1/mono.ts.m3u8?token=8816bedd2fc33e349d7e00a1065aba6486b232d4456ff5364eab7f8ce3fab212
+#EXTINF:-1 group-title="polska",USTRON - widok na rynek 2
+https://polineo.pl:5443/LiveApp/streams/081774578980195294920958.m3u8
+#EXTINF:-1 group-title="polska",WISLA - widok na centrum
+https://polineo.pl:5443/LiveApp/streams/574095533561142541138538.m3u8
+#EXTINF:-1 group-title="polska",Szczecinek - Widok na Ratusz
+https://play.gawex.pl/szczecinek/szczecinekdeptak.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Drawsko Pomorskie - Plac Konstytucji
+https://play.gawex.pl/drawsko/drawskoplac.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Drawsko Pomorskie - Plac Leopolda Kuczerawego
+https://play.gawex.pl/drawsko/drawskopocztowa.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Kolobrzeg - Port oraz latarnia morska
+https://play.gawex.pl/kolobrzeg/kolobrzeglatarnia.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Widok z Zamku w Szczecinku na jezioro Trzesiecko
+https://play.gawex.pl/szczecinek/zamek.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Widok z wiatraka energetycznego ENERGAW w Szczecinku
+https://play.gawex.pl/szczecinek/szczecinekwiatrak1.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Szczecinek - Mysia Wyspa
+https://play.gawex.pl/szczecinek/mysiawyspa.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Pilzno - Rynek
+https://online2.kamery24.org/cam/pilzno.m3u8
+#EXTINF:-1 group-title="polska",Debica
+https://online2.kamery24.org/cam/debica.m3u8
+#EXTINF:-1 group-title="natura polska",Uzdrowisko Latoszyn Zdrój - Park Zdrojowy
+https://online2.kamery24.org/cam/latoszyn2.m3u8
+#EXTINF:-1 group-title="natura polska",Stary Sacz
+https://online2.kamery24.org/cam/janpawel.m3u8
+#EXTINF:-1 group-title="polska",Kwidzyn
+http://nebula.danar.net.pl:8080/Danar_Kwidzyn_Katedra/index.m3u8
+#EXTINF:-1 group-title="worldCam",Wegry - Uniwersytet w Debreczynie
+https://mms.iptv.unideb.hu/ipcam/ipcam.sport.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Swinoujscie - Kamera obrotowa
+https://ls.tkchopin.pl:9043/live/swinoujscie_centrum_obrotowa.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Kolobrzeg - Port
+https://ls.tkchopin.pl:9043/live/kolobrzeg_port_static.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Wladyslawowo - Aleja Gwiazd
+https://ls.tkchopin.pl:9043/live/wladyslawowo_aleja_gwiazd.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Wladyslawowo Pólwysep Helski
+https://ls.tkchopin.pl:9043/live/wladyslawowo_widok_na_polwysep_helski_z_wiezy_static.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Hel
+https://ls.tkchopin.pl:9043/live/hel_bulwar_nadmorski_obrotowa.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Puck Stary Rynek
+https://ls.tkchopin.pl:9043/live/puck_stary_rynek_static.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Wejherowo - widok na Plac Jakuba Wejhera
+https://ls.tkchopin.pl:9043/live/wejherowo_plac_jakuba_obrotowa.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Wejherowo - widok panoramiczny
+https://ls.tkchopin.pl:9043/live/wejherowo_wzgorze_wolnosci_obrotowa.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Gdynia Orlowo
+https://ls.tkchopin.pl:9043/live/gdynia_orlowo_plaza_obrotowa.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Gdansk - widok na Motlawe
+https://ls.tkchopin.pl:9043/live/gdansk_olowianka_widok_motlawa_obrotowa.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Gniew Panorama miasta
+https://ls.tkchopin.pl:9043/live/gniew_widok_rynek_wieza_kosciola_static.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Puck - Zatoka Pucka
+https://ls.tkchopin.pl:9043/live/puck_wieza_kosciola_zatokapucka_obrotowa.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Wejherowo - Filharmonia
+https://ls.tkchopin.pl/live/wejherowo_filharmonia_static.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Sopot Widok z mola
+https://ls.tkchopin.pl/live/sopot_molo_meridian_obrotowa.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Gniew - zakole Wisly
+https://ls.tkchopin.pl/live/gniew_widok_zakole_wisly_obrotowa.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Gniewino - Kaszubskie oko
+https://ls.tkchopin.pl/live/gniewino_kaszubskie_oko_obrotowa.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Chalupy przystan
+https://ls.tkchopin.pl/live/chalupy_molo_obrotowa.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Rumia - Wzgórze Markowca
+https://ls.tkchopin.pl/live/rumia_wzgorze_markowca_obrotowa.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",Bialogóra - Plaza
+https://ls.tkchopin.pl/live/bialogora_plaza_obrotowa.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",WLADYSLAWOWO - widok na plaze
+https://ls.tkchopin.pl/live/wladyslawowo_plaza_obrotowa.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",Wladyslawowo Male Morze
+https://ls.tkchopin.pl/live/wladyslawowo_kemping_male_morze_molo_obrotowa.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",Puck - Zatoka Pucka
+https://ls.tkchopin.pl/live/puck_wieza_kosciola_zatokapucka_obrotowa.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",JASTARNIA - Kemping Maszoperia
+https://ls.tkchopin.pl/live/jastarnia_kemping_maszoperia_obrotowa.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",Dom Zdrojowy
+https://ls.tkchopin.pl/live/jastarnia_plaza_dom_zdrojowy_obrotowa.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",HEL - widok na bulwar i plaze
+https://ls.tkchopin.pl/live/hel_bulwar_nadmorski_obrotowa.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",male molo
+https://ls.tkchopin.pl/live/sopot_plaza_male_molo_obrotowa.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Barlinek
+https://kl7.tech5.pl:8005/hls/live.stream.m3u8
+#EXTINF:-1 group-title="natura polska",Kamera Skansen Sanok
+https://kl7.tech5.pl:8002/hls/live.stream.m3u8
+#EXTINF:-1 group-title="polska",KOSZALIN - widok na Rynek Staromiejski
+https://kl7.tech5.pl:7999/hls/live.stream.m3u8
+#EXTINF:-1 group-title="natura polska",Koszalin - Park Ksiazat Pomorskich
+https://kl7.tech5.pl:7998/hls/live.stream.m3u8
+#EXTINF:-1 group-title="natura polska",Widok na miejscowosc Czaszyn / Bieszczady
+https://kl6.tech5.pl:8055/hls/live.stream.m3u8
+#EXTINF:-1 group-title="worldCam",Czechy - Mlýnská kolonáda
+https://kamery2.wolfnet.cz/KV-kolonada.m3u8
+#EXTINF:-1 group-title="worldCam",Czechy - Ostrov - námestí
+https://kamery2.wolfnet.cz/Ostrov-namesti.m3u8
+#EXTINF:-1 group-title="polska",Radom 2
+https://kamera.umradom.pl/kam/video/stream.m3u8
+#EXTINF:-1 group-title="natura polska",Jezioro Mucharskie - Zapora w Swinnej Porebie
+https://hstream2.webcamera.pl/poreba_cam_e71a81/poreba_cam_e71a81.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Lanckorona - widok na rynek
+https://hstream2.webcamera.pl/lanckorona_cam_fdeac0/lanckorona_cam_fdeac0.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",CZORSZTYN - widok na Jezioro i zamek
+https://hstream1.webcamera.pl/niedzica_cam_a6aff0/niedzica_cam_a6aff0.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Karpacz - widok na centrum miasta
+https://hoktastream5.webcamera.pl/karpacz_cam_133512/karpacz_cam_133512.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Zakopane - widok na Krupówki Dolne
+https://hoktastream5.webcamera.pl/krupowki2_cam_62169a/krupowki2_cam_62169a.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",SUDETY Lift - Stacja dolna na zywo
+https://hoktastream5.webcamera.pl/sudetylift_cam_c6b48c/sudetylift_cam_c6b48c.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",ZIELENIEC Sport Arena Gryglówka - widok z dolnej stacji narciarskiej
+https://hoktastream5.webcamera.pl/gryglowka_cam_b3fb22/gryglowka_cam_b3fb22.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",MASTER SKI Tylicz
+https://hoktastream5.webcamera.pl/masterski_cam_ce7d7b/masterski_cam_ce7d7b.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",MASTER SKI - widok na nowa kolej krzeselkowa
+https://hoktastream5.webcamera.pl/masterski_cam_68446d/masterski_cam_68446d.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",KOLOBRZEG - widok na molo i plaze
+https://hoktastream5.webcamera.pl/nocowanie_cam_a32dd1/nocowanie_cam_a32dd1.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",Gdansk Brzezno - widok na Molo
+https://hoktastream5.webcamera.pl/gdansk_cam_77aeaf/gdansk_cam_77aeaf.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Darlowo - widok na miasto
+https://hoktastream4.webcamera.pl/darlowo_cam_90431a/darlowo_cam_90431a.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Plac Przyjaciól Sopotu
+https://hoktastream4.webcamera.pl/sopot_cam_caff26/sopot_cam_caff26.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Gdansk - widok na Dlugi Targ
+https://hoktastream4.webcamera.pl/umgdansk_cam_2e4f1b/umgdansk_cam_2e4f1b.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Gizycko - widok na most obrotowy na Kanale Luczanskim
+https://hoktastream4.webcamera.pl/gizycko_cam_82df5c/gizycko_cam_82df5c.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",GORZÓW WIELKOPOLSKI - panorama na miasto
+https://hoktastream4.webcamera.pl/gorzow_cam_0e7519/gorzow_cam_0e7519.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",ZIELONA GÓRA - widok na panorame miasta
+https://hoktastream4.webcamera.pl/zielonagora_cam_ed9042/zielonagora_cam_ed9042.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Jelenia Góra - widok na Plac Piastowski
+https://hoktastream4.webcamera.pl/jeleniagora_cam_73a10c/jeleniagora_cam_73a10c.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Opolska Aleja Gwiazd
+https://hoktastream4.webcamera.pl/opole_cam_8b53d4/opole_cam_8b53d4.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Oswiecim - widok na Rynek
+https://hoktastream4.webcamera.pl/oswiecim_cam_f19b05/oswiecim_cam_f19b05.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Czestochowa - widok na Sanktuarium Matki Boskiej Czestochowskiej
+https://hoktastream4.webcamera.pl/czestochowa_cam_18cb12/czestochowa_cam_18cb12.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",ZYWIEC - widok na Rynek
+https://hoktastream4.webcamera.pl/zywiec_cam_f0027b/zywiec_cam_f0027b.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Bielsko-Biala Plac Ratuszowy
+https://hoktastream4.webcamera.pl/bielsko_cam_e25422/bielsko_cam_e25422.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Zakopane - ujecie na ulice Krupówki
+https://hoktastream4.webcamera.pl/zakopane_cam_cd5b2d/zakopane_cam_cd5b2d.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Kraków - widok na Nowa Hute
+https://hoktastream4.webcamera.pl/krakow_cam_c4feaa/krakow_cam_c4feaa.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Kamera z widokiem na RYNEK WIELKI w ZAMOSCIU
+https://hoktastream4.webcamera.pl/zamosc_cam_7cc632/zamosc_cam_7cc632.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",KIELCE - widok na Kielecka Starówka
+https://hoktastream4.webcamera.pl/kielcerynek_cam_6913aa/kielcerynek_cam_6913aa.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",RYN - Widok na Marine
+https://hoktastream4.webcamera.pl/ryn_cam_540c92/ryn_cam_540c92.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",GIZYCKO - Widok na Jezioro Niegocin
+https://hoktastream4.webcamera.pl/gizycko_cam_a96a04/gizycko_cam_a96a04.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Gizycko - widok na most obrotowy na Kanale Luczanskim
+https://hoktastream4.webcamera.pl/gizycko_cam_82df5c/gizycko_cam_82df5c.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Widok ze slynnego holenderskiego Wiatraka w Krasocinie
+https://hoktastream4.webcamera.pl/krasocin_cam_42cdc1/krasocin_cam_42cdc1.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Zapora Wodna w Solinie
+https://hoktastream4.webcamera.pl/pkl_cam_683a26/pkl_cam_683a26.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Holiday Park - Zator
+https://hoktastream4.webcamera.pl/holidaypark_cam_c90b83/holidaypark_cam_c90b83.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Szczyrk - Hala Skrzyczenska II - 1000 m n.p.m.
+https://hoktastream4.webcamera.pl/tmr_cam_9b0145/tmr_cam_9b0145.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Kurza Góra - widok z dolnej stacji
+https://hoktastream4.webcamera.pl/kurzagora_cam_32863f/kurzagora_cam_32863f.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",RYBNO SKI - widok na stok
+https://hoktastream4.webcamera.pl/rybno_cam_1bbabb/rybno_cam_1bbabb.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Zieleniec Sport Arena  Winterpol
+https://hoktastream4.webcamera.pl/zieleniec_cam_b059be/zieleniec_cam_b059be.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Czarny Gron - widok na tame
+https://hoktastream4.webcamera.pl/czarnygron_cam_71d65d/czarnygron_cam_71d65d.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Rzyki - widok na dolny stok i orczyk w Czarnym Groniu
+https://hoktastream4.webcamera.pl/czarnygron_cam_c216b8/czarnygron_cam_c216b8.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",ZBÓJNICKA KOPA - SZCZYRK MOUNTAIN RESORT
+https://hoktastream4.webcamera.pl/tmr_cam_bbce85/tmr_cam_bbce85.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",HALA POSREDNIA - SZCZYRK MOUNTAIN RESORT
+https://hoktastream4.webcamera.pl/tmr_cam_fa206f/tmr_cam_fa206f.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Widok na szkólke narciarska w Zlotym Groniu
+https://hoktastream4.webcamera.pl/zlotygron_cam_e71b07/zlotygron_cam_e71b07.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",WISLA HOTEL STOK - Stacja Narciarska
+https://hoktastream4.webcamera.pl/hotelstok_cam_77f104/hotelstok_cam_77f104.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",KASINA - ski
+https://hoktastream4.webcamera.pl/snieznica_cam_d24f3f/snieznica_cam_d24f3f.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",KASINA - SKI - widok z górnej stacji
+https://hoktastream4.webcamera.pl/snieznica_cam_9975a0/snieznica_cam_9975a0.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Wielka Krokiew w Zakopanem
+https://hoktastream4.webcamera.pl/wielka-krokiew_cam_4adb77/wielka-krokiew_cam_4adb77.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Osrodek narciarski - Potoczki w Zbie
+https://hoktastream4.webcamera.pl/zab-potoczki_cam_1145be/zab-potoczki_cam_1145be.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Ski Suche - szkólka
+https://hoktastream4.webcamera.pl/skisuche_cam_4e6fbd/skisuche_cam_4e6fbd.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",KOZINIEC - ski - widok na kolej linowa i orczyk
+https://hoktastream4.webcamera.pl/koziniecski_cam_3b5810/koziniecski_cam_3b5810.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Zadzia - Stok narciarski kolo Nowego-Targu
+https://hoktastream4.webcamera.pl/zadzial_cam_12a514/zadzial_cam_12a514.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",MASTER SKI Tylicz
+https://hoktastream4.webcamera.pl/masterski_cam_17fe2a/masterski_cam_17fe2a.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Jaworzyna Krynicka - 1114 m n.p.m.
+https://hoktastream4.webcamera.pl/skywind_cam_77d44a/skywind_cam_77d44a.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Jaworzyna Krynicka - dolna stacja
+https://hoktastream4.webcamera.pl/skywind_cam_94b11d/skywind_cam_94b11d.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Jaworzyna Krynicka - kolej gondolowa
+https://hoktastream4.webcamera.pl/skywind_cam_0d9bf2/skywind_cam_0d9bf2.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",SWINOUJCIE - widok na Plaze i morze
+https://hoktastream4.webcamera.pl/swinoujscie_cam_3be0ba/swinoujscie_cam_3be0ba.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",SWINOUJCIE - widok na plaze
+https://hoktastream4.webcamera.pl/swinoujscie_cam_7eca1e/swinoujscie_cam_7eca1e.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",MRZEZYNO - widok na plaze
+https://hoktastream4.webcamera.pl/mrzezyno_cam_9c9575/mrzezyno_cam_9c9575.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",ROGOWO - widok na plaze
+https://hoktastream4.webcamera.pl/rogowo_cam_c81371/rogowo_cam_c81371.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",KOLOBRZEG - widok na plaze zachodnia
+https://hoktastream4.webcamera.pl/kolobrzeg_cam_6df535/kolobrzeg_cam_6df535.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",MIELNO - widok na plaze
+https://hoktastream4.webcamera.pl/mielno_cam_0e2e7c/mielno_cam_0e2e7c.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",LAZY - widok na plaze
+https://hoktastream4.webcamera.pl/lazy_cam_a0366d/lazy_cam_a0366d.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",Jezioro Bukowo oraz plaza
+https://hoktastream4.webcamera.pl/gmina_darlowo_cam_2d6aad/gmina_darlowo_cam_2d6aad.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",BOBOLIN - widok na plaze
+https://hoktastream4.webcamera.pl/gmina_darlowo_cam_2807ee/gmina_darlowo_cam_2807ee.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",WICIE - widok na deptak
+https://hoktastream4.webcamera.pl/gmina_darlowo_cam_705510/gmina_darlowo_cam_705510.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",LEBA - Kamera z widokiem na plaze i morze
+https://hoktastream4.webcamera.pl/leba_cam_0d3c03/leba_cam_0d3c03.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",Jurata - widok na plaze
+https://hoktastream4.webcamera.pl/jurata_cam_24f25d/jurata_cam_24f25d.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",STEGNA - widok na plaze
+https://hoktastream4.webcamera.pl/stegna_cam_7e8d95/stegna_cam_7e8d95.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",KRYNICA MORSKA - widok na plaze
+https://hoktastream4.webcamera.pl/krynicamorska_cam_ba179a/krynicamorska_cam_ba179a.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",DARLOWO - widok na Rynek
+https://hoktastream3.webcamera.pl/darlowo_cam_fd6665/darlowo_cam_fd6665.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Elblag - widok na panorame miasta
+https://hoktastream3.webcamera.pl/elblag_cam_e6c58e/elblag_cam_e6c58e.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Elblag - widok na rzeke i Bulwar Zygmunta Augusta
+https://hoktastream3.webcamera.pl/elblag_cam_024df4/elblag_cam_024df4.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Kamera na BIALYSTOK - widok na Archikatedre
+https://hoktastream3.webcamera.pl/bialystok_cam_dbe5b1/bialystok_cam_dbe5b1.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Kamera na BIALYSTOK - widok na Rynek Kosciuszki
+https://hoktastream3.webcamera.pl/bialystok_cam_4fc01a/bialystok_cam_4fc01a.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Torun - widok na Rynek Staromiejski
+https://hoktastream3.webcamera.pl/torun_cam_41fa74/torun_cam_41fa74.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Nieszawa
+https://hoktastream3.webcamera.pl/nieszawa_cam_5a3151/nieszawa_cam_5a3151.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Bydgoszcz - widok na Stary Rynek
+https://hoktastream3.webcamera.pl/bydgoszcz_cam_406fa8/bydgoszcz_cam_406fa8.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Turek - widok na rynek
+https://hoktastream3.webcamera.pl/turek_cam_dd3c59/turek_cam_dd3c59.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Zlotoryja
+https://hoktastream3.webcamera.pl/zlotoryja_cam_0c5e15/zlotoryja_cam_0c5e15.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",GLIWICE - widok na Rynek
+https://hoktastream3.webcamera.pl/gliwice_cam_c28bda/gliwice_cam_c28bda.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Czestochowa - widok na Stary Rynek
+https://hoktastream3.webcamera.pl/czestochowa_cam_0c6362/czestochowa_cam_0c6362.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Kalwaria Zebrzydowska
+https://hoktastream3.webcamera.pl/kalwariazeb_cam_e81271/kalwariazeb_cam_e81271.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Andrychów - widok na panorame Beskidu Malego
+https://hoktastream3.webcamera.pl/andrychow_cam_3aad9b/andrychow_cam_3aad9b.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",WADOWICE - widok na Rynek i Bazylike
+https://hoktastream3.webcamera.pl/wadowice_cam_f87101/wadowice_cam_f87101.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Kraków - Plac Wszystkich Swietych
+https://hoktastream3.webcamera.pl/krakow_cam_6f3258/krakow_cam_6f3258.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Kraków - widok na Wisle i Most im. Marszalka Józefa Pilsudskiego
+https://hoktastream3.webcamera.pl/krakowkladka_cam_a51738/krakowkladka_cam_a51738.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Rynek miejski w Tarnowie
+https://hoktastream3.webcamera.pl/tarnow_cam_d0e19c/tarnow_cam_d0e19c.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Starachowice - Panorama miasta
+https://hoktastream3.webcamera.pl/starachowice_cam_ac8dee/starachowice_cam_ac8dee.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",LÓDZ - widok na Ulic Piotrkowska
+https://hoktastream3.webcamera.pl/lodz_cam_42fb00/lodz_cam_42fb00.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Warszawa - widok na Most Swietokrzyski
+https://hoktastream3.webcamera.pl/warszawa_cam_42ced4/warszawa_cam_42ced4.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Muzeum Wsi Mazowieckiej w Sierpcu
+https://hoktastream3.webcamera.pl/sierpc_cam_1b07be/sierpc_cam_1b07be.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Nowy Dwór Mazowiecki - widok z Twierdzy Modlin
+https://hoktastream3.webcamera.pl/warszawa_cam_dc5e72/warszawa_cam_dc5e72.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Pomnik UFO w Emilcinie
+https://hoktastream3.webcamera.pl/ufoemilcin_cam_bbcd4e/ufoemilcin_cam_bbcd4e.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Molo Resort w Osieku - widok na basen
+https://hoktastream3.webcamera.pl/molo_cam_042f05/molo_cam_042f05.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Jezioro Roznowskie
+https://hoktastream3.webcamera.pl/roznowskie_cam_c06f62/roznowskie_cam_c06f62.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Kotlinka Szymbark
+https://hoktastream3.webcamera.pl/kotlinkaszymbark_cam_5d869c/kotlinkaszymbark_cam_5d869c.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Kurza Góra na Mazurach - widok na lodowisko
+https://hoktastream3.webcamera.pl/kurzagora_cam_60e702/kurzagora_cam_60e702.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Zieleniec Sport Arena - Mieszko
+https://hoktastream3.webcamera.pl/mieszko_cam_e91841/mieszko_cam_e91841.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Zieleniec Sport Arena - Winterpol W3 dolna stacja
+https://hoktastream3.webcamera.pl/zieleniec_cam_79fa00/zieleniec_cam_79fa00.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Szyndzielnia  szczyt w Beskidzie lskim
+https://hoktastream3.webcamera.pl/enet24_cam_a07089/enet24_cam_a07089.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",COS SZCZYRK - widok na skocznie narciarska
+https://hoktastream3.webcamera.pl/cos_cam_e40c85/cos_cam_e40c85.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",ZYWIEC - widok na Kotline zywiecka
+https://hoktastream3.webcamera.pl/zywiec_cam_1ce519/zywiec_cam_1ce519.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Hotel Stok w Wisle - widok na tor saneczkowy
+https://hoktastream3.webcamera.pl/hotelstok_cam_96120f/hotelstok_cam_96120f.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Zwardon Ski
+https://hoktastream3.webcamera.pl/zwardon_cam_f2eb17/zwardon_cam_f2eb17.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Hotel Stok w Wisle - widok na tor saneczkowy
+https://hoktastream3.webcamera.pl/hotelstok_cam_96120f/hotelstok_cam_96120f.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Hotel Redyk
+https://hoktastream3.webcamera.pl/redyk_cam_1eccec/redyk_cam_1eccec.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Ski SUCHE - widok na dolna stacje narciarska
+https://hoktastream3.webcamera.pl/skisuche_cam_b48335/skisuche_cam_b48335.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Ski SUCHE - widok z górnej stacji
+https://hoktastream3.webcamera.pl/skisuche_cam_4ac32a/skisuche_cam_4ac32a.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Widok na szczyt Palenicy z Szafranówki
+https://hoktastream3.webcamera.pl/pkl_cam_c8f0e2/pkl_cam_c8f0e2.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Widok ze Schroniska PTTK Trzy Korony w Sromowcach Niznych
+https://hoktastream3.webcamera.pl/schroniskapieninskie_cam_fb73aa/schroniskapieninskie_cam_fb73aa.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Szczawnica Palenica
+https://hoktastream3.webcamera.pl/pkl_cam_0b7bb7/pkl_cam_0b7bb7.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",Miedzywodzie - widok na plaze
+https://hoktastream3.webcamera.pl/miedzywodzie_cam_6b6996/miedzywodzie_cam_6b6996.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",KOLOBRZEG - widok na plaze
+https://hoktastream3.webcamera.pl/kolobrzeg_cam_c26ccc/kolobrzeg_cam_c26ccc.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",SARBINOWO - widok na plaze
+https://hoktastream3.webcamera.pl/sarbinowo_cam_390a25/sarbinowo_cam_390a25.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",Jaroslawiec - widok na deptak
+https://hoktastream3.webcamera.pl/jaroslawiec_cam_1cced2/jaroslawiec_cam_1cced2.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",USTKA - widok na Plaze
+https://hoktastream3.webcamera.pl/ustka_cam_104ebc/ustka_cam_104ebc.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",ROWY - widok na plaze i morze
+https://hoktastream3.webcamera.pl/gminaustka_cam_294fb0/gminaustka_cam_294fb0.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",CHLAPOWO widok panoramiczny na morze
+https://hoktastream3.webcamera.pl/wladyslawowo_cam_2979bb/wladyslawowo_cam_2979bb.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",REWA - widok na Zatoke Puck
+https://hoktastream3.webcamera.pl/rewa_cam_c2a755/rewa_cam_c2a755.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Gdansk - widok na most zwodzony na Motlawie
+https://hoktastream2.webcamera.pl/umgdansk_cam_11161c/umgdansk_cam_11161c.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Gdansk - widok na Stare Miasto
+https://hoktastream2.webcamera.pl/gdansk_cam_9e790c/gdansk_cam_9e790c.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",POZNAN - widok na Stary Rynek
+https://hoktastream2.webcamera.pl/poznan_cam_a2ec1b/poznan_cam_a2ec1b.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",GORZÓW WIELKOPOLSKI - widok na Katedre
+https://hoktastream2.webcamera.pl/gorzow_cam_0039e8/gorzow_cam_0039e8.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Karpacz - widok panoramiczny na miasto
+https://hoktastream2.webcamera.pl/karpacz_cam_ab594f/karpacz_cam_ab594f.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Katowice - widok na Spodek i Rondo Zietka
+https://hoktastream2.webcamera.pl/katowice_cam_2bcad5/katowice_cam_2bcad5.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Katowice - Rynek
+https://hoktastream2.webcamera.pl/katowice_cam_88da9e/katowice_cam_88da9e.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Bielsko-Biala Rynek
+https://hoktastream2.webcamera.pl/bielsko_cam_1d140d/bielsko_cam_1d140d.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Zakopane - widok na Krupówki
+https://hoktastream2.webcamera.pl/zakopanet_cam_4e4a21/zakopanet_cam_4e4a21.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Zakopane - widok na targowisko oraz kolej na Gubalówke
+https://hoktastream2.webcamera.pl/krupowki2_cam_305cd7/krupowki2_cam_305cd7.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Kraków - Zakrzówek
+https://hoktastream2.webcamera.pl/krakow_cam_680fe3/krakow_cam_680fe3.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",KRAKÓW - widok na WAWEL
+https://hoktastream2.webcamera.pl/krakow_cam_4c3e37/krakow_cam_4c3e37.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",KRAKÓW - widok na Rynek Glówny 1
+https://hoktastream2.webcamera.pl/krakow_cam_702b61/krakow_cam_702b61.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",KRAKÓW - widok na Zamek Królewski na Wawelu
+https://hoktastream2.webcamera.pl/krakow_cam_c78671/krakow_cam_c78671.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",KRYNICA ZDRÓJ - Góra Parkowa
+https://hoktastream2.webcamera.pl/pkl_cam_1ce9c9/pkl_cam_1ce9c9.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",WARSZAWA - widok na Palac Kultury i Nauki
+https://hoktastream2.webcamera.pl/warszawa_cam_d0fc4d/warszawa_cam_d0fc4d.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",WIDOK NA PLAC ZAMKOWY W WARSZAWIE
+https://hoktastream2.webcamera.pl/warszawa_cam_5f3b1a/warszawa_cam_5f3b1a.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",RYNEK STAREGO MIASTA W WARSZAWIE
+https://hoktastream2.webcamera.pl/warszawa_cam_78f5e6/warszawa_cam_78f5e6.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Warszawa - widok na centrum stolicy
+https://hoktastream2.webcamera.pl/warszawa_cam_a3caee/warszawa_cam_a3caee.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Widok na MOLO w MRAGOWIE
+https://hoktastream2.webcamera.pl/mragowo_cam_9b8f18/mragowo_cam_9b8f18.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",OLSZTYN - Sloneczna Polana
+https://hoktastream2.webcamera.pl/olsztyn_cam_b8151b/olsztyn_cam_b8151b.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Przystan Flisacka w Sromowcach Wyznych
+https://hoktastream2.webcamera.pl/flisacy_cam_35a158/flisacy_cam_35a158.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",DINOLANDIA - Park Dinozaurów i Rozrywki w Inwaldzie
+https://hoktastream2.webcamera.pl/dinolandia_cam_e38111/dinolandia_cam_e38111.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",WIEZYCA - Koszalkowo
+https://hoktastream2.webcamera.pl/wiezyca_cam_64129e/wiezyca_cam_64129e.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Kurzetnik - Wieza Widokowa
+https://hoktastream2.webcamera.pl/kurzagora_cam_b1bcb1/kurzagora_cam_b1bcb1.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Kurza Góra na Mazurach - widok na stok
+https://hoktastream2.webcamera.pl/kurzagora_cam_565471/kurzagora_cam_565471.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Centrum Rekreacji i Sportu - KOLOROWA w Karpaczu
+https://hoktastream2.webcamera.pl/kolorowa_cam_9da325/kolorowa_cam_9da325.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Czarna Góra - Sienna
+https://hoktastream2.webcamera.pl/czarnagora_cam_deb57c/czarnagora_cam_deb57c.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Czarna Góra - Sienna - stacja narciarska
+https://hoktastream2.webcamera.pl/czarnagora_cam_a068a7/czarnagora_cam_a068a7.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Czarna Góra - widok panoramiczny z górnej stacji
+https://hoktastream2.webcamera.pl/czarnagora_cam_8569b4/czarnagora_cam_8569b4.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Szczyrk - Beskid Sport Arena - widok na dolna stacje
+https://hoktastream2.webcamera.pl/beskidsport_cam_df0e9e/beskidsport_cam_df0e9e.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",WISLA SOSZÓW - widok na bramki
+https://hoktastream2.webcamera.pl/wisla-soszow_cam_9d29ac/wisla-soszow_cam_9d29ac.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Kompleks BESKID Spytkowice
+https://hoktastream2.webcamera.pl/spytkowice_cam_07050e/spytkowice_cam_07050e.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Zawoja - Mosorny Gron
+https://hoktastream2.webcamera.pl/pkl_cam_24d5c8/pkl_cam_24d5c8.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Kompleks BESKID Spytkowice - widok na wyciag i trasy
+https://hoktastream2.webcamera.pl/spytkowice_cam_07050e/spytkowice_cam_07050e.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",PKL Kasprowy Wierch - widok panoramiczny
+https://hoktastream2.webcamera.pl/pkl_cam_823d20/pkl_cam_823d20.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",KOTELNICA - Pasieka Express
+https://hoktastream2.webcamera.pl/kotelnica_cam_ea8e3d/kotelnica_cam_ea8e3d.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",KOTELNICA Bialczaska - widok na stok narciarski
+https://hoktastream2.webcamera.pl/skywind_cam_772102/skywind_cam_772102.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Czorsztyn-Ski Kluszkowce
+https://hoktastream2.webcamera.pl/czorsztynski_cam_27b967/czorsztynski_cam_27b967.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Czorsztyn-Ski Kluszkowce
+https://hoktastream2.webcamera.pl/czorsztynski_cam_27b967/czorsztynski_cam_27b967.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",MASTER SKI Tylicz
+https://hoktastream2.webcamera.pl/masterski_cam_94c295/masterski_cam_94c295.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Stacja narciarska Wierchomla - Stonoga
+https://hoktastream2.webcamera.pl/skywind_cam_5a150b/skywind_cam_5a150b.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",TRZESACZ - widok na plaze
+https://hoktastream2.webcamera.pl/gminarewal_cam_635a3d/gminarewal_cam_635a3d.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",REWAL - widok na plaze
+https://hoktastream2.webcamera.pl/gminarewal_cam_a882c3/gminarewal_cam_a882c3.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",NIECHORZE - widok na plaze i morze
+https://hoktastream2.webcamera.pl/niechorzeplaza_cam_956637/niechorzeplaza_cam_956637.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",DZWIRZYNO - widok na plaze
+https://hoktastream2.webcamera.pl/dzwirzyno_cam_59c728/dzwirzyno_cam_59c728.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",Grzybowo - widok na plaze
+https://hoktastream2.webcamera.pl/grzybowo_cam_31ad63/grzybowo_cam_31ad63.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",CHLOPY - widok na kutry rybackie i morze
+https://hoktastream2.webcamera.pl/chlopy_cam_73ac3a/chlopy_cam_73ac3a.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",DEBKI - widok na plaze
+https://hoktastream2.webcamera.pl/debki_cam_284a24/debki_cam_284a24.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",Karwia - widok na plaze
+https://hoktastream2.webcamera.pl/wladyslawowo_cam_3c51c2/wladyslawowo_cam_3c51c2.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",JASTARNIA - widok na Zatoke Pucka
+https://hoktastream2.webcamera.pl/jastarnia_cam_a14385/jastarnia_cam_a14385.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",SOPOT - widok na Monciak
+https://hoktastream2.webcamera.pl/sopot_cam_7b9f92/sopot_cam_7b9f92.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",Plaza Stogi w Gdansku
+https://hoktastream2.webcamera.pl/umgdansk_cam_e25623/umgdansk_cam_e25623.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Kamery pogodowe z turystycznych miejsc w Polsce
+https://hoktastream2.webcamera.pl/tv_cam_656df8/tv_cam_656df8.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Niechorze - widok na latarnie
+https://hoktastream1.webcamera.pl/rewal_cam_a332c4/rewal_cam_a332c4.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Ustka
+https://hoktastream1.webcamera.pl/ustka_cam_4b0fca/ustka_cam_4b0fca.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Lebork
+https://hoktastream1.webcamera.pl/umlebork_cam_334171/umlebork_cam_334171.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Gdynia - widok na Przystan Jachtowa
+https://hoktastream1.webcamera.pl/gdynia_cam_b3ccea/gdynia_cam_b3ccea.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Chelmno - widok na Starówke
+https://hoktastream1.webcamera.pl/chelmno_cam_5e8601/chelmno_cam_5e8601.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Jelenia Góra - widok na miasto
+https://hoktastream1.webcamera.pl/jeleniagora_cam_377b56/jeleniagora_cam_377b56.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Wroclaw - widok na Stare Miasto
+https://hoktastream1.webcamera.pl/wroclaw_przed_cam_16c68e/wroclaw_przed_cam_16c68e.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Kety - widok na Rynek
+https://hoktastream1.webcamera.pl/kety_cam_f5ce13/kety_cam_f5ce13.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",BIELSKO-BIALA - Plac Boleslawa Chrobrego
+https://hoktastream1.webcamera.pl/bielsko_cam_1c4da5/bielsko_cam_1c4da5.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",USTRON - widok na rynek
+https://hoktastream1.webcamera.pl/nocowanie_cam_a470d8/nocowanie_cam_a470d8.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Myslenice - widok na rynek
+https://hoktastream1.webcamera.pl/myslenicerynek_cam_69f3ea/myslenicerynek_cam_69f3ea.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Zakopane - widok na ulice Bronislawa Czecha
+https://hoktastream1.webcamera.pl/wielka-krokiew_cam_b29b5d/wielka-krokiew_cam_b29b5d.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Panorama Krakowa
+https://hoktastream1.webcamera.pl/krakow_cam_66c146/krakow_cam_66c146.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",KRAKÓW - widok na Rynek Glówny 2
+https://hoktastream1.webcamera.pl/krakow_cam_9a3b91/krakow_cam_9a3b91.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Kraków - widok na Rynek Glówny 3
+https://hoktastream1.webcamera.pl/wentzl_cam_be5c6c/wentzl_cam_be5c6c.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Krynica-Zdrój - widok na deptak
+https://hoktastream1.webcamera.pl/krynicazdroj_cam_6127fe/krynicazdroj_cam_6127fe.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Kazimierz Dolny - widok na Rynek
+https://hoktastream1.webcamera.pl/nocowanie_cam_0c89d6/nocowanie_cam_0c89d6.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Warszawa - widok na Stadion Narodowy
+https://hoktastream1.webcamera.pl/warszawa_cam_f2b95c/warszawa_cam_f2b95c.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Jezioro Wdzydze - Bory Tucholskie
+https://hoktastream1.webcamera.pl/wdzydze_cam_8d77ee/wdzydze_cam_8d77ee.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Wejherowo - Bieliki
+https://hoktastream1.webcamera.pl/um_wejherowo_cam_d5888b/um_wejherowo_cam_d5888b.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",MIKOLAJKI - widok na port
+https://hoktastream1.webcamera.pl/skywind_cam_267ae1/skywind_cam_267ae1.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Starachowice - zalew Pasternik
+https://hoktastream1.webcamera.pl/starachowice_cam_11ce7e/starachowice_cam_11ce7e.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",PASLEK - Gniazdo bociana
+https://hoktastream1.webcamera.pl/gminapaslek_cam_7d31ac/gminapaslek_cam_7d31ac.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Najstarszy dab w Polsce - Dab Bartek.
+https://hoktastream1.webcamera.pl/dab-bartek_cam_187c42/dab-bartek_cam_187c42.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Lodowisko w Pszowie
+https://hoktastream1.webcamera.pl/pszow2_cam_4b93fa/pszow2_cam_4b93fa.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",CZARNY GRON - Magiczna Osada lub lodowisko
+https://hoktastream1.webcamera.pl/czarnygron_cam_961902/czarnygron_cam_961902.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Osiek - Restauracja MOLO
+https://hoktastream1.webcamera.pl/molo_cam_b12e5a/molo_cam_b12e5a.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Polanczyk - widok na Jezioro Solinskie
+https://hoktastream1.webcamera.pl/polanczyk_cam_aa8511/polanczyk_cam_aa8511.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Hotel BUKOVINA
+https://hoktastream1.webcamera.pl/bukovina_cam_7aa04f/bukovina_cam_7aa04f.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Jezioro Biale Okuninka - Wlodawa
+https://hoktastream1.webcamera.pl/nocowanie_cam_be431a/nocowanie_cam_be431a.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Andrychów - widok na basen
+https://hoktastream1.webcamera.pl/basen_cam_f93e66/basen_cam_f93e66.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Karpacz - widok na stadion lekkoatletyczny
+https://hoktastream1.webcamera.pl/karpacz_cam_96f84d/karpacz_cam_96f84d.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",WIEZYCA - Koszalkowo
+https://hoktastream1.webcamera.pl/wiezyca_cam_b79e09/wiezyca_cam_b79e09.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Ski & Sun - Swieradów
+https://hoktastream1.webcamera.pl/skywind_cam_698693/skywind_cam_698693.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Ski & Sun - Swieradów - widok na trasy
+https://hoktastream1.webcamera.pl/skywind_cam_643b06/skywind_cam_643b06.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Sudety Lift - widok z górnej stacji narciarskiej
+https://hoktastream1.webcamera.pl/sudetylift_cam_49a571/sudetylift_cam_49a571.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Winterpol Karpacz Bialy Jar
+https://hoktastream1.webcamera.pl/zieleniec_cam_fd1045/zieleniec_cam_fd1045.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",SKRZYCZNE - SZCZYRK
+https://hoktastream1.webcamera.pl/cos_cam_877af9/cos_cam_877af9.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Wisla Skolnity Ski&Bike Park  widok na 4 osobowa kolej krzeselkowa
+https://hoktastream1.webcamera.pl/skolnity_cam_160b81/skolnity_cam_160b81.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",WISLA HOTEL STOK Stacja narciarska w Wisle
+https://hoktastream1.webcamera.pl/hotelstok_cam_34cb8d/hotelstok_cam_34cb8d.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Tatry - widok na panorame gór
+https://hoktastream1.webcamera.pl/skywind_cam_1f9295/skywind_cam_1f9295.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",CZANTORIA -ski Ustron
+https://hoktastream1.webcamera.pl/czantoria_cam_2321a8/czantoria_cam_2321a8.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Laskowa-ski - widok z dolnej stacji
+https://hoktastream1.webcamera.pl/laskowa_cam_fad086/laskowa_cam_fad086.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Harbutowice - Szklana Góra
+https://hoktastream1.webcamera.pl/szklanagora_cam_3eccfd/szklanagora_cam_3eccfd.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Czerwienne SKI
+https://hoktastream1.webcamera.pl/czerwienneski_cam_7f7a88/czerwienneski_cam_7f7a88.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Kompleks Beskid Spytkowice
+https://hoktastream1.webcamera.pl/spytkowice_cam_b0f435/spytkowice_cam_b0f435.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",TATRY - widok na Zachodnie Tatry
+https://hoktastream1.webcamera.pl/pkl_cam_fa9db5/pkl_cam_fa9db5.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Rzepiska - Tatry
+https://hoktastream1.webcamera.pl/airnet_cam_d60f3c/airnet_cam_d60f3c.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",KANIÓWKA - Bialka Tatrzanska
+https://hoktastream1.webcamera.pl/skywind_cam_bfed73/skywind_cam_bfed73.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",GUBALÓWKA - widok na Tatry
+https://hoktastream1.webcamera.pl/pkl_cam_cc787e/pkl_cam_cc787e.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Panorama Tatr z Willi
+https://hoktastream1.webcamera.pl/willa_cam_922439/willa_cam_922439.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Kasprowy Wierch - HALA GASIENICOWA
+https://hoktastream1.webcamera.pl/pkl_cam_c9ee88/pkl_cam_c9ee88.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Male Ciche - widok na kolej i panorame Tatr.
+https://hoktastream1.webcamera.pl/maleciche_cam_779cbc/maleciche_cam_779cbc.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Grapa Litwinka Czarna Góra
+https://hoktastream1.webcamera.pl/litwinka_cam_ed1e59/litwinka_cam_ed1e59.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",RYTER-ski Raj - osrodek narciarski w Rytrze
+https://hoktastream1.webcamera.pl/ryterski_cam_4b4c1b/ryterski_cam_4b4c1b.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Slotwiny Arena - widok z górnej stacji
+https://hoktastream1.webcamera.pl/moit_cam_0b9f47/moit_cam_0b9f47.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",HENRYK - Ski Krynica-Zdrój
+https://hoktastream1.webcamera.pl/henrykski_cam_4f1cdf/henrykski_cam_4f1cdf.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",SLOTWINY - ski widok na stok narciarski
+https://hoktastream1.webcamera.pl/slotwiny_cam_9eda48/slotwiny_cam_9eda48.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Kiczera SKI - Pulawy kolo Rymanowa
+https://hoktastream1.webcamera.pl/kiczeraski_cam_2b0ef4/kiczeraski_cam_2b0ef4.stream/playlist.m3u8
+#EXTINF:-1 group-title="kayak merkezleri",Slotwiny Arena - widok z górnej stacji
+https://hoktastream1.webcamera.pl/moit_cam_0b9f47/moit_cam_0b9f47.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",MIEDZYZDROJE - widok na morze
+https://hoktastream1.webcamera.pl/miedzyzdroje_cam_613997/miedzyzdroje_cam_613997.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",Miedzyzdroje - widok na wschodnia strone plazy
+https://hoktastream1.webcamera.pl/miedzyzdroje_cam_52898b/miedzyzdroje_cam_52898b.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",Miedzyzdroje - widok na plaze
+https://hoktastream1.webcamera.pl/miedzyzdroje_cam_bcc4fd/miedzyzdroje_cam_bcc4fd.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",Dziwnów - widok na Marine
+https://hoktastream1.webcamera.pl/dziwnowum_cam_05f247/dziwnowum_cam_05f247.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",Pustkowo - widok na Krzyz Nadziei
+https://hoktastream1.webcamera.pl/gminarewal_cam_95ef9b/gminarewal_cam_95ef9b.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",KOLOBRZEG - widok na marine
+https://hoktastream1.webcamera.pl/kolobrzegmarina_cam_967ce0/kolobrzegmarina_cam_967ce0.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",USTRONIE MORSKIE - widok na plaze
+https://hoktastream1.webcamera.pl/umustronie_cam_8305a4/umustronie_cam_8305a4.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",SARBINOWO - widok na plaze
+https://hoktastream1.webcamera.pl/sarbinowo_cam_bd6ec8/sarbinowo_cam_bd6ec8.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",DARLOWO - widok na plaze wschodnia
+https://hoktastream1.webcamera.pl/darlowo_cam_dc4e72/darlowo_cam_dc4e72.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",Dubaj... w Jaroslawcu
+https://hoktastream1.webcamera.pl/jaroslawiec_cam_bc9f03/jaroslawiec_cam_bc9f03.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",Jaroslawiec - widok na plaze
+https://hoktastream1.webcamera.pl/jaroslawiec_cam_40eca5/jaroslawiec_cam_40eca5.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",USTKA - widok z pylonu na czesc portowa i plaze
+https://hoktastream1.webcamera.pl/ustka_cam_4b0fca/ustka_cam_4b0fca.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",USTKA - widok na plaze
+https://hoktastream1.webcamera.pl/ustka_cam_4feffd/ustka_cam_4feffd.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",Leba - widok na plaze z Hotelu Neptun
+https://hoktastream1.webcamera.pl/leba_cam_863fcf/leba_cam_863fcf.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",JASTRZEBIA GÓRA - widok na plaze
+https://hoktastream1.webcamera.pl/wladyslawowo_cam_250100/wladyslawowo_cam_250100.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",JURATA - widok na Molo
+https://hoktastream1.webcamera.pl/jurata_cam_c060aa/jurata_cam_c060aa.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",HEL - widok na marine
+https://hoktastream1.webcamera.pl/hel_cam_79fe71/hel_cam_79fe71.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",GDYNIA - widok na Przystan Jachtowa
+https://hoktastream1.webcamera.pl/gdynia_cam_b3ccea/gdynia_cam_b3ccea.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",GDYNIA - widok na plaze i marine
+https://hoktastream1.webcamera.pl/gdynia_cam_b80d1e/gdynia_cam_b80d1e.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",SOPOT - widok z molo
+https://hoktastream1.webcamera.pl/sopot_cam_e1c28f/sopot_cam_e1c28f.stream/playlist.m3u8
+#EXTINF:-1 group-title="beach",KATY RYBACKIE - widok na plaze
+https://hoktastream1.webcamera.pl/katyrybackie_cam_2d3c0c/katyrybackie_cam_2d3c0c.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Góry w Polsce
+https://hoktastream1.webcamera.pl/tv_cam_9bb83d/tv_cam_9bb83d.stream/playlist.m3u8
+#EXTINF:-1 group-title="polska",Najpiekniejsze Polskie Plaze
+https://hoktastream1.webcamera.pl/tv_cam_781381/tv_cam_781381.stream/playlist.m3u8
+#EXTINF:-1 group-title="worldCam",Niemcy - Düsseldorf
+https://ch-fra-n16.livespotting.com/vpu/a6mam24n/4xbp4z1f_720.m3u8
+#EXTINF:-1 group-title="polska",Myslowice - Rynek
+https://cdn-14-go.toya.net.pl/kamery/mysl_rynek.m3u8?p=63616d005f5e0ff.adf401b0472af498646500637374.756e617574686f72697a6564&pl=web
+#EXTINF:-1 group-title="polska",Przemysl - Rynek
+https://cdn-14-go.toya.net.pl/kamery/prze_rynekurzadmiasta.m3u8
+#EXTINF:-1 group-title="polska",Pabianice
+https://cdn-14-go.toya.net.pl/kamery/pabi_zamkowatraugutta.m3u8
+#EXTINF:-1 group-title="polska",Lódz - Plac wolnosci
+https://cdn-14-go.toya.net.pl/kamery/lodz_placwolnosci.m3u8
+#EXTINF:-1 group-title="polska",Lódz - Manufaktura
+https://cdn-14-go.toya.net.pl/kamery/lodz_manufaktura2.m3u8
+#EXTINF:-1 group-title="polska",Pisz: Rondo im. Lecha Kaczynskiego
+https://cdn-13-go.toya.net.pl/kamery/pisz_rondokaczynskiego.m3u8
+#EXTINF:-1 group-title="polska",KRAKÓW - Rondo Grunwaldzkie
+https://cdn-13-go.toya.net.pl/kamery/krak_rondogrunwaldzkie.m3u8?p=474f43414d005f5e0ff.43886829ba532f21cfab00637374.544f59415f474f5f574542&d=50d2eecd4bd272ed42512387fbe6cd0d
+#EXTINF:-1 group-title="polska",Przemysl - Plac Niepodleglosci
+https://cdn-13-go.toya.net.pl/kamery/prze_placniepodleglosci.m3u8
+#EXTINF:-1 group-title="polska",Piotrków Trybunalski
+https://cdn-13-go.toya.net.pl/kamery/piot_rynektrybunalski.m3u8
+#EXTINF:-1 group-title="polska",Kutno
+https://cdn-13-go.toya.net.pl/kamery/kutn_jp2podrzeczna.m3u8
+#EXTINF:-1 group-title="worldCam",Obrotowa kamera internetowa w centrum Berlina
+https://cdn.livespotting.com/vpu/ehlpzb4g/nkw9elfh_hub.m3u8
+#EXTINF:-1 group-title="worldCam",Stuttgart
+https://cdn.livespotting.com/vpu/drgf25ku/y7g742o6.m3u8
+#EXTINF:-1 group-title="worldCam",Bad Brückenau
+https://cdn.livespotting.com/vpu/to4d3rza/3d2d2tcm.m3u8
+#EXTINF:-1 group-title="worldCam",Düsseldorf Marktplatz 2
+https://cdn.livespotting.com/vpu/a6mam24n/4xbp4z1f.m3u8
+#EXTINF:-1 group-title="worldCam",Chorwacja - Jelsa
+https://cdn.livespotting.com/vpu/ggazg0ll/taelb29k.m3u8
+#EXTINF:-1 group-title="worldCam",Niemcy - Berlin
+https://cdn.livespotting.com/vpu/ehlpzb4g/nkw9elfh.m3u8
+#EXTINF:-1 group-title="worldCam",Kazachstan - Aktau - Szlak wzdluz skalistego wybrzeza
+https://cam.xcom.kz:8081/rockypath/index.m3u8
+#EXTINF:-1 group-title="worldCam",Kazachstan - Aktau
+https://cam.xcom.kz:8081/28ring/index.m3u8
+#EXTINF:-1 group-title="worldCam",Kazachstan - Aktau - Amfiteatr
+https://cam.xcom.kz:2443/amfiteatr15a/video.m3u8
+#EXTINF:-1 group-title="worldCam",Kazachstan - Aktau - Wieczny plomien
+https://cam.xcom.kz:2443/dramteatr/video.m3u8
+#EXTINF:-1 group-title="polska",Grudziadz Widok na Wisle
+https://cam.tvsm.pl/live/Wisla.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Grudziadz - Ogród Botaniczny
+https://cam.tvsm.pl/live/Botaniczny.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Grudziadz - Centrum edukacji Ekologicznej
+https://cam.tvsm.pl/live/CEE.stream/playlist.m3u8
+#EXTINF:-1 group-title="natura polska",Trójstyk Wisztyniec
+http://217.182.74.242/stream1.m3u8
+#EXTINF:-1 group-title="natura polska",Jezioro Kozienickie - Mazowieckie
+http://185.194.224.189:8080/memfs/61df4d6f-8627-42e1-b3b8-9dbe9b28cf43.m3u8
+#EXTINF:-1 group-title="portugal",Almograve - New
+https://video-auth1.iol.pt/beachcam/bcalmograve/playlist.m3u8
+#EXTINF:-1 group-title="portugal",Alvor
+https://video-auth1.iol.pt/beachcam/alvor/playlist.m3u8
+#EXTINF:-1 group-title="portugal",Alvor Nascente
+https://video-auth1.iol.pt/beachcam/bcalvornascente/playlist.m3u8
+#EXTINF:-1 group-title="portugal",Apúlia
+https://video-auth1.iol.pt/beachcam/bcapulia/playlist.m3u8
+#EXTINF:-1 group-title="portugal",Areia Branca
+https://video-auth1.iol.pt/beachcam/bcareiabranca/playlist.m3u8
+#EXTINF:-1 group-title="latincam",Armação de Pêra
+https://video-auth1.iol.pt/beachcam/armacaodepera/playlist.m3u8
+#EXTINF:-1 group-title="portugal",Arrifana
+https://video-auth1.iol.pt/beachcam/arrifana/playlist.m3u8
+#EXTINF:-1 group-title="germany",Austria 1
+http://stream1.panocloud.com/KlagenfurtNeuerPlatz/KlagenfurtNeuerPlatz.stream/playlist.m3u8
+#EXTINF:-1 group-title="portugal",Baía de Cascais
+https://video-auth1.iol.pt/beachcam/praiadospescadores/playlist.m3u8
+#EXTINF:-1 group-title="worldCam",Canada
 http://5ddd47d64e730.streamlock.net:1935/ospreycam/ospreycam.stream/playlist.m3u8
-#EXTINF:-1 group-title="LATINO_CAM",Carcavelos - Calhau
+#EXTINF:-1 group-title="latincam",Carcavelos - Calhau
 https://video-auth1.iol.pt/beachcam/carcavelos2/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Carcavelos | Calhau | Estática
+#EXTINF:-1 group-title="portugal",Carcavelos | Calhau | Estática
 https://video-auth1.iol.pt/beachcam/bccarcaveloscalhaufixa/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Carcavelos | Norte | Estática
+#EXTINF:-1 group-title="portugal",Carcavelos | Norte | Estática
 https://video-auth1.iol.pt/beachcam/bccarcavelosnortefixa/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Carvalhal
+#EXTINF:-1 group-title="portugal",Carvalhal
 https://video-auth1.iol.pt/beachcam/bccarvalhalodemira/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Costa de Caparica - CDS Norte
+#EXTINF:-1 group-title="portugal",Costa de Caparica - CDS Norte
 https://video-auth1.iol.pt/beachcam/costacaparicacds/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Costa de Caparica - Praia Nova
+#EXTINF:-1 group-title="portugal",Costa de Caparica - Praia Nova
 https://video-auth1.iol.pt/beachcam/bccaparicanovapraia/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Costa de Caparica - Riviera
+#EXTINF:-1 group-title="portugal",Costa de Caparica - Riviera
 https://video-auth1.iol.pt/beachcam/riviera/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Costa de Caparica | CDS NORTE | Estática
+#EXTINF:-1 group-title="portugal",Costa de Caparica | CDS NORTE | Estática
 https://video-auth1.iol.pt/beachcam/bccaparicanortefixa/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Costa de Caparica | Praia Nova | Estática
+#EXTINF:-1 group-title="portugal",Costa de Caparica | Praia Nova | Estática
 https://video-auth1.iol.pt/beachcam/bcnovapraia/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Costa de Caparica | Tarquínio
+#EXTINF:-1 group-title="portugal",Costa de Caparica | Tarquínio
 https://video-auth1.iol.pt/beachcam/bctarquinho/playlist.m3u8
-#EXTINF:-1 group-title="WORLD_webcam_MIX",Czech 3
+#EXTINF:-1 group-title="worldCam",Czech 3
 http://185.15.109.62:8082/hls/live.stream.m3u8
-#EXTINF:-1 group-title="WORLD_webcam_MIX",Czech 5
+#EXTINF:-1 group-title="worldCam",Czech 5
 http://185.15.109.62:8090/hls/live.stream.m3u8
-#EXTINF:-1 group-title="WORLD_webcam_MIX",Czech 6
+#EXTINF:-1 group-title="worldCam",Czech 6
 http://185.15.109.62:8091/hls/live.stream.m3u8
-#EXTINF:-1 group-title="GERMAN_DACH_WEBCAM",DE Chemnitz Sachsen
+#EXTINF:-1 group-title="germany",DE Chemnitz Sachsen
 http://77.235.182.8:80/mjpg/video.mjpg
-#EXTINF:-1 group-title="PORTUGAL_webcam",Esmoriz
+#EXTINF:-1 group-title="portugal",Esmoriz
 https://video-auth1.iol.pt/beachcam/esmoriz/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Espinho | Silvade
+#EXTINF:-1 group-title="portugal",Espinho | Silvade
 https://video-auth1.iol.pt/beachcam/bcsilvade/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Espinho | Silvade | Estática |
+#EXTINF:-1 group-title="portugal",Espinho | Silvade | Estática |
 https://video-auth1.iol.pt/beachcam/bcsilvadefixa/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Esposende - Foz Do Rio Cávado
+#EXTINF:-1 group-title="portugal",Esposende - Foz Do Rio Cávado
 https://video-auth1.iol.pt/beachcam/bcfarolesposende/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Faro | Ilha da Culatra
+#EXTINF:-1 group-title="portugal",Faro | Ilha da Culatra
 https://video-auth1.iol.pt/beachcam/bcfarolfaro/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Faro | Praia de Faro Oeste
+#EXTINF:-1 group-title="portugal",Faro | Praia de Faro Oeste
 https://video-auth1.iol.pt/beachcam/bcfaropraia/playlist.m3u8
-#EXTINF:-1 group-title="LATINO_CAM",Ferragudo - Praia Grande
+#EXTINF:-1 group-title="latincam",Ferragudo - Praia Grande
 https://video-auth1.iol.pt/beachcam/ferragudo/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Ferreira do Zêzere - Dornes
+#EXTINF:-1 group-title="portugal",Ferreira do Zêzere - Dornes
 https://video-auth1.iol.pt/beachcam/bcdornes/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Ferreira do Zêzere - Lago Azul
+#EXTINF:-1 group-title="portugal",Ferreira do Zêzere - Lago Azul
 https://video-auth1.iol.pt/beachcam/bclagoazul/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Figueira da Foz
+#EXTINF:-1 group-title="portugal",Figueira da Foz
 https://video-auth1.iol.pt/beachcam/figueiradafoz/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Figueira da Foz | Buarcos | Estática
+#EXTINF:-1 group-title="portugal",Figueira da Foz | Buarcos | Estática
 https://video-auth1.iol.pt/beachcam/bcbuarcos/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Figueira da Foz | Cabedelo
+#EXTINF:-1 group-title="portugal",Figueira da Foz | Cabedelo
 https://video-auth1.iol.pt/beachcam/bcfigueiracabeledo/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Fonte da Telha | SUL
+#EXTINF:-1 group-title="portugal",Fonte da Telha | SUL
 https://video-auth1.iol.pt/beachcam/bcbambu/playlist.m3u8
-#EXTINF:-1 group-title="LATINO_CAM",Foz do Arelho
+#EXTINF:-1 group-title="latincam",Foz do Arelho
 https://video-auth1.iol.pt/beachcam/bcfozdoarelho/playlist.m3u8
-#EXTINF:-1 group-title="WORLD_webcam_MIX",France - Windsurf Breizh 22 - Goaz-Trez HD
+#EXTINF:-1 group-title="worldCam",France - Windsurf Breizh 22 - Goaz-Trez HD
 http://www.windsurfbreizh22.com/webcamHD/webcam-g13/video.php
-#EXTINF:-1 group-title="LATINO_CAM",Furadouro
+#EXTINF:-1 group-title="latincam",Furadouro
 https://video-auth1.iol.pt/beachcam/furadouro/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 25
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 25
 http://ibb-media2.ibb.gov.tr:1935/live/25.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 69
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 69
 http://ibb-media2.ibb.gov.tr:1935/live/69.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 134
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 134
 http://ibb-media2.ibb.gov.tr:1935/live/134.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 264
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 264
 http://ibb-media2.ibb.gov.tr:1935/live/264.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 274
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 274
 http://ibb-media2.ibb.gov.tr:1935/live/274.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 344
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 344
 http://ibb-media2.ibb.gov.tr:1935/live/344.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 376
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 376
 http://ibb-media2.ibb.gov.tr:1935/live/376.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 408
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 408
 http://ibb-media2.ibb.gov.tr:1935/live/408.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 415
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 415
 http://ibb-media2.ibb.gov.tr:1935/live/415.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 417
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 417
 http://ibb-media2.ibb.gov.tr:1935/live/417.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 419
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 419
 http://ibb-media2.ibb.gov.tr:1935/live/419.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 420
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 420
 http://ibb-media2.ibb.gov.tr:1935/live/420.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 427
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 427
 http://ibb-media2.ibb.gov.tr:1935/live/427.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 436
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 436
 http://ibb-media2.ibb.gov.tr:1935/live/436.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 438
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 438
 http://ibb-media2.ibb.gov.tr:1935/live/438.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 450
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 450
 http://ibb-media2.ibb.gov.tr:1935/live/450.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 469
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 469
 http://ibb-media2.ibb.gov.tr:1935/live/469.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 470
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 470
 http://ibb-media2.ibb.gov.tr:1935/live/470.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 480
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 480
 http://ibb-media2.ibb.gov.tr:1935/live/480.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 487
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 487
 http://ibb-media2.ibb.gov.tr:1935/live/487.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 491
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 491
 http://ibb-media2.ibb.gov.tr:1935/live/491.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 511
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 511
 http://ibb-media2.ibb.gov.tr:1935/live/511.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 549
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 549
 http://ibb-media2.ibb.gov.tr:1935/live/549.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 552
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 552
 http://ibb-media2.ibb.gov.tr:1935/live/552.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 558
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 558
 http://ibb-media2.ibb.gov.tr:1935/live/558.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 560
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 560
 http://ibb-media2.ibb.gov.tr:1935/live/560.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 561
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 561
 http://ibb-media2.ibb.gov.tr:1935/live/561.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 564
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 564
 http://ibb-media2.ibb.gov.tr:1935/live/564.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 567
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 567
 http://ibb-media2.ibb.gov.tr:1935/live/567.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 578
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 578
 http://ibb-media2.ibb.gov.tr:1935/live/578.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 580
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 580
 http://ibb-media2.ibb.gov.tr:1935/live/580.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 581
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 581
 http://ibb-media2.ibb.gov.tr:1935/live/581.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 582
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 582
 http://ibb-media2.ibb.gov.tr:1935/live/582.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 583
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 583
 http://ibb-media2.ibb.gov.tr:1935/live/583.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 594
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 594
 http://ibb-media2.ibb.gov.tr:1935/live/594.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 598
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 598
 http://ibb-media2.ibb.gov.tr:1935/live/598.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 602
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 602
 http://ibb-media2.ibb.gov.tr:1935/live/602.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 607
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 607
 http://ibb-media2.ibb.gov.tr:1935/live/607.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 610
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 610
 http://ibb-media2.ibb.gov.tr:1935/live/610.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 611
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 611
 http://ibb-media2.ibb.gov.tr:1935/live/611.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 614
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 614
 http://ibb-media2.ibb.gov.tr:1935/live/614.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 616
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 616
 http://ibb-media2.ibb.gov.tr:1935/live/616.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 624
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 624
 http://ibb-media2.ibb.gov.tr:1935/live/624.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 632
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 632
 http://ibb-media2.ibb.gov.tr:1935/live/632.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 638
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 638
 http://ibb-media2.ibb.gov.tr:1935/live/638.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 652
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 652
 http://ibb-media2.ibb.gov.tr:1935/live/652.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 659
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 659
 http://ibb-media2.ibb.gov.tr:1935/live/659.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 661
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 661
 http://ibb-media2.ibb.gov.tr:1935/live/661.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 663
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 663
 http://ibb-media2.ibb.gov.tr:1935/live/663.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 664
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 664
 http://ibb-media2.ibb.gov.tr:1935/live/664.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 665
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 665
 http://ibb-media2.ibb.gov.tr:1935/live/665.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 668
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 668
 http://ibb-media2.ibb.gov.tr:1935/live/668.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 673
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 673
 http://ibb-media2.ibb.gov.tr:1935/live/673.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 675
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 675
 http://ibb-media2.ibb.gov.tr:1935/live/675.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 677
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 677
 http://ibb-media2.ibb.gov.tr:1935/live/677.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 678
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 678
 http://ibb-media2.ibb.gov.tr:1935/live/678.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 680
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 680
 http://ibb-media2.ibb.gov.tr:1935/live/680.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 686
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 686
 http://ibb-media2.ibb.gov.tr:1935/live/686.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 695
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 695
 http://ibb-media2.ibb.gov.tr:1935/live/695.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 698
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 698
 http://ibb-media2.ibb.gov.tr:1935/live/698.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 701
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 701
 http://ibb-media2.ibb.gov.tr:1935/live/701.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 709
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 709
 http://ibb-media2.ibb.gov.tr:1935/live/709.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 713
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 713
 http://ibb-media2.ibb.gov.tr:1935/live/713.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 715
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 715
 http://ibb-media2.ibb.gov.tr:1935/live/715.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 725
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 725
 http://ibb-media2.ibb.gov.tr:1935/live/725.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 735
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 735
 http://ibb-media2.ibb.gov.tr:1935/live/735.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 752
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 752
 http://ibb-media2.ibb.gov.tr:1935/live/752.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 765
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 765
 http://ibb-media2.ibb.gov.tr:1935/live/765.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 779
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 779
 http://ibb-media2.ibb.gov.tr:1935/live/779.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 782
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 782
 http://ibb-media2.ibb.gov.tr:1935/live/782.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 783
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 783
 http://ibb-media2.ibb.gov.tr:1935/live/783.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 788
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 788
 http://ibb-media2.ibb.gov.tr:1935/live/788.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 795
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 795
 http://ibb-media2.ibb.gov.tr:1935/live/795.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 842
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 842
 http://ibb-media2.ibb.gov.tr:1935/live/842.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 845
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 845
 http://ibb-media2.ibb.gov.tr:1935/live/845.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 848
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 848
 http://ibb-media2.ibb.gov.tr:1935/live/848.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 853
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 853
 http://ibb-media2.ibb.gov.tr:1935/live/853.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 856
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 856
 http://ibb-media2.ibb.gov.tr:1935/live/856.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 857
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 857
 http://ibb-media2.ibb.gov.tr:1935/live/857.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 886
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 886
 http://ibb-media2.ibb.gov.tr:1935/live/886.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 889
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 889
 http://ibb-media2.ibb.gov.tr:1935/live/889.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 890
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 890
 http://ibb-media2.ibb.gov.tr:1935/live/890.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 892
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 892
 http://ibb-media2.ibb.gov.tr:1935/live/892.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 894
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 894
 http://ibb-media2.ibb.gov.tr:1935/live/894.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 895
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 895
 http://ibb-media2.ibb.gov.tr:1935/live/895.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 898
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 898
 http://ibb-media2.ibb.gov.tr:1935/live/898.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 899
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 899
 http://ibb-media2.ibb.gov.tr:1935/live/899.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 911
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 911
 http://ibb-media2.ibb.gov.tr:1935/live/911.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 912
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 912
 http://ibb-media2.ibb.gov.tr:1935/live/912.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 914
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 914
 http://ibb-media2.ibb.gov.tr:1935/live/914.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 915
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 915
 http://ibb-media2.ibb.gov.tr:1935/live/915.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 929
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 929
 http://ibb-media2.ibb.gov.tr:1935/live/929.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 930
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 930
 http://ibb-media2.ibb.gov.tr:1935/live/930.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 950
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 950
 http://ibb-media2.ibb.gov.tr:1935/live/950.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 951
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 951
 http://ibb-media2.ibb.gov.tr:1935/live/951.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 960
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 960
 http://ibb-media2.ibb.gov.tr:1935/live/960.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 961
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 961
 http://ibb-media2.ibb.gov.tr:1935/live/961.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 962
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 962
 http://ibb-media2.ibb.gov.tr:1935/live/962.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 981
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 981
 http://ibb-media2.ibb.gov.tr:1935/live/981.stream/playlist.m3u8
-#EXTINF:-1 group-title="*istanbul Trafik Webcam",Istanbul_AKOM - 987
+#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 987
 http://ibb-media2.ibb.gov.tr:1935/live/987.stream/playlist.m3u8
-#EXTINF:-1 group-title="GERMAN_DACH_WEBCAM",Klagenfurt Neuer Platz
+#EXTINF:-1 group-title="germany",Klagenfurt Neuer Platz
 http://stream1.panocloud.com/KlagenfurtNeuerPlatz/KlagenfurtNeuerPlatz.stream/.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Lagoa de Albufeira
+#EXTINF:-1 group-title="portugal",Lagoa de Albufeira
 https://video-auth1.iol.pt/beachcam/bclagoaalbufeira/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Leça da Palmeira
+#EXTINF:-1 group-title="portugal",Leça da Palmeira
 https://video-auth1.iol.pt/beachcam/lecadapalmeira/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Leça da Palmeira | Panorâmica | Aterro
+#EXTINF:-1 group-title="portugal",Leça da Palmeira | Panorâmica | Aterro
 https://video-auth1.iol.pt/beachcam/bcfarolleca/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Madeira - Porto Santo
+#EXTINF:-1 group-title="portugal",Madeira - Porto Santo
 https://video-auth1.iol.pt/beachcam/bcportosanto/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Madeira | Seixal
+#EXTINF:-1 group-title="portugal",Madeira | Seixal
 https://video-auth1.iol.pt/beachcam/bcmadeiraseixal/playlist.m3u8
-#EXTINF:-1 group-title="LATINO_CAM",Matosinhos
+#EXTINF:-1 group-title="latincam",Matosinhos
 https://video-auth1.iol.pt/beachcam/matosinhos/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Meia Praia
+#EXTINF:-1 group-title="portugal",Meia Praia
 https://video-auth1.iol.pt/beachcam/meiapraia/playlist.m3u8
-#EXTINF:-1 group-title="LATINO_CAM",Monte Clérigo
+#EXTINF:-1 group-title="latincam",Monte Clérigo
 https://video-auth1.iol.pt/beachcam/bcmonteclerigo/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Murtinheira
+#EXTINF:-1 group-title="portugal",Murtinheira
 https://video-auth1.iol.pt/beachcam/bcmurtinheira/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Nazaré - Forte S. Miguel Arcanjo
+#EXTINF:-1 group-title="portugal",Nazaré - Forte S. Miguel Arcanjo
 https://video-auth1.iol.pt/beachcam/bcarcanjo3/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Nazaré - Praia da Vila
+#EXTINF:-1 group-title="portugal",Nazaré - Praia da Vila
 https://video-auth1.iol.pt/beachcam/nazarepraiadavila/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Nazaré - Praia do Norte
+#EXTINF:-1 group-title="portugal",Nazaré - Praia do Norte
 https://video-auth1.iol.pt/beachcam/canhaonazare/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Nazaré - Praia do Norte panorâmica
+#EXTINF:-1 group-title="portugal",Nazaré - Praia do Norte panorâmica
 https://video-auth1.iol.pt/beachcam/nazareparadonorte/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Odeceixe
+#EXTINF:-1 group-title="portugal",Odeceixe
 https://video-auth1.iol.pt/beachcam/bcodeceixe/playlist.m3u8
-#EXTINF:-1 group-title="LATINO_CAM",Ofir
+#EXTINF:-1 group-title="latincam",Ofir
 https://video-auth1.iol.pt/beachcam/bcofir/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Paço de Arcos
+#EXTINF:-1 group-title="portugal",Paço de Arcos
 https://video-auth1.iol.pt/beachcam/parcos/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Paço de Arcos | Estática
+#EXTINF:-1 group-title="portugal",Paço de Arcos | Estática
 https://video-auth1.iol.pt/beachcam/pacodearcosfixa/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Paredes da Vitória
+#EXTINF:-1 group-title="portugal",Paredes da Vitória
 https://video-auth1.iol.pt/beachcam/bcparedesvitoria/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Peniche | Baleal | Panorâmica
+#EXTINF:-1 group-title="portugal",Peniche | Baleal | Panorâmica
 https://video-auth1.iol.pt/beachcam/bcbalealgeral/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Peniche | Consolação
+#EXTINF:-1 group-title="portugal",Peniche | Consolação
 https://video-auth1.iol.pt/beachcam/bcconsolacao/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Peniche | Lagide | Estática
+#EXTINF:-1 group-title="portugal",Peniche | Lagide | Estática
 https://video-auth1.iol.pt/beachcam/bclagidefixa/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Peniche | Molhe Leste | Estática
+#EXTINF:-1 group-title="portugal",Peniche | Molhe Leste | Estática
 https://video-auth1.iol.pt/beachcam/bcmolheleste/playlist.m3u8
-#EXTINF:-1 group-title="POLAND_webcam",PL Krakow (PL)
+#EXTINF:-1 group-title="polska",PL Krakow (PL)
 http://hoktastream2.webcamera.pl/krakow_cam_4c3e37/krakow_cam_4c3e37.stream/playlist.m3u8
-#EXTINF:-1 group-title="POLAND_webcam",Poland - Lodz Airport
+#EXTINF:-1 group-title="polska",Poland - Lodz Airport
 https://cdn-3-go.toya.net.pl/kamery/lodz_lublinek1.m3u8
-#EXTINF:-1 group-title="POLAND_webcam",Poland - Lodz Airport
+#EXTINF:-1 group-title="polska",Poland - Lodz Airport
 https://cdn-3-go.toya.net.pl/kamery/lodz_lublinek2.m3u8
-#EXTINF:-1 group-title="POLAND_webcam",Poland - Nowy Sacz Lososina Dolna Airfield
+#EXTINF:-1 group-title="polska",Poland - Nowy Sacz Lososina Dolna Airfield
 https://videocdn.km-net.pl/Lososina_Dolna/index.m3u8
-#EXTINF:-1 group-title="POLAND_webcam",Poland - Sopot
+#EXTINF:-1 group-title="polska",Poland - Sopot
 http://hls8.webcamera.pl/sopot_cam_e1c28f/sopot_cam_e1c28f.stream/chunks.m3u8
-#EXTINF:-1 group-title="POLAND_webcam",Poland - TV Cam
+#EXTINF:-1 group-title="polska",Poland - TV Cam
 https://hoktastream1.webcamera.pl/tv_cam_781381/tv_cam_781381.stream/chunks.m3u8
-#EXTINF:-1 group-title="POLAND_webcam",Poland - Ujsoly
+#EXTINF:-1 group-title="polska",Poland - Ujsoly
 http://91.224.104.112:80/ujsoly/index.m3u8
-#EXTINF:-1 group-title="POLAND_webcam",Poland - Widok
+#EXTINF:-1 group-title="polska",Poland - Widok
 http://91.224.104.112:80/wgwidok/index.m3u8
-#EXTINF:-1 group-title="POLAND_webcam",Poland 8
+#EXTINF:-1 group-title="polska",Poland 8
 http://live.kamera24.pl/umolawa/index.m3u8
-#EXTINF:-1 group-title="POLAND_webcam",Poland 15
+#EXTINF:-1 group-title="polska",Poland 15
 https://stream.arkomnet.eu/bacowka_gawel/index.m3u8
-#EXTINF:-1 group-title="POLAND_webcam",Poland 21
+#EXTINF:-1 group-title="polska",Poland 21
 http://stream.elblag.net:18080/mosir/index.m3u8
-#EXTINF:-1 group-title="POLAND_webcam",Poland 29
+#EXTINF:-1 group-title="polska",Poland 29
 https://stream.arkomnet.eu/cisiec/index.m3u8
-#EXTINF:-1 group-title="POLAND_webcam",Poland 30
+#EXTINF:-1 group-title="polska",Poland 30
 https://stream.arkomnet.eu/ciecina/index.m3u8
-#EXTINF:-1 group-title="POLAND_webcam",Poland 33
+#EXTINF:-1 group-title="polska",Poland 33
 https://stream.arkomnet.eu/wgjaz/index.m3u8
-#EXTINF:-1 group-title="POLAND_webcam",Polen - Bukowina Tatrza
+#EXTINF:-1 group-title="polska",Polen - Bukowina Tatrza
 https://hls7.webcamera.pl/skywind_cam_1f9295/skywind_cam_1f9295.stream/playlist.m3u8
-#EXTINF:-1 group-title="POLAND_webcam",Polen - Gdynia - Skwer Ko
+#EXTINF:-1 group-title="polska",Polen - Gdynia - Skwer Ko
 http://hls8.webcamera.pl/gdynia_cam_b3ccea/gdynia_cam_b3ccea.stream/playlist.m3u8
-#EXTINF:-1 group-title="POLAND_webcam",Polen - Najstarszy d
+#EXTINF:-1 group-title="polska",Polen - Najstarszy d
 https://hls8.webcamera.pl/dab-bartek_cam_187c42/dab-bartek_cam_187c42.stream/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Portinho da Arrábida
+#EXTINF:-1 group-title="portugal",Portinho da Arrábida
 https://video-auth1.iol.pt/beachcam/bcportinho/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Praia da Barra
+#EXTINF:-1 group-title="portugal",Praia da Barra
 https://video-auth1.iol.pt/beachcam/aveiro/playlist.m3u8
-#EXTINF:-1 group-title="LATINO_CAM",Praia da Cresmina
+#EXTINF:-1 group-title="latincam",Praia da Cresmina
 https://video-auth1.iol.pt/beachcam/crismina/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Praia da Galé
+#EXTINF:-1 group-title="portugal",Praia da Galé
 https://video-auth1.iol.pt/beachcam/bcgale/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Praia da Luz
+#EXTINF:-1 group-title="portugal",Praia da Luz
 https://video-auth1.iol.pt/beachcam/luz/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Praia da Rocha
+#EXTINF:-1 group-title="portugal",Praia da Rocha
 https://video-auth1.iol.pt/beachcam/praiadarocha/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Praia da Rocha | Marina
+#EXTINF:-1 group-title="portugal",Praia da Rocha | Marina
 https://video-auth1.iol.pt/beachcam/bcrochaportimao2/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Praia da Torreira
+#EXTINF:-1 group-title="portugal",Praia da Torreira
 https://video-auth1.iol.pt/beachcam/torreira/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Praia das Avencas
+#EXTINF:-1 group-title="portugal",Praia das Avencas
 https://video-auth1.iol.pt/beachcam/praiadasavencas/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Praia das Maçãs
+#EXTINF:-1 group-title="portugal",Praia das Maçãs
 https://video-auth1.iol.pt/beachcam/praiadasmacas/playlist.m3u8
-#EXTINF:-1 group-title="LATINO_CAM",Praia de Mira
+#EXTINF:-1 group-title="latincam",Praia de Mira
 https://video-auth1.iol.pt/beachcam/bcmira/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Praia de Santa Rita
+#EXTINF:-1 group-title="portugal",Praia de Santa Rita
 https://video-auth1.iol.pt/beachcam/vimeiro/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Praia de São Jacinto | Barra
+#EXTINF:-1 group-title="portugal",Praia de São Jacinto | Barra
 https://video-auth1.iol.pt/beachcam/bcfarolbarra/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Praia do Amado
+#EXTINF:-1 group-title="portugal",Praia do Amado
 https://video-auth1.iol.pt/beachcam/bcamado/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Praia do Carvalhal
+#EXTINF:-1 group-title="portugal",Praia do Carvalhal
 https://video-auth1.iol.pt/beachcam/carvalhal/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Praia do Guincho - Sul
+#EXTINF:-1 group-title="portugal",Praia do Guincho - Sul
 https://video-auth1.iol.pt/beachcam/praiaguinchosul/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Praia do Peneco
+#EXTINF:-1 group-title="portugal",Praia do Peneco
 https://video-auth1.iol.pt/beachcam/praiadopeneco/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Praia do Vau
+#EXTINF:-1 group-title="portugal",Praia do Vau
 https://video-auth1.iol.pt/beachcam/bcvauportimao/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Praia dos Pescadores
+#EXTINF:-1 group-title="portugal",Praia dos Pescadores
 https://video-auth1.iol.pt/beachcam/bcpescadores/playlist.m3u8
-#EXTINF:-1 group-title="LATINO_CAM",Praia Grande - Sul
+#EXTINF:-1 group-title="latincam",Praia Grande - Sul
 https://video-auth1.iol.pt/beachcam/praiagrande2/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Praia Sesimbra
+#EXTINF:-1 group-title="portugal",Praia Sesimbra
 https://video-auth1.iol.pt/beachcam/sesimbra/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Praia Verde - Castro Marim
+#EXTINF:-1 group-title="portugal",Praia Verde - Castro Marim
 https://video-auth1.iol.pt/beachcam/bcpraiaverde/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Ribeira D´Ilhas
+#EXTINF:-1 group-title="portugal",Ribeira D´Ilhas
 https://video-auth1.iol.pt/beachcam/bcmafraribeira/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Ribeira D´Ilhas | Estática
+#EXTINF:-1 group-title="portugal",Ribeira D´Ilhas | Estática
 https://video-auth1.iol.pt/beachcam/bcribeirafixa/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Santa Cruz
+#EXTINF:-1 group-title="portugal",Santa Cruz
 https://video-auth1.iol.pt/beachcam/santacruz/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Santa Cruz - Praia Azul
+#EXTINF:-1 group-title="portugal",Santa Cruz - Praia Azul
 https://video-auth1.iol.pt/beachcam/bcpraiaazul/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Santo Amaro
+#EXTINF:-1 group-title="portugal",Santo Amaro
 https://video-auth1.iol.pt/beachcam/santoamaro/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",São Pedro de Moel
+#EXTINF:-1 group-title="portugal",São Pedro de Moel
 https://video-auth1.iol.pt/beachcam/bcsaopedromoel/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Viana do Castelo | Cabedelo
+#EXTINF:-1 group-title="portugal",Viana do Castelo | Cabedelo
 https://video-auth1.iol.pt/beachcam/bccabedeloviana/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Vila Nova de Milfontes - Farol
+#EXTINF:-1 group-title="portugal",Vila Nova de Milfontes - Farol
 https://video-auth1.iol.pt/beachcam/bcfarol/playlist.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Vila Praia de Âncora
+#EXTINF:-1 group-title="portugal",Vila Praia de Âncora
 https://video-auth1.iol.pt/beachcam/bcvilapraiadeancora/playlist.m3u8
-#EXTINF:-1 group-title="WORLD_webcam_MIX",Scharbeutz Ferienwohnung Meersehen
+#EXTINF:-1 group-title="worldCam",Scharbeutz Ferienwohnung Meersehen
 https://ch-fra-n2.livespotting.com/vpu/azcqykit/qovrg03j_720.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Troia
+#EXTINF:-1 group-title="portugal",Troia
 https://video-auth1.iol.pt/beachcam/bctroia/playlist.m3u8
-#EXTINF:-1 group-title="UK_webcam",United Kingdom - Barrow Walney Island Airport
+#EXTINF:-1 group-title="england",United Kingdom - Barrow Walney Island Airport
 https://camsecure.uk/HLS/owenbayliss.m3u8
-#EXTINF:-1 group-title="UK_webcam",United Kingdom - Leicester Airport
+#EXTINF:-1 group-title="england",United Kingdom - Leicester Airport
 https://camsecure.co/HLS/leicesterair.m3u8
-#EXTINF:-1 group-title="UK_webcam",United Kingdom - Manchester City Airport
+#EXTINF:-1 group-title="england",United Kingdom - Manchester City Airport
 https://camsecure.co/HLS/cityair.m3u8
-#EXTINF:-1 group-title="UK_webcam",United Kingdom - Manchester City Airport
+#EXTINF:-1 group-title="england",United Kingdom - Manchester City Airport
 https://camsecure.co/HLS/cityair2.m3u8
-#EXTINF:-1 group-title="UK_webcam",United Kingdom - Manchester City Airport
+#EXTINF:-1 group-title="england",United Kingdom - Manchester City Airport
 https://camsecure.co/HLS/cityair4.m3u8
-#EXTINF:-1 group-title="UK_webcam",UK - Abergynolwyn
+#EXTINF:-1 group-title="england",UK - Abergynolwyn
 http://maybach.railcam.co.uk/Abergynolwyn_68473/tracks-v1/mono.m3u8
-#EXTINF:-1 group-title="UK_webcam",UK - Apperley Bridge
+#EXTINF:-1 group-title="england",UK - Apperley Bridge
 http://maybach.railcam.co.uk/ApperleyBridge_20194/tracks-v1/mono.m3u8
-#EXTINF:-1 group-title="UK_webcam",UK - Corfe Station
+#EXTINF:-1 group-title="england",UK - Corfe Station
 http://maybach.railcam.co.uk:80/Corfe_14435/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="UK_webcam",UK - Cramlington
+#EXTINF:-1 group-title="england",UK - Cramlington
 https://maybach.railcam.co.uk/Cramlington_54382/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="UK_webcam",UK - Crewe
+#EXTINF:-1 group-title="england",UK - Crewe
 https://maybach.railcam.co.uk/Crewe2_16754/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="UK_webcam",UK - Dawlish
+#EXTINF:-1 group-title="england",UK - Dawlish
 https://camsecure.co/HLS/dawlish.m3u8
-#EXTINF:-1 group-title="UK_webcam",UK - Dawlish
+#EXTINF:-1 group-title="england",UK - Dawlish
 http://camsecure.co/HLS/dawlish.m3u8
-#EXTINF:-1 group-title="UK_webcam",UK - Flitwick
+#EXTINF:-1 group-title="england",UK - Flitwick
 https://maybach.railcam.co.uk/Flitwick_99123/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="UK_webcam",UK - Groom bridge
+#EXTINF:-1 group-title="england",UK - Groom bridge
 http://maybach.railcam.co.uk/Groombridge_20182/tracks-v1/mono.m3u8
-#EXTINF:-1 group-title="UK_webcam",UK - Hebden
+#EXTINF:-1 group-title="england",UK - Hebden
 https://maybach.railcam.co.uk/Hebden_41043/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="UK_webcam",UK - Princes
+#EXTINF:-1 group-title="england",UK - Princes
 https://paxman.railcam.co.uk/Princes-Risborough_95234/tracks-v1/mono.m3u8
-#EXTINF:-1 group-title="UK_webcam",UK - Ribblehead
+#EXTINF:-1 group-title="england",UK - Ribblehead
 https://paxman.railcam.co.uk/Ribblehead_Viaduct/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="UK_webcam",UK - Shrewsbury
+#EXTINF:-1 group-title="england",UK - Shrewsbury
 https://paxman.railcam.co.uk/Shrewsbury_10933/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="UK_webcam",UK - Torquay
+#EXTINF:-1 group-title="england",UK - Torquay
 https://camsecure.co/HLS/boatq.m3u8
-#EXTINF:-1 group-title="UK_webcam",UK - Wansford
+#EXTINF:-1 group-title="england",UK - Wansford
 http://paxman.railcam.co.uk/NVR-Wansford_83969/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="UK_webcam",UK - Westward
+#EXTINF:-1 group-title="england",UK - Westward
 https://camsecure.co/HLS/westho.m3u8
-#EXTINF:-1 group-title="UK_webcam",UK - Westward
+#EXTINF:-1 group-title="england",UK - Westward
 http://camsecure.co/HLS/westho.m3u8
-#EXTINF:-1 group-title="UK_webcam",UK rail - Crewe Cam 1 - Chester Lines
+#EXTINF:-1 group-title="england",UK rail - Crewe Cam 1 - Chester Lines
 https://maybach.railcam.co.uk/Crewe1_69241/tracks-v1a1/index.m3u8
-#EXTINF:-1 group-title="USA_webcam",USA - Warm Winds
+#EXTINF:-1 group-title="amerika",USA - Warm Winds
 http://5c864aa99ee04.streamlock.net:1935/surfcam/live.stream/playlist.m3u8
-#EXTINF:-1 group-title="USA_webcam",USA - ????????
+#EXTINF:-1 group-title="amerika",USA - ????????
 http://live.idnes.cz/slow/krmitkousa/playlist.m3u8
-#EXTINF:-1 group-title="VIETNAM_WebCam",Vòng xoay Di?n Biên Ph? TPHCM
+#EXTINF:-1 group-title="worldCam",Vòng xoay Di?n Biên Ph? TPHCM
 https://livevn.piepme.com/camhls/14789.a6a2cdaedb0e4a62b8307d232370f4ff_720p/index.m3u8
-#EXTINF:-1 group-title="WORLD_webcam_MIX",Warnem?nde Am Strom
+#EXTINF:-1 group-title="worldCam",Warnem?nde Am Strom
 https://ch-fra-n2.livespotting.com/vpu/oq57fxnt/mciwlhsf_720.m3u8
-#EXTINF:-1 group-title="PORTUGAL_webcam",Zambujeira do Mar
+#EXTINF:-1 group-title="portugal",Zambujeira do Mar
 https://video-auth1.iol.pt/beachcam/zambujeira/playlist.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",??????? 1
+#EXTINF:-1 group-title="russia",??????? 1
 https://streamer.devnet.rs/hls/trgrepublike.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",??????? 2
+#EXTINF:-1 group-title="russia",??????? 2
 https://streamer.devnet.rs/hls/gazela.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",??????? 3
+#EXTINF:-1 group-title="russia",??????? 3
 https://streamer.devnet.rs/hls/pancevac.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",??????? 4
+#EXTINF:-1 group-title="russia",??????? 4
 https://streamer.devnet.rs/hls/ada.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",??????? 5
+#EXTINF:-1 group-title="russia",??????? 5
 https://streamer.devnet.rs/hls/pupina.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",??????? 6
+#EXTINF:-1 group-title="russia",??????? 6
 https://streamer.devnet.rs/hls/autokomanda.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",??????? 8
+#EXTINF:-1 group-title="russia",??????? 8
 https://streamer.devnet.rs/hls/slavija.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",??????? 9
+#EXTINF:-1 group-title="russia",??????? 9
 https://streamer.devnet.rs/hls/trgnikole.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",??????? 11
+#EXTINF:-1 group-title="russia",??????? 11
 https://streamer.devnet.rs/hls/takovska.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",??????? 12
+#EXTINF:-1 group-title="russia",??????? 12
 https://streamer.devnet.rs/hls/bogoslovija.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",??????? 13
+#EXTINF:-1 group-title="russia",??????? 13
 https://streamer.devnet.rs/hls/opstinanbg.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",??????? 14
+#EXTINF:-1 group-title="russia",??????? 14
 https://streamer.devnet.rs/hls/genex.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",??????? 15
+#EXTINF:-1 group-title="russia",??????? 15
 https://streamer.devnet.rs/hls/zeleznicka.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",??????? 16
+#EXTINF:-1 group-title="russia",??????? 16
 https://streamer.devnet.rs/hls/despotastefana.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",??????? 17
+#EXTINF:-1 group-title="russia",??????? 17
 https://streamer.devnet.rs/hls/vuk.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",????? - ????????
+#EXTINF:-1 group-title="russia",????? - ????????
 http://ignet.lt:8888/live/test/index.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",??????????
+#EXTINF:-1 group-title="russia",??????????
 http://wowza01.newmedia.lu:1935/cita/cita_a1/playlist.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",??????????
+#EXTINF:-1 group-title="russia",??????????
 http://wowza01.newmedia.lu:1935/cita/cita_a1/HasBahCa.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",?????????? 1
+#EXTINF:-1 group-title="russia",?????????? 1
 http://5b8d2cbe62ad6.streamlock.net:1935/live/eernewoude.stream/playlist.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",?????????? 3
+#EXTINF:-1 group-title="russia",?????????? 3
 https://5d881567b7568.streamlock.net/live/Steenuil2Binnen.stream/chunklist.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",?????????? 10
+#EXTINF:-1 group-title="russia",?????????? 10
 https://5d881567b7568.streamlock.net/live/Slechtvalk1Buiten.stream/playlist.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",?????????? 11
+#EXTINF:-1 group-title="russia",?????????? 11
 https://5d881567b7568.streamlock.net/live/Kerkuil1Binnen.stream/chunklist.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",?????????? 13
+#EXTINF:-1 group-title="russia",?????????? 13
 https://5d881567b7568.streamlock.net/live/Kerkuil1Buiten.stream/playlist.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",???????? 1
+#EXTINF:-1 group-title="russia",???????? 1
 http://stream.kukaj.se/stream/7/video.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",???????? 2
+#EXTINF:-1 group-title="russia",???????? 2
 http://stream.strba.sk:1935/strba/VYHLAD_SKOK.stream/HasBahCa.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",???????? 3
+#EXTINF:-1 group-title="russia",???????? 3
 http://stream.profi-net.sk:1935/tmr/STREAM33.stream/HasBahCa.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",???????? 3
+#EXTINF:-1 group-title="russia",???????? 3
 http://stream.profi-net.sk:1935/tmr/STREAM33.stream/playlist.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",???????? 6
+#EXTINF:-1 group-title="russia",???????? 6
 http://stream.profi-net.sk:1935/tmr/STREAM43.stream/playlist.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",???????? 10
+#EXTINF:-1 group-title="russia",???????? 10
 http://kukaj.profi-net.sk:1935/live/PLAMIENKA2.stream/chunklist.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",???????? 11
+#EXTINF:-1 group-title="russia",???????? 11
 http://stream.profi-net.sk:1935/tmr/STREAM3.stream/HasBahCa.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",???????? 11
+#EXTINF:-1 group-title="russia",???????? 11
 http://stream.profi-net.sk:1935/tmr/STREAM3.stream/playlist.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",???????? 12
+#EXTINF:-1 group-title="russia",???????? 12
 http://parksnow.zivekamery.sk:1935/donovaly/DONOVALY.stream/HasBahCa.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",???????? 12
+#EXTINF:-1 group-title="russia",???????? 12
 http://parksnow.zivekamery.sk:1935/donovaly/DONOVALY.stream/playlist.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",???????? 13
+#EXTINF:-1 group-title="russia",???????? 13
 http://stream.strba.sk:1935/strba/VYHLAD_NOVESTRB.stream/HasBahCa.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",???????? 13
+#EXTINF:-1 group-title="russia",???????? 13
 http://stream.strba.sk:1935/strba/VYHLAD_NOVESTRB.stream/playlist.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",???????? 14
+#EXTINF:-1 group-title="russia",???????? 14
 http://stream.profi-net.sk:1935/tmr/STREAM39.stream/HasBahCa.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",???????? 16
+#EXTINF:-1 group-title="russia",???????? 16
 http://stream.kukaj.se/stream/1/video.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",???????? 18
+#EXTINF:-1 group-title="russia",???????? 18
 http://stream.kukaj.se/stream/3/video.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",?????? 1
+#EXTINF:-1 group-title="russia",?????? 1
 http://pravoslav.tv:90/hlsplay/live.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",????? - ????????
+#EXTINF:-1 group-title="russia",????? - ????????
 http://live.idnes.cz/slow/planespotting/HasBahCa.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",????? - ????????
+#EXTINF:-1 group-title="russia",????? - ????????
 http://live.idnes.cz/slow/planespotting_720p/HasBahCa.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",????? - ????????
+#EXTINF:-1 group-title="russia",????? - ????????
 http://live.idnes.cz/slow/planespotting/playlist.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",????? - ????????
+#EXTINF:-1 group-title="russia",????? - ????????
 http://live.idnes.cz/slow/hrosi/playlist.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",????? - ?/? ?????? ???????
+#EXTINF:-1 group-title="russia",????? - ?/? ?????? ???????
 http://live.idnes.cz/slow/jaromer/playlist.m3u8
-#EXTINF:-1 group-title="RUS_exCCCP_webcam",???????
+#EXTINF:-1 group-title="russia",???????
 http://stream02.vikingsecurity.ee:1935/otsep11/cam9108/playlist.m3u8
