@@ -1,30 +1,32 @@
 #EXTM3U
 #EXTINF:-1 group-title="beinSPOR1",beinsports1-a
-https://css.d6e3ess4e065k2.help//beyin1/tracks-v1a1/mono.m3u8
+http://92.5.166.217:8087/bs1hd
 #EXTINF:-1 group-title="beinSPOR1",beinsports1-b
-https://andro.evrenesoglu151.click/checklist/androstreamliveexn.m3u8
+http://92.5.166.217/beinsportskutu1
 #EXTINF:-1 group-title="beinSPOR1",beinsports1-c
 https://andro.evrenesoglu151.click/checklist/androstreamliveexn1.m3u8
 #EXTINF:-1 group-title="beinSPOR1",beinsports1-d
-http://92.5.166.217:8087/bs1hd
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1hdturkey.m3u8
 #EXTINF:-1 group-title="beinSPOR1",beinsports1-e
 https://andro.evrenesoglu101.click/checklist/androstreamlivebs1.m3u8
 #EXTINF:-1 group-title="beinSPOR1",beinsports1-f
-https://css.d6e3ess4e065k2.help//beyin1/tracks-v1a1/mono.m3u8
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-1.m3u8
 #EXTINF:-1 group-title="beinSPOR1",beinsports1-g
 https://andro.evrenesoglu151.click/checklist/androstreamlivebiraz1.m3u8
 #EXTINF:-1 group-title="beinSPOR1",beinsports1-h
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/teyzeniyerim1/b1local.m3u8
+https://css.d6e3ess4e065k2.help//beyin1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="beinSPOR1",beinsports1-k
 https://raw.githubusercontent.com/dusidiyavocka/Zeus/refs/heads/main/Aren1.m3u8
+#EXTINF:-1 group-title="beinSPOR1",beinsports1-l
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1plus.m3u8
 #EXTINF:-1 group-title="beinSPOR1",beinsports1-m
 https://bc4livecdn1001.shop/601/index.m3u8?md5=uzhjzesiy25PdF9WWAOu2Q&expires=1796721704
 #EXTINF:-1 group-title="beinSPOR1",beinsports1-n
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-1.m3u8
 #EXTINF:-1 group-title="beinSPOR1",beinsports1-p
-https://css.d6e3ess4e065k2.help//beyin1/tracks-v1a1/mono.m3u8
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports8kfeed.m3u8
 #EXTINF:-1 group-title="beinSPOR1",beinsports1-r
-http://92.5.166.217/beinsportskutu1
+https://andro.evrenesoglu151.click/checklist/androstreamliveexn.m3u8
 #EXTINF:-1 group-title="beinSPOR1",beinsports1-s
 https://andro.evrenesoglu151.click/checklist/androstreamlivebiraz1.m3u8
 #EXTINF:-1 group-title="beinSPOR1",beinsports1-t
@@ -33,6 +35,8 @@ https://andro.evrenesoglu101.click/checklist/androstreamliveexn.m3u8
 https://andro.evrenesoglu101.click/checklist/androstreamliveexn1.m3u8
 #EXTINF:-1 group-title="beinSPOR1",beinsports1-y
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-1.m3u8
+#EXTINF:-1 group-title="beinSPOR1",beinsports1-z
+https://css.d6e3ess4e065k2.help//b3/tracks-v1a1/mono.m3u8
 
 
 #EXTINF:-1 group-title="beinSPOR2",beinsports2-a
@@ -329,6 +333,42 @@ https://andro.evrenesoglu151.click/checklist/androstreamlivets4.m3u8
 https://andro.evrenesoglu151.click/checklist/androstreamlivesm1.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="MixSpor", smartsport 2-M
 https://andro.evrenesoglu151.click/checklist/androstreamlivesm2.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-1-HD.png" group-title="vavoo-Spor", beinsports 1a
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/bein1sd360p.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-1-HD.png" group-title="vavoo-Spor", beinsports 1b
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/bein1sd480p.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-1-HD.png" group-title="vavoo-Spor", beinsports 1c
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsport1sd.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-1-HD.png" group-title="vavoo-Spor", beinsports 1d
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-1-HD.png" group-title="vavoo-Spor", beinsports 1e
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports150fps.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-1-HD.png" group-title="vavoo-Spor", beinsports 1f
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1720p.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-1-HD.png" group-title="vavoo-Spor", beinsports 1g
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1720pfeed.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-1-HD.png" group-title="vavoo-Spor", beinsports 1h
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1h265.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-1-HD.png" group-title="vavoo-Spor", beinsports 1k
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1hdturkey.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-1-HD.png" group-title="vavoo-Spor", beinsports 1l
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1liveduringeventsonly.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-1-HD.png" group-title="vavoo-Spor", beinsports 1m
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports1plus.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-1-HD.png" group-title="vavoo-Spor", beinsports 1n
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports4kfeedkutu.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-1-HD.png" group-title="vavoo-Spor", beinsports 1p
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports4kfeeduydu.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-1-HD.png" group-title="vavoo-Spor", beinsports 1r
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports720pfeed.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-1-HD.png" group-title="vavoo-Spor", beinsports 1s
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsportsfeedozelfeedyayin.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-1-HD.png" group-title="vavoo-Spor", beinsports 1t
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports8kfeed.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-1-HD.png" group-title="vavoo-Spor", beinsports 1y
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsporthaber.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="atomSPOR", beinsports 1
