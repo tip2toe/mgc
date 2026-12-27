@@ -1,10 +1,4 @@
 ﻿#EXTM3U
-#EXTINF:-1 group-title="Catcast",Yaban Hayati
-https://yt1-m3u8-redirect.onrender.com/sunarproje/yaban-hayat.m3u8
-#EXTINF:-1 group-title="Catcast",Nature Time Türkçe
-https://yt1-m3u8-redirect.onrender.com/sunarproje/naturetime.m3u8
-#EXTINF:-1 group-title="Catcast",Nature Time Türkçe 2
-https://yt1-m3u8-redirect.onrender.com/sunarproje/naturetime2.m3u8
 #EXTINF:-1 group-title="Catcast",Sirius Planet
 https://raw.githubusercontent.com/k33n26/stream/refs/heads/main/catcast/siriusplanet.m3u8
 #EXTINF:-1 group-title="Catcast",Sirius NATURE
