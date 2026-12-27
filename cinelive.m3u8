@@ -25,21 +25,19 @@ https://yayin.venomlink.com/live/mystream/index.m3u8
 http://line.watchtivo-8k.com/play/live.php?mac=00:1A:79:5E:89:74&stream=197130&extension=m3u8
 #EXTINF:-1 group-title="Flm-dzi",13.FILMSCREEN
 https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
-#EXTINF:-1 group-title="Flm-dzi"14.SDMFilm & Dizi
+#EXTINF:-1 group-title="Flm-dzi",14.SDM
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Flm-dzi",15.Dizi Film TV
-https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/1.m3u8
-#EXTINF:-1 group-title="Flm-dzi",16.Saban TV
+#EXTINF:-1 group-title="Flm-dzi",15.Saban TV
 https://canaktv.sabantv.net:3996/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",17.TABII-TV
+#EXTINF:-1 group-title="Flm-dzi",16.TABII-TV
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8
-#EXTINF:-1 group-title="Flm-dzi",18. B Film & Dizi
+#EXTINF:-1 group-title="Flm-dzi",17. B TV
 https://ip44.radyotelekomtv.com:3958/hybrid/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",19. Deniz Film & Dizi
+#EXTINF:-1 group-title="Flm-dzi",18. Deniz POSTASI
 https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/chunks.m3u8
-#EXTINF:-1 group-title="Flm-dzi",20. Isviçre TV
+#EXTINF:-1 group-title="Flm-dzi",19. Isviçre TV
 https://i41.ozelip.com:3269/hybrid/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",21.CENNET MAHALLESI TV
+#EXTINF:-1 group-title="Flm-dzi",20.CENNET MAHALLESI TV
 https://playlist.fasttvcdn.com/pl/3k4ks1xutgm1fve4w1r6vq/cennetmahallesi/playlist/0.m3u8
-#EXTINF:-1 group-title="Flm-dzi",22.TRT NOSTALJI TV
+#EXTINF:-1 group-title="Flm-dzi",21.TRT NOSTALJI TV
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0.m3u8
