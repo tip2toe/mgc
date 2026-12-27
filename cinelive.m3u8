@@ -1,63 +1,45 @@
 ﻿#EXTM3U
-#EXTINF:-1 group-title="Flm-dzi",1. Vizon West1
+#EXTINF:-1 group-title="Flm-dzi",1. Vizon West
 https://vizon8.cinemax6.com:3852/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",2. Vizon West2
-https://vizon8.cinemax6.com:3852/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",3. Vizon Gold1
+#EXTINF:-1 group-title="Flm-dzi",2. Vizon Gold
 https://vizon7.cinemax6.com:3936/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",4. Vizon Gold2
-https://vizon7.cinemax6.com:3936/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",5. Vizon Aile1
+#EXTINF:-1 group-title="Flm-dzi",3. Vizon Aile
 https://vizon9.cinemax6.com:3725/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",6. Vizon Aile2
-https://vizon9.cinemax6.com:3725/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",7. Vizon Türk1
+#EXTINF:-1 group-title="Flm-dzi",4. Vizon Türk
 https://vizon1.cinemax6.com:3557/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",8. Vizon Türk2
-https://vizon1.cinemax6.com:3557/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",9. Sony Sinema1
+#EXTINF:-1 group-title="Flm-dzi",5. Sony Sinema
 https://vizon1.cinemax6.com:3553/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",10. Sony Sinema2
-https://vizon1.cinemax6.com:3553/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",11. Movie Yerli1
+#EXTINF:-1 group-title="Flm-dzi",6. Movie Yerli
 https://vizon.cinemax6.com:3189/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",12. Movie Yerli2
-https://vizon.cinemax6.com:3189/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",13. Sony Türk1
+#EXTINF:-1 group-title="Flm-dzi",7. Sony Türk
 https://vizon8.cinemax6.com:3246/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",14. Sony Türk1
-https://vizon8.cinemax6.com:3246/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",15. Film TV
+#EXTINF:-1 group-title="Flm-dzi",8. Film TV
 https://ip.akkontv.com:3205/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",16. Film TV
-https://ip.akkontv.com:3205/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",17. Sony Mutfak1
+#EXTINF:-1 group-title="Flm-dzi",9. Sony Mutfak
 https://vizon9.cinemax6.com:3136/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",18. Sony Mutfak2
-https://vizon9.cinemax6.com:3136/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",19. Cine 6
+#EXTINF:-1 group-title="Flm-dzi",10. Cine 6
 https://vizon.cinemax6.com:3519/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",20. FIX TV
+#EXTINF:-1 group-title="Flm-dzi",11. FIX TV
 https://yayin.venomlink.com/live/mystream/index.m3u8
-#EXTINF:-1 group-title="Flm-dzi",21.Sinematv 1
+#EXTINF:-1 group-title="Flm-dzi",12.Sinematv 1
 http://line.watchtivo-8k.com/play/live.php?mac=00:1A:79:5E:89:74&stream=197130&extension=m3u8
-#EXTINF:-1 group-title="Flm-dzi",22.FILMSCREEN
+#EXTINF:-1 group-title="Flm-dzi",13.FILMSCREEN
 https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
-#EXTINF:-1 group-title="Flm-dzi",23.SDMFilm & Dizi
+#EXTINF:-1 group-title="Flm-dzi"14.SDMFilm & Dizi
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Flm-dzi",24.Dizi Film TV
+#EXTINF:-1 group-title="Flm-dzi",15.Dizi Film TV
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/1.m3u8
-#EXTINF:-1 group-title="Flm-dzi",25.Saban TV
+#EXTINF:-1 group-title="Flm-dzi",16.Saban TV
 https://canaktv.sabantv.net:3996/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",26.TABII-TV
+#EXTINF:-1 group-title="Flm-dzi",17.TABII-TV
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8
-#EXTINF:-1 group-title="Flm-dzi",27. B Film & Dizi
+#EXTINF:-1 group-title="Flm-dzi",18. B Film & Dizi
 https://ip44.radyotelekomtv.com:3958/hybrid/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",28. Deniz Film & Dizi
+#EXTINF:-1 group-title="Flm-dzi",19. Deniz Film & Dizi
 https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/chunks.m3u8
-#EXTINF:-1 group-title="Flm-dzi",29. Isviçre TV
+#EXTINF:-1 group-title="Flm-dzi",20. Isviçre TV
 https://i41.ozelip.com:3269/hybrid/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",30.CENNET MAHALLESI TV
+#EXTINF:-1 group-title="Flm-dzi",21.CENNET MAHALLESI TV
 https://playlist.fasttvcdn.com/pl/3k4ks1xutgm1fve4w1r6vq/cennetmahallesi/playlist/0.m3u8
-#EXTINF:-1 group-title="Flm-dzi",31.TRT NOSTALJI TV
+#EXTINF:-1 group-title="Flm-dzi",22.TRT NOSTALJI TV
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0.m3u8
