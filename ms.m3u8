@@ -47,7 +47,7 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/BEIN
 https://bc4livecdn1001.shop/604/index.m3u8?md5=iBgPG8dCC_mkwvIIQIuKjA&expires=1796721704
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-4-HD.png" group-title="beinSPOR4", beinsports 4b
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/BEIN%20SPORTS%204-M.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-4-HD.png" group-title="beinSPOR4", beinsports 4c
+
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-5-HD.png" group-title="beinSPOR5", beinsports 5a
@@ -81,7 +81,7 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/SMAR
 #EXTINF:-1 group-title="sSPOR",sSPOR 1
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/S%20SPORT%201-M.m3u8
 #EXTINF:-1 group-title="sSPOR",sSPOR 2
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/S%20SPORT%201-M.m3u8
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/S%20SPORT%202-M.m3u8
 
 
 #EXTINF:-1 group-title="tivibuspor",tivibuspor
