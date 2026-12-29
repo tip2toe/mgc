@@ -31,9 +31,9 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/BEIN
 https://bc4livecdn1001.shop/602/index.m3u8?md5=iBgPG8dCC_mkwvIIQIuKjA&expires=1796721704
 #EXTINF:-1 group-title="beinSPOR2",beinsports2-b
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/BEIN%20SPORTS%202-M.m3u8
-#EXTINF:-1 group-title="beinSPOR2",beinsports2-e
+#EXTINF:-1 group-title="beinSPOR2",beinsports2-c
 https://andro.evrenesoglu151.click/checklist/androstreamlivebs2.m3u8
-#EXTINF:-1 group-title="beinSPOR2",beinsports2-f
+#EXTINF:-1 group-title="beinSPOR2",beinsports2-d
 https://andro.evrenesoglu101.click/checklist/androstreamlivebs2.m3u8
 
 
@@ -66,9 +66,9 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/BEIN
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/BEIN%20SPORTS%20MAX%202-M.m3u8
 
 
-#EXTINF:-1 group-title="euroSPOR",euroSports 1
+#EXTINF:-1 group-title="euroSPORT",euroSports 1
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/EURO%20SPORT%201-M.m3u8
-#EXTINF:-1 group-title="euroSPOR",euroSports 2
+#EXTINF:-1 group-title="euroSPORT",euroSports 2
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/EURO%20SPORT%202-M.m3u8
 
 
@@ -139,75 +139,13 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/EXXE
 
 
 
-#EXTINF:-1 group-title="MAXspor",beIN Sports 1
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/teyzeniyerim1/b1local.m3u8
-#EXTINF:-1 group-title="MAXspor",beIN Sports 2
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/teyzeniyerim1/b2.m3u8
-#EXTINF:-1 group-title="MAXspor",beIN Sports 3
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/teyzeniyerim1/b3.m3u8
-#EXTINF:-1 group-title="MAXspor",beIN Sports 4
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/teyzeniyerim1/b4.m3u8
-#EXTINF:-1 group-title="MAXspor",beINSportsMax 1
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/teyzeniyerim1/b1max.m3u8
-#EXTINF:-1 group-title="MAXspor",beINSportsMax 2
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/teyzeniyerim1/b2max.m3u8
-
-
-
-#EXTINF:-1 group-title="MAXspor",euroSports 1
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/teyzeniyerim1/euro1.m3u8
-#EXTINF:-1 group-title="MAXspor",euroSports 2
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/teyzeniyerim1/euro2.m3u8
-
-
-#EXTINF:-1 group-title="MAXspor",SmartSports 1
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/teyzeniyerim1/smart1.m3u8
-#EXTINF:-1 group-title="MAXspor",SmartSports 2
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/teyzeniyerim1/smart2.m3u8
-
-
-#EXTINF:-1 group-title="MAXspor",SSport 1
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/teyzeniyerim1/s1.m3u8
-#EXTINF:-1 group-title="MAXspor",SSport 2
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/teyzeniyerim1/s2.m3u8
-
-
-#EXTINF:-1 group-title="MAXspor",tivibuspor1
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/teyzeniyerim1/tivibu1.m3u8
-#EXTINF:-1 group-title="MAXspor",tivibuspor2
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/teyzeniyerim1/tivibu2.m3u8
-#EXTINF:-1 group-title="MAXspor",tivibuspor3
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/teyzeniyerim1/tivibu3.m3u8
-#EXTINF:-1 group-title="MAXspor",tivibuspor4
-https://andro.evrenesoglu151.click/checklist/androstreamlivets4.m3u8
-
-
-#EXTINF:-1 group-title="MAXspor",tabiispor1
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/teyzeniyerim1/tabii1.m3u8
-#EXTINF:-1 group-title="MAXspor",tabiispor2
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/teyzeniyerim1/tabii2.m3u8
-#EXTINF:-1 group-title="MAXspor",tabiispor3
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/teyzeniyerim1/tabii3.m3u8
-#EXTINF:-1 group-title="MAXspor",tabiispor4
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/teyzeniyerim1/tabii4.m3u8
-#EXTINF:-1 group-title="MAXspor",tabiispor5
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/teyzeniyerim1/tabii5.m3u8
-#EXTINF:-1 group-title="MAXspor",tabiispor6
-https://raw.githubusercontent.com/panorea744/stawerlo/refs/heads/main/teyzeniyerim1/tabii6.m3u8
-
-
-
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="MixSpor", beinsports 1-a
-https://css.d6e3ess4e065k2.help//beyin1/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="MixSpor", beinsports 1-b
-https://css.d6e3ess4e065k2.help//beyin1/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="MixSpor", beinsports 1-c
 https://andro.evrenesoglu151.click/checklist/androstreamliveexn.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="MixSpor", beinsports 1-d
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="MixSpor", beinsports 1-b
 https://andro.evrenesoglu151.click/checklist/androstreamliveexn1.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="MixSpor", beinsports 1-e
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="MixSpor", beinsports 1-c
 https://andro.evrenesoglu151.click/checklist/androstreamlivebiraz1.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="MixSpor", beinsports 1-f
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="MixSpor", beinsports 1-d
 https://andro.evrenesoglu151.click/checklist/androstreamlivebs1.m3u8
 
 
@@ -223,21 +161,6 @@ https://andro.evrenesoglu101.click/checklist/androstreamlivebiraz1.m3u8
 https://andro.evrenesoglu101.click/checklist/androstreamlivebs1.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://r.resimlink.com/5Y8y9AQ1iJ.jpg" group-title="MixSpor" ,BeIN Sports 4K
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)
-#EXTVLCOPT:http-origin=https://www.atomsportv520.top
-#EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
-https://css.d6e3ess4e065k2.help//beyin1/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-logo="https://r.resimlink.com/5Y8y9AQ1iJ.jpg" group-title="MixSpor" ,BeIN Sports HD 1
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5)
-http://92.5.166.217:8087/bs1hd
-
-
-#EXTINF:-1 tvg-logo="https://r.resimlink.com/5Y8y9AQ1iJ.jpg" group-title="MixSpor" ,BeIN Sports FHD 1
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)
-http://92.5.166.217/beinsportskutu1
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-1-HD.png" group-title="MixSpor", beinsports 1-M
 https://andro.evrenesoglu151.click/checklist/androstreamlivebiraz1.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-1-HD.png" group-title="MixSpor", beinsports 1-M2
@@ -247,47 +170,21 @@ https://andro.evrenesoglu151.click/checklist/androstreamlivebs2.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-2-HD.png" group-title="MixSpor", beinsports 2a
 https://css.d6e3ess4e065k2.help//b2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-2-HD.png" group-title="MixSpor", beinsports 2b
-https://zeus645423.cfd/b2/index.txt
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-2-HD.png" group-title="MixSpor", beinsports 2c
-
 https://andro.evrenesoglu151.click/checklist/androstreamlivebs2.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-3-HD.png" group-title="MixSpor", beinsports 3-M
-https://andro.evrenesoglu151.click/checklist/androstreamlivebs3.m3u8
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-3-HD.png" group-title="MixSpor", beinsports 3a
 https://css.d6e3ess4e065k2.help//b3/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-3-HD.png" group-title="MixSpor", beinsports 3b
-https://zeus645423.cfd/b3/index.txt
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-3-HD.png" group-title="MixSpor", beinsports 3c
-https://andro.evrenesoglu151.click/checklist/androstreamlivebs3.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-4-HD.png" group-title="MixSpor", beinsports 4-M
-https://andro.evrenesoglu151.click/checklist/androstreamlivebs4.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-4-HD.png" group-title="MixSpor", beinsports 4a
 https://css.d6e3ess4e065k2.help//b4/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-4-HD.png" group-title="MixSpor", beinsports 4b
-https://zeus645423.cfd/b4/index.txt
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-4-HD.png" group-title="MixSpor", beinsports 4c
-https://andro.evrenesoglu151.click/checklist/androstreamlivebs4.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-5-HD.png" group-title="MixSpor", beinsports 5-M
 https://andro.evrenesoglu151.click/checklist/androstreamlivebs5.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-4-HD.png" group-title="MixSpor", beinsports 5a
 https://css.d6e3ess4e065k2.help//b5/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-4-HD.png" group-title="MixSpor", beinsports 5b
-https://zeus645423.cfd/b5/index.txt
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-5-HD.png" group-title="MixSpor", beinsports 5c
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/main/logo/beIN-SPORTS-5-HD.png" group-title="MixSpor", beinsports 5b
 https://andro.evrenesoglu151.click/checklist/androstreamlivebs5.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/logo/beIN-SPORTS-MAX-1-HD.png" group-title="MixSpor", beinsports MAX 1-M
-https://andro.evrenesoglu151.click/checklist/androstreamlivebsm1.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/logo/beIN-SPORTS-MAX-1-HD.png" group-title="MixSpor", beinsports MAX 1-M2
-https://zeus645423.cfd/b1max/index.txt
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/logo/beIN-SPORTS-MAX-1-HD.png" group-title="MixSpor", beinsports MAX 2-M
-https://zeus645423.cfd/b2max/index.txt
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/logo/beIN-SPORTS-MAX-1-HD.png" group-title="MixSpor", beinsports MAX 2-M2
-https://andro.evrenesoglu151.click/checklist/androstreamlivebsm2.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="MixSpor", Ssport 1-M
@@ -383,59 +280,38 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/s-spor
 https://b.xaomi.workers.dev/beinsports1
 #EXTINF:-1 group-title="Bispor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports1.png",beIN Sports 1
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-1.m3u8
-#EXTINF:-1 tvg-name="beIN Sports 1" group-title="Bispor",beIN Sports 1
-#EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
-https://ds.s4r1tss9e06500.help//beyin1/tracks-v1a1/mono.m3u8
 
 
-#EXTINF:-1 tvg-name="beIN Sports 2" group-title="Bispor",beIN Sports 2
-#EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
-https://ds.s4r1tss9e06500.help//b2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Bispor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports2.png",beIN Sports 2
 https://b.xaomi.workers.dev/beinsports2
 #EXTINF:-1 group-title="Bispor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports2.png",beIN Sports 2
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-2.m3u8
 
 
-#EXTINF:-1 tvg-name="beIN Sports 3" group-title="Bispor",beIN Sports 3
-#EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
-https://ds.s4r1tss9e06500.help//b3/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Bispor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports3.png",beIN Sports 3
 https://b.xaomi.workers.dev/beinsports3
 #EXTINF:-1 group-title="Bispor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports3.png",beIN Sports 3
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-3.m3u8
 
 
-#EXTINF:-1 tvg-name="beIN Sports 4" group-title="Bispor",beIN Sports 4
-#EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
-https://ds.s4r1tss9e06500.help//b4/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Bispor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports4.png",beIN Sports 4
 https://b.xaomi.workers.dev/beinsports4
 #EXTINF:-1 group-title="Bispor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports4.png",beIN Sports 4
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-4.m3u8
 
 
-#EXTINF:-1 tvg-name="beIN Sports 5" group-title="Bispor",beIN Sports 5
-#EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
-https://ds.s4r1tss9e06500.help//b5/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Bispor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports5.png",beIN Sports 5
 https://b.xaomi.workers.dev/beinsports5
 #EXTINF:-1 group-title="Bispor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsports5.png",beIN Sports 5
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-5.m3u8
 
 
-#EXTINF:-1 tvg-name="beIN Sports Max 1" group-title="Bispor",beIN Sports Max 1
-#EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
-https://ds.s4r1tss9e06500.help//bm1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Bispor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsportsmax1.png",beIN Sports Max 1
 https://b.xaomi.workers.dev/beinsportsmax
 #EXTINF:-1 group-title="Bispor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsportsmax1.png",beIN Sports Max 1
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-max-1.m3u8
 
 
-#EXTINF:-1 tvg-name="beIN Sports Max 2" group-title="Bispor",beIN Sports Max 2
-#EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
-https://ds.s4r1tss9e06500.help//bm2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Bispor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsportsmax2.png",beIN Sports Max 2
 https://b.xaomi.workers.dev/beinsportsmax2
 #EXTINF:-1 group-title="Bispor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/beinsportsmax2.png",beIN Sports Max 2
@@ -443,193 +319,15 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-s
 
 
 #EXTINF:-1 group-title="Bispor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/ssport1.png",Ssport1
-#EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
-https://ds.s4r1tss9e06500.help//ss/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Bispor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/ssport1.png",Ssport1
 https://b.xaomi.workers.dev/ssport
 #EXTINF:-1 group-title="Bispor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/ssport1.png",Ssport1
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/s-sport.m3u8
 
 
-#EXTINF:-1 tvg-name="S Sport 2" group-title="Bispor",Ssport2
-#EXTVLCOPT:http-referrer=https://www.atomsportv520.top/
-https://ds.s4r1tss9e06500.help//ss2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Bispor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/ssport2.png",Ssport2
 https://b.xaomi.workers.dev/ssport2
 #EXTINF:-1 group-title="Bispor"tvg-id="" tvg-logo="https://raw.githubusercontent.com/abdcev/lists/refs/heads/main/image/ssport2.png",Ssport2
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/s-sport-2.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:beIN Sport 1 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamlivebiraz1.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:beIN Sport 1 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamlivebs1.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:beIN Sport 2 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamlivebs2.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:beIN Sport 3 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamlivebs3.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:beIN Sport 4 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamlivebs4.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:beIN Sport 5 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamlivebs5.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:beIN Sport Max 1 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamlivebsm1.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:beIN Sport Max 2 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamlivebsm2.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:S Sport 1 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamlivess1.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:S Sport 2 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamlivess2.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Tivibu Sport HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamlivets.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Tivibu Sport 1 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamlivets1.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Tivibu Sport 2 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamlivets2.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Tivibu Sport 3 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamlivets3.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Tivibu Sport 4 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamlivets4.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Smart Sport 1 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamlivesm1.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Smart Sport 2 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamlivesm2.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Euro Sport 1 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamlivees1.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Euro Sport 2 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamlivees2.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Exxen HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamliveexn.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Exxen 1 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamliveexn1.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Exxen 2 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamliveexn2.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Exxen 3 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamliveexn3.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Exxen 4 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamliveexn4.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Exxen 5 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamliveexn5.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Exxen 6 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamliveexn6.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Exxen 7 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamliveexn7.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Exxen 8 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.lordy269.click/checklist/androstreamliveexn8.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:beIN Sport 1 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamlivebiraz1.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:beIN Sport 1 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamlivebs1.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:beIN Sport 2 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamlivebs2.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:beIN Sport 3 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamlivebs3.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:beIN Sport 4 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamlivebs4.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:beIN Sport 5 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamlivebs5.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:beIN Sport Max 1 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamlivebsm1.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:beIN Sport Max 2 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamlivebsm2.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:S Sport 1 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamlivess1.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:S Sport 2 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamlivess2.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Tivibu Sport HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamlivets.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Tivibu Sport 1 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamlivets1.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Tivibu Sport 2 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamlivets2.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Tivibu Sport 3 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamlivets3.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Tivibu Sport 4 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamlivets4.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Smart Sport 1 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamlivesm1.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Smart Sport 2 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamlivesm2.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Euro Sport 1 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamlivees1.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Euro Sport 2 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamlivees2.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Exxen HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamliveexn.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Exxen 1 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamliveexn1.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Exxen 2 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamliveexn2.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Exxen 3 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamliveexn3.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Exxen 4 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamliveexn4.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Exxen 5 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamliveexn5.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Exxen 6 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamliveexn6.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Exxen 7 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamliveexn7.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="Andro-Panel", TR:Exxen 8 HD
-#EXTVLCOPT:http-referrer=https://mahsunsports52.xyz/
-https://andro.fatherhasarrived.site/checklist/androstreamliveexn8.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/8xzjgqv.jpg" group-title="renconnect",beIN Sports 1
