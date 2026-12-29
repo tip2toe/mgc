@@ -1,4 +1,6 @@
 ﻿#EXTM3U
+#EXTINF:-1 ,Home 4K UHD
+http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8
 #EXTINF:-1 ,braza cafe
 https://rtmp.streams.ovh:1936/barazarelax/barazarelax/playlist.m3u8
 #EXTINF:-1 ,relax hd
