@@ -29,6 +29,54 @@ https://kamerayayin.ibb.istanbul/turistikcam/sultanahmet2.stream/chunklist_w2138
 https://kamerayayin.ibb.istanbul/turistikcam/taksim.stream/chunklist_w438961806.m3u8
 #EXTINF:-1 group-title="istanbul CAM",ULUS PARKI
 https://kamerayayin.ibb.istanbul/turistikcam/ulusparki.stream/chunklist_w103152354.m3u8
+#EXTINF:-1 group-title="worldCam",Varginha Airport
+http://cameras.interaviation.com.br/camera02/interaviation2.m3u8
+#EXTINF:-1 group-title="worldCam",Varginha Airport 2
+http://cameras.interaviation.com.br/camera01/interaviation1.m3u8
+#EXTINF:-1 group-title="worldCam",Düsseldorf Airport
+https://stream-5gw.1000eyes.de/cupertino/dusfcae.stream/chunklist_w1156644621.m3u8
+#EXTINF:-1 group-title="worldCam",Düsseldorf Airport
+https://stream-5gw.1000eyes.de/cupertino/dus5abb.stream/chunklist_w755876405.m3u8
+#EXTINF:-1 group-title="worldCam",Düsseldorf Airport
+https://stream-5gw.1000eyes.de/cupertino/dus1ba9.stream/chunklist_w1876655153.m3u8
+#EXTINF:-1 group-title="worldCam",Düsseldorf Airport
+https://stream-5gw.1000eyes.de/cupertino/dused0c.stream/chunklist_w2066635736.m3u8
+#EXTINF:-1 group-title="worldCam",Hamburg Airport
+https://stream-5gw.1000eyes.de/cupertino/hamDDFBCE.stream/chunklist_w1481263230.m3u8
+#EXTINF:-1 group-title="worldCam",Hamburg Airport
+https://stream-5gw.1000eyes.de/cupertino/hamDDD79C.stream/chunklist_w1499773673.m3u8
+#EXTINF:-1 group-title="worldCam",Hamburg Airport
+https://stream-5gw.1000eyes.de/cupertino/hamDDFB28.stream/chunklist_w872462835.m3u8
+#EXTINF:-1 group-title="worldCam",Hamburg Airport
+https://stream-5gw.1000eyes.de/cupertino/hamDD9CCF.stream/chunklist_w97481094.m3u8
+#EXTINF:-1 group-title="worldCam",Chiusdino Airfield
+https://kadath.ivotv.it/reteivo/aviocam1/chunks.m3u8
+#EXTINF:-1 group-title="worldCam",Chiusdino Airfield
+https://kadath.ivotv.it/reteivo/aviocam2/chunks.m3u8
+#EXTINF:-1 group-title="worldCam",Krakow International Airport
+https://hoktastream1.webcamera.pl/krakow_cam_66c146/krakow_cam_66c146.stream/chunks.m3u8
+#EXTINF:-1 group-title="worldCam",Lodz Airport
+https://cdn-3-go.toya.net.pl/kamery/lodz_lublinek1.m3u8
+#EXTINF:-1 group-title="worldCam",Lodz Airport
+https://cdn-3-go.toya.net.pl/kamery/lodz_lublinek2.m3u8
+#EXTINF:-1 group-title="worldCam",Lodz Airport
+https://cdn-3-go.toya.net.pl/kamery/lodz_lublinek3.m3u8
+#EXTINF:-1 group-title="worldCam",Nowy Sacz Lososina Dolna Airfield
+https://videocdn.km-net.pl/Lososina_Dolna/index.m3u8
+#EXTINF:-1 group-title="worldCam",Poprad-Tatry Airport
+https://hoktastream1.webcamera.pl/willawidokowa_cam_eefa62/willawidokowa_cam_eefa62.stream/chunks.m3u8
+#EXTINF:-1 group-title="worldCam",Barrow Walney Island Airport
+https://camsecure.uk/HLS/owenbayliss.m3u8
+#EXTINF:-1 group-title="worldCam",Leicester Airport
+https://camsecure.co/HLS/leicesterair.m3u8
+#EXTINF:-1 group-title="worldCam",Manchester City Airport
+https://camsecure.co/HLS/cityair.m3u8
+#EXTINF:-1 group-title="worldCam",Manchester City Airport
+https://camsecure.co/HLS/cityair2.m3u8
+#EXTINF:-1 group-title="worldCam",Manchester City Airport
+https://camsecure.co/HLS/cityair4.m3u8
+#EXTINF:-1 group-title="worldCam",Redhill Airport
+https://camsecure.co/HLS/cubair.m3u8
 #EXTINF:-1 group-title="worldCam",DüsseldorfCam1
 https://stream-5gw.1000eyes.de/cupertino/dusfcae.stream/chunklist_w1025293403.m3u8
 #EXTINF:-1 group-title="worldCam",DüsseldorfCam2
