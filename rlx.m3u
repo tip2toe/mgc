@@ -3,8 +3,6 @@
 https://rtmp.streams.ovh:1936/barazarelax/barazarelax/playlist.m3u8
 #EXTINF:-1 ,relax hd
 https://raw.githubusercontent.com/Zankyu1w0/xorak/refs/heads/main/catcast/relax-tvhd.m3u8
-#EXTINF:-1 ,travel hd
-http://cdn10.live-tv.od.ua:8081/leonovtv/test-abr/playlist.m3u8
 #EXTINF:-1 ,Dronetv 1
 https://airvuz-dronetv-1-de.tcl.wurl.tv/playlist.m3u8
 #EXTINF:-1 ,Dronetv 2
