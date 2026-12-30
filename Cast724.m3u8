@@ -43,12 +43,12 @@ https://v2.catcast.tv/content/50957/seg-27708705-v1-a1/index.m3u8
 https://v2.catcast.tv/content/50958/seg-27708705-v1-a1/index.m3u8
 #EXTINF:-1 group-title="CatCAST FLM",MINI5
 https://v2.catcast.tv/content/50959/seg-27708705-v1-a1/index.m3u8
+#EXTINF:-1 group-title="CatCAST FLM", JASON STATHAM
+https://catcast.ismailturret.workers.dev/playercinema-jasonstatham.m3u8
 #EXTINF:-1 group-title="CatCAST FLM", MARVEL MIX
 https://catcast.ismailturret.workers.dev/playercinema-marvel.m3u8
 #EXTINF:-1 group-title="CatCAST FLM", MARVEL 3
 https://catcast.ismailturret.workers.dev/playercinema-marvel3.m3u8
-#EXTINF:-1 group-title="CatCAST FLM", JASON STATHAM
-https://catcast.ismailturret.workers.dev/playercinema-jasonstatham.m3u8
 #EXTINF:-1 group-title="CatCAST FLM", PREMIUM 1
 https://catcast.ismailturret.workers.dev/playercinema-premium3.m3u8
 #EXTINF:-1 group-title="CatCAST FLM", PREMIUM 2
