@@ -1,32 +1,13 @@
 ﻿#EXTM3U
-#EXTINF:-1 group-title="Cinemia",1.Fx
-https://saran-live.ercdn.net/fx/index.m3u8
-#EXTINF:-1 group-title="Cinemia",2.Sinema Tv
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/2780830033f62b9d4a4669
-#EXTINF:-1 group-title="Cinemia",3.Sinema Tv 2
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/295060524599a0e2494fd
-#EXTINF:-1 group-title="Cinemia",4.Sinema Aksiyon
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/2246993811df5da1c0152b
-#EXTINF:-1 group-title="Cinemia",5.Sinema Yerli
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/239201347a28a02eb2603
-#EXTINF:-1 group-title="Cinemia",6.Sinema Aile
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/30005947634e6b4664fb0b
-#EXTINF:-1 group-title="Cinemia",7.Sinema 1001
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/27613851667b0cf470c1d7
-#EXTINF:-1 group-title="Cinemia",8.Sinema 1002
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/1076643856c5c88735393f
-#EXTINF:-1 group-title="Cinemia",9.Sinema Komedi
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/4407749499b6c2037cd18
-#EXTINF:-1 group-title="Cinemia",10.FILMSCREEN
+
+#EXTINF:-1 group-title="Cinemia",11.FILMSCREEN
 https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
-#EXTINF:-1 group-title="Cinemia",11.SDMSINEMA
+#EXTINF:-1 group-title="Cinemia",12.SDMSINEMA
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Cinemia",12.Dizi TV
+#EXTINF:-1 group-title="Cinemia",13.Dizi TV
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/1.m3u8
-#EXTINF:-1 group-title="Cinemia",13.Saban TV
+#EXTINF:-1 group-title="Cinemia",14.Saban TV
 https://canaktv.sabantv.net:3996/stream/play.m3u8
-#EXTINF:-1 group-title="Cinemia",14.Yesilçam TV
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/15843353838096cf65cb7d
 #EXTINF:-1 group-title="Cinemia",15.TABII-TV
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8
 #EXTINF:-1 group-title="Cinemia",16.B Sinema
