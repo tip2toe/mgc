@@ -1,46 +1,81 @@
 ﻿#EXTM3U
-#EXTINF:-1 group-title="Flm-dzi",1. Vizon West
-https://vizon8.cinemax6.com:3852/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",2. Vizon Gold
-https://vizon7.cinemax6.com:3936/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",3. Vizon Aile
-https://vizon9.cinemax6.com:3725/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",4. Vizon Türk
-https://vizon1.cinemax6.com:3557/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",5. Sony Sinema
-https://vizon1.cinemax6.com:3553/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",6. Movie Yerli
-https://vizon.cinemax6.com:3189/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",7. Sony Türk
-https://vizon8.cinemax6.com:3246/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",8. Film TV
-https://ip.akkontv.com:3205/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",9. Sony Mutfak
-https://vizon9.cinemax6.com:3136/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",10. Cine 6
-https://vizon.cinemax6.com:3519/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",11. FIX TV
-https://yayin.venomlink.com/live/mystream/index.m3u8
-#EXTINF:-1 group-title="Flm-dzi",12.Sinematv 1
-http://line.watchtivo-8k.com/play/live.php?mac=00:1A:79:5E:89:74&stream=197130&extension=m3u8
-#EXTINF:-1 group-title="Flm-dzi",13.FILMSCREEN
+#EXTINF:-1 group-title="Cinemia",1.Fx
+https://saran-live.ercdn.net/fx/index.m3u8
+#EXTINF:-1 group-title="Cinemia",2.Sinema Tv
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/2780830033f62b9d4a4669
+#EXTINF:-1 group-title="Cinemia",3.Sinema Tv 2
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/295060524599a0e2494fd
+#EXTINF:-1 group-title="Cinemia",4.Sinema Aksiyon
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/2246993811df5da1c0152b
+#EXTINF:-1 group-title="Cinemia",5.Sinema Yerli
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/239201347a28a02eb2603
+#EXTINF:-1 group-title="Cinemia",6.Sinema Aile
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/30005947634e6b4664fb0b
+#EXTINF:-1 group-title="Cinemia",7.Sinema 1001
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/27613851667b0cf470c1d7
+#EXTINF:-1 group-title="Cinemia",8.Sinema 1002
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/1076643856c5c88735393f
+#EXTINF:-1 group-title="Cinemia",9.Sinema Komedi
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/4407749499b6c2037cd18
+#EXTINF:-1 group-title="Cinemia",10.FILMSCREEN
 https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
-#EXTINF:-1 group-title="Flm-dzi",14.SDM
+#EXTINF:-1 group-title="Cinemia",11.SDMSINEMA
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Flm-dzi",15.Saban TV
+#EXTINF:-1 group-title="Cinemia",12.Dizi TV
+https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/1.m3u8
+#EXTINF:-1 group-title="Cinemia",13.Saban TV
 https://canaktv.sabantv.net:3996/stream/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",16.TABII-TV
+#EXTINF:-1 group-title="Cinemia",14.Yesilçam TV
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/15843353838096cf65cb7d
+#EXTINF:-1 group-title="Cinemia",15.TABII-TV
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8
-#EXTINF:-1 group-title="Flm-dzi",17. B TV
+#EXTINF:-1 group-title="Cinemia",16.B Sinema
 https://ip44.radyotelekomtv.com:3958/hybrid/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",18. Deniz POSTASI
+#EXTINF:-1 group-title="Cinemia",17.SDM Sinema
+https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Cinemia",18.Deniz Sinema
 https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/chunks.m3u8
-#EXTINF:-1 group-title="Flm-dzi",19. Isviçre TV
+#EXTINF:-1 group-title="Cinemia",19.Isviçre TV
 https://i41.ozelip.com:3269/hybrid/play.m3u8
-#EXTINF:-1 group-title="Flm-dzi",20.CENNET MAHALLESI TV
-https://playlist.fasttvcdn.com/pl/3k4ks1xutgm1fve4w1r6vq/cennetmahallesi/playlist/0.m3u8
-#EXTINF:-1 group-title="Flm-dzi",21.TRT NOSTALJI TV
-https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0.m3u8
+#EXTINF:-1 group-title="Cinemia",20.Gopsen TV
+https://canli.gopsentv.com:3604/stream/play.m3u8
+#EXTINF:-1 group-title="Cinemia",21.FIX TV
+https://yayin.venomlink.com/live/mystream/index.m3u8
+#EXTINF:-1 group-title="Vizon GO",1. Vizon Western
+https://vizon8.cinemax6.com:3852/stream/play.m3u8
+#EXTINF:-1 group-title="Vizon GO",2. Vizon Gold
+https://vizon7.cinemax6.com:3936/stream/play.m3u8
+#EXTINF:-1 group-title="Vizon GO",3. Vizon Aile
+https://vizon9.cinemax6.com:3725/stream/play.m3u8
+#EXTINF:-1 group-title="Vizon GO",4. Vizon Türk
+https://vizon1.cinemax6.com:3557/stream/play.m3u8
+#EXTINF:-1 group-title="Vizon GO",5. Vizon Dizi
+https://tv191.radyotelekom.com.tr:3522/stream/play.m3u8
+#EXTINF:-1 group-title="Vizon GO",6. Vizon Show
+https://tv191.radyotelekom.com.tr:3701/stream/play.m3u8
+#EXTINF:-1 group-title="Vizon GO",7. Cine 6
+https://vizon.cinemax6.com:3519/stream/play.m3u8
+#EXTINF:-1 group-title="Vizon GO",8. Sony Sinema
+https://vizon1.cinemax6.com:3553/stream/play.m3u8
+#EXTINF:-1 group-title="Vizon GO",9. Vizon Yerli
+https://vizon.cinemax6.com:3189/stream/play.m3u8
+#EXTINF:-1 group-title="Vizon GO",10. Sony Türk
+https://tv191.radyotelekom.com.tr:3246/stream/play.m3u8
+#EXTINF:-1 group-title="Vizon GO",11. Sony Türk
+https://vizon8.cinemax6.com:3246/stream/play.m3u8
+#EXTINF:-1 group-title="Vizon GO",12. Yerli Film TV
+https://ip.akkontv.com:3205/stream/play.m3u8
+#EXTINF:-1 group-title="Vizon GO",13. Sony Mutfak
+https://vizon9.cinemax6.com:3136/stream/play.m3u8
+#EXTINF:-1 group-title="Bein Cine",BS BOX OFFICE 1
+http://mag.max-cdn.com/play/live.php?mac=00:1A:79:37:A3:E1&stream=197154&extension=ts
+#EXTINF:-1 group-title="Bein Cine",BS BOX OFFICE 2
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/391012970274e1f1b46029
+#EXTINF:-1 group-title="Bein Cine",Bein Series 2 HD
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/33086937382c63181dc831
+#EXTINF:-1 group-title="Bein Cine",Bein Series 3 HD
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/4166418778d126ec592afc
+
 #EXTINF:-1 group-title="CatCAST TURK FLM",YESILCAM 1
 https://catcast.ismailturret.workers.dev/fanatikmaxyesilcam.m3u8
 #EXTINF:-1 group-title="CatCAST TURK FLM",YESILCAM 2
