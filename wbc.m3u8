@@ -15,8 +15,6 @@ https://kamerayayin.ibb.istanbul/turistikcam/eminonu.stream/chunklist_w819635481
 https://kamerayayin.ibb.istanbul/turistikcam/emirgan.stream/chunklist_w358486726.m3u8
 #EXTINF:-1 group-title="istanbul CAM",KIZ KULESI
 https://kamerayayin.ibb.istanbul/turistikcam/kizkulesi.stream/chunklist_w1638219554.m3u8
-#EXTINF:-1 group-title="istanbul CAM",KÜÇÜKÇEKMECE
-https://kamerayayin.ibb.istanbul/turistikcam/kucukcekmece.stream/playlist.m3u8
 #EXTINF:-1 group-title="istanbul CAM",PIERRE LOTI
 https://kamerayayin.ibb.istanbul/turistikcam/pierreloti.stream/chunklist_w615690742.m3u8
 #EXTINF:-1 group-title="istanbul CAM",SALACAK
@@ -29,54 +27,6 @@ https://kamerayayin.ibb.istanbul/turistikcam/sultanahmet2.stream/chunklist_w2138
 https://kamerayayin.ibb.istanbul/turistikcam/taksim.stream/chunklist_w438961806.m3u8
 #EXTINF:-1 group-title="istanbul CAM",ULUS PARKI
 https://kamerayayin.ibb.istanbul/turistikcam/ulusparki.stream/chunklist_w103152354.m3u8
-#EXTINF:-1 group-title="worldCam",Varginha Airport
-http://cameras.interaviation.com.br/camera02/interaviation2.m3u8
-#EXTINF:-1 group-title="worldCam",Varginha Airport 2
-http://cameras.interaviation.com.br/camera01/interaviation1.m3u8
-#EXTINF:-1 group-title="worldCam",Düsseldorf Airport
-https://stream-5gw.1000eyes.de/cupertino/dusfcae.stream/chunklist_w1156644621.m3u8
-#EXTINF:-1 group-title="worldCam",Düsseldorf Airport
-https://stream-5gw.1000eyes.de/cupertino/dus5abb.stream/chunklist_w755876405.m3u8
-#EXTINF:-1 group-title="worldCam",Düsseldorf Airport
-https://stream-5gw.1000eyes.de/cupertino/dus1ba9.stream/chunklist_w1876655153.m3u8
-#EXTINF:-1 group-title="worldCam",Düsseldorf Airport
-https://stream-5gw.1000eyes.de/cupertino/dused0c.stream/chunklist_w2066635736.m3u8
-#EXTINF:-1 group-title="worldCam",Hamburg Airport
-https://stream-5gw.1000eyes.de/cupertino/hamDDFBCE.stream/chunklist_w1481263230.m3u8
-#EXTINF:-1 group-title="worldCam",Hamburg Airport
-https://stream-5gw.1000eyes.de/cupertino/hamDDD79C.stream/chunklist_w1499773673.m3u8
-#EXTINF:-1 group-title="worldCam",Hamburg Airport
-https://stream-5gw.1000eyes.de/cupertino/hamDDFB28.stream/chunklist_w872462835.m3u8
-#EXTINF:-1 group-title="worldCam",Hamburg Airport
-https://stream-5gw.1000eyes.de/cupertino/hamDD9CCF.stream/chunklist_w97481094.m3u8
-#EXTINF:-1 group-title="worldCam",Chiusdino Airfield
-https://kadath.ivotv.it/reteivo/aviocam1/chunks.m3u8
-#EXTINF:-1 group-title="worldCam",Chiusdino Airfield
-https://kadath.ivotv.it/reteivo/aviocam2/chunks.m3u8
-#EXTINF:-1 group-title="worldCam",Krakow International Airport
-https://hoktastream1.webcamera.pl/krakow_cam_66c146/krakow_cam_66c146.stream/chunks.m3u8
-#EXTINF:-1 group-title="worldCam",Lodz Airport
-https://cdn-3-go.toya.net.pl/kamery/lodz_lublinek1.m3u8
-#EXTINF:-1 group-title="worldCam",Lodz Airport
-https://cdn-3-go.toya.net.pl/kamery/lodz_lublinek2.m3u8
-#EXTINF:-1 group-title="worldCam",Lodz Airport
-https://cdn-3-go.toya.net.pl/kamery/lodz_lublinek3.m3u8
-#EXTINF:-1 group-title="worldCam",Nowy Sacz Lososina Dolna Airfield
-https://videocdn.km-net.pl/Lososina_Dolna/index.m3u8
-#EXTINF:-1 group-title="worldCam",Poprad-Tatry Airport
-https://hoktastream1.webcamera.pl/willawidokowa_cam_eefa62/willawidokowa_cam_eefa62.stream/chunks.m3u8
-#EXTINF:-1 group-title="worldCam",Barrow Walney Island Airport
-https://camsecure.uk/HLS/owenbayliss.m3u8
-#EXTINF:-1 group-title="worldCam",Leicester Airport
-https://camsecure.co/HLS/leicesterair.m3u8
-#EXTINF:-1 group-title="worldCam",Manchester City Airport
-https://camsecure.co/HLS/cityair.m3u8
-#EXTINF:-1 group-title="worldCam",Manchester City Airport
-https://camsecure.co/HLS/cityair2.m3u8
-#EXTINF:-1 group-title="worldCam",Manchester City Airport
-https://camsecure.co/HLS/cityair4.m3u8
-#EXTINF:-1 group-title="worldCam",Redhill Airport
-https://camsecure.co/HLS/cubair.m3u8
 #EXTINF:-1 group-title="worldCam",DüsseldorfCam1
 https://stream-5gw.1000eyes.de/cupertino/dusfcae.stream/chunklist_w1025293403.m3u8
 #EXTINF:-1 group-title="worldCam",DüsseldorfCam2
@@ -85,204 +35,6 @@ https://stream-5gw.1000eyes.de/cupertino/dus5abb.stream/chunklist_w1942450320.m3
 https://stream-5gw.1000eyes.de/cupertino/dused0c.stream/chunklist_w1591282663.m3u8
 #EXTINF:-1 group-title="worldCam",DüsseldorfCam4
 https://stream-5gw.1000eyes.de/cupertino/dus1ba9.stream/chunklist_w442896135.m3u8
-#EXTINF:-1 group-title="worldCam",Athens I65 and HWY72
-https://s117.ipcamlive.com/streams/75g43orlyd6eepjvu/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Australia - Darwin Harbour
-https://s62.ipcamlive.com/streams/3ezkxf5ogy8mv0lwj/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Beach Cam
-https://s73.ipcamlive.com/streams/49mx4ara0q7th9lug/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Botswana - Chobe River
-https://s173.ipcamlive.com/streams/adrk7nj96vqzs0bek/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Brighton and Seacliff Yacht Club
-https://s127.ipcamlive.com/streams/7fm90uqomxeyb7ps3/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Broadway Camera 2
-https://s175.ipcamlive.com/streams/afyvxzyjb2mghsiwk/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Cedar Cove Resort
-https://s69.ipcamlive.com/streams/45gcd1h4es0seapr2/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Central
-https://s42.ipcamlive.com/streams/2axw0yitof98crsbu/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Chorwacja - Kovacine
-https://s21.ipcamlive.com/streams/15zeqfxyrcdcgtsto/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Church Camera
-https://s74.ipcamlive.com/streams/4aiqit142ne5hzffn/stream.m3u8
-#EXTINF:-1 group-title="worldCam",City Hall Demo Cam 2
-https://s36.ipcamlive.com/streams/24b8f1c9rzs4lgdam/stream.m3u8
-#EXTINF:-1 group-title="worldCam",CNB Beach
-https://s33.ipcamlive.com/streams/21obkvuewj61mnryy/stream.m3u8
-#EXTINF:-1 group-title="spor merkezleri",Courthouse Plaza
-https://s54.ipcamlive.com/streams/36ski1qxp2zeucnvr/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Decatur
-https://s42.ipcamlive.com/streams/2a9mzb0itkq72k3nr/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Dock Cam
-https://s31.ipcamlive.com/streams/1fyj6guasbqdzthbx/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Downtown Bismarck
-https://s94.ipcamlive.com/streams/5ekypcxodijljqxyc/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Emerald Grande Crab Island Destin Florida Cam
-https://s30.ipcamlive.com/streams/1e2rwkmgytsjhqqye/stream.m3u8
-#EXTINF:-1 group-title="spor merkezleri",Far Grass Parking
-https://s5.ipcamlive.com/streams/05di9fxjdtiz06rj1/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Fasoula
-https://s44.ipcamlive.com/streams/2cnavgt3kjlvmp9rp/stream.m3u8
-#EXTINF:-1 group-title="spor merkezleri",Florida Tech Olin Quad
-https://s33.ipcamlive.com/streams/21qwmdsstlqxgfakm/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Francja - Saintes-Maries-de-la-Mer
-https://s169.ipcamlive.com/streams/a9fdwuxe6gbtw8lju/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Gaylord Elk View Park
-https://s142.ipcamlive.com/streams/8eraglrhpx1oivfmq/stream.m3u8
-#EXTINF:-1 group-title="spor merkezleri",GJ Pickleball Court Camera
-https://s100.ipcamlive.com/streams/64z9qgzdpjc7u3gw4/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Grecja - Rodos
-https://s177.ipcamlive.com/streams/b1j5rkvsnjhclifwz/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Hiszpania - Llafranc - plaza
-https://s61.ipcamlive.com/streams/3dfb20mfsxyiovawr/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Hiszpania - Llafranc - port
-https://s169.ipcamlive.com/streams/a9k3z0r6duaph4sbz/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Hiszpania - Port Torredembarra
-https://s169.ipcamlive.com/streams/a9si9szavo0643ndd/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Hvar Panorama
-https://s58.ipcamlive.com/streams/3afxetwspjk0vgkme/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Kite
-https://s65.ipcamlive.com/streams/41gz1pejah8wgm0ck/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Kootzcam
-https://s135.ipcamlive.com/streams/87qketxc8nbjgvlpy/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Lake Geneva Yacht Club
-https://s47.ipcamlive.com/streams/2f7dqx0sjya9b8mva/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Laurelwood Golf - green
-https://s73.ipcamlive.com/streams/49etpxkifi84hn5cn/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Laurelwood Golf - panorama
-https://s73.ipcamlive.com/streams/499fuvngcynydo7ba/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Lodowisko Park Slupna
-https://s29.ipcamlive.com/streams/1d9qvear10837tn4c/stream.m3u8
-#EXTINF:-1 group-title="worldCam",LOLK Runway 12
-https://s68.ipcamlive.com/streams/447rkfadhhs2y41pz/stream.m3u8
-#EXTINF:-1 group-title="worldCam",North Beach Kiten Atliman
-https://s168.ipcamlive.com/streams/a8zk0hm7nou6hqbdw/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Ottens Harbor
-https://s158.ipcamlive.com/streams/9eralxsfwo6ci1lkq/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Piazza Bonefro
-https://s169.ipcamlive.com/streams/a90wuclnbzsqrt9pu/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Plaza Sierra Pambley
-https://s170.ipcamlive.com/streams/aaxl4nbmy8schipmg/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Polska - Boleslawiec - panorama
-https://s123.ipcamlive.com/streams_storage/2bvvus9ew20bliela/stream.m3u8
-#EXTINF:-1 group-title="worldCam",PR Downtown Hwy 59 North
-https://s152.ipcamlive.com/streams/98ftm4rlps85ekvyv/stream.m3u8
-#EXTINF:-1 group-title="worldCam",PR Downtown Hwy 59 South
-https://s69.ipcamlive.com/streams/45zf3kpahzrvxrua7/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Public IPCamLive camera
-https://s32.ipcamlive.com/streams/20ewvuxiwjqjl54xm/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Public IPCamLive camera
-https://s111.ipcamlive.com/streams/6fpb5r2jz6clcaohf/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Public IPCamLive camera
-https://s63.ipcamlive.com/streams/3fvrnygcfqcobnrai/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Public IPCamLive page
-https://s141.ipcamlive.com/streams/8dhjeahdtctzxky4f/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Public IPCamLive page
-https://s125.ipcamlive.com/streams/7dpczv4coo8dluitn/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Public IPCamLive page
-https://s81.ipcamlive.com/streams/517qfvr5unble1led/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Public IPCamLive page
-https://s154.ipcamlive.com/streams/9aovqgubcdvsepkj8/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Public IPCamLive page
-https://s168.ipcamlive.com/streams/a8oqd1v6bracjsu5u/stream.m3u8
-#EXTINF:-1 group-title="spor merkezleri",3 & 4
-https://s175.ipcamlive.com/streams/af3ckwjvefaer2g0m/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Aero Club - Fuel Bowser North
-https://s46.ipcamlive.com/streams/2ef57jnqcuvobiz3a/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Astoria
-https://s31.ipcamlive.com/streams/1fxifkud9qaxgbpch/stream.m3u8
-#EXTINF:-1 group-title="polska",Publiczna strona IPCamLive - nazwa nieznana
-https://s172.ipcamlive.com/streams/ac3oxqae2zwntyul8/stream.m3u8
-#EXTINF:-1 group-title="polska",Publiczna strona IPCamLive - nazwa nieznana
-https://s60.ipcamlive.com/streams/3c6shzud1qktcudoo/stream.m3u8
-#EXTINF:-1 group-title="polska",Publiczna strona IPCamLive - nazwa nieznana
-https://s110.ipcamlive.com/streams/6ewebaevlbg54ljt3/stream.m3u8
-#EXTINF:-1 group-title="polska",Publiczna strona IPCamLive - nazwa nieznana
-https://s117.ipcamlive.com/streams/75m3ev2z08zay9igt/stream.m3u8
-#EXTINF:-1 group-title="polska",Publiczna strona IPCamLive - nazwa nieznana
-https://s169.ipcamlive.com/streams/a9zrdl2dgn8vqtgxt/stream.m3u8
-#EXTINF:-1 group-title="polska",Publiczna strona IPCamLive - nazwa nieznana
-https://s158.ipcamlive.com/streams/9eun6fzj4pj85ekwv/stream.m3u8
-#EXTINF:-1 group-title="polska",Publiczna strona IPCamLive - nazwa nieznana
-https://s29.ipcamlive.com/streams/1d3o7vbzaae9phicf/stream.m3u8
-#EXTINF:-1 group-title="polska",Publiczna strona IPCamLive - nazwa nieznana
-https://s168.ipcamlive.com/streams/a8j82yb6y9fcivwem/stream.m3u8
-#EXTINF:-1 group-title="polska",Publiczna strona IPCamLive - nazwa nieznana
-https://s106.ipcamlive.com/streams/6achg1l8pwgbhilqz/stream.m3u8
-#EXTINF:-1 group-title="polska",Publiczny player IPCamLive - nazwa nieznana
-https://s75.ipcamlive.com/streams/4bvon1iz2a4qgkwpm/stream.m3u8
-#EXTINF:-1 group-title="worldCam",SC Gym Camera
-https://s53.ipcamlive.com/streams/35hypy7vkl5deupmg/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Sea Club Hadera
-https://s173.ipcamlive.com/streams/ad0ctlju3xyywltzi/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Slowenia - Planina nad Vrhniko
-https://s24.ipcamlive.com/streams/18ytzl1hnlphkx4jb/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Smokovac
-https://s168.ipcamlive.com/streams/a8mhrpgczdkgti9lu/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Snow
-https://s46.ipcamlive.com/streams/2e8chvlstcihkrpyv/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Solvalla - kamera toru
-https://s76.ipcamlive.com/streams/4clmtnd3cf50pjjbw/stream.m3u8
-#EXTINF:-1 group-title="spor merkezleri",St. Helena Solar Construction
-https://s117.ipcamlive.com/streams/75s6zlg9mhwzxuv4d/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Street Cam
-https://s54.ipcamlive.com/streams/36f60umwwet91daxq/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Sunset Cam
-https://s54.ipcamlive.com/streams/362qjf4krj8hwiqbs/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Tisno - most
-https://s21.ipcamlive.com/streams/15aevrbbm7qtwai4t/stream.m3u8
-#EXTINF:-1 group-title="spor merkezleri",Trilogy Pickleball Courts
-https://s42.ipcamlive.com/streams/2aclgioajnru2nsqm/stream.m3u8
-#EXTINF:-1 group-title="worldCam",USA - 5th Avenue Beach
-https://s158.ipcamlive.com/streams/9epkqvmil4qcawhmg/stream.m3u8
-#EXTINF:-1 group-title="worldCam",USA - Bay Head Yacht Club
-https://s164.ipcamlive.com/streams/a4axehqzbk9dwfhui/stream.m3u8
-#EXTINF:-1 group-title="worldCam",USA - Lost Lake Woods
-https://s93.ipcamlive.com/streams/5dlywx5hpkayfzn0n/stream.m3u8
-#EXTINF:-1 group-title="worldCam",USA - Old Saybrook - rybolów
-https://s92.ipcamlive.com/streams_storage/3bu1fpyciotbym536/stream.m3u8
-#EXTINF:-1 group-title="worldCam",USA - Pine Grove Resort
-https://s96.ipcamlive.com/streams/60iwf3ligd6kxb8oz/stream.m3u8
-#EXTINF:-1 group-title="worldCam",USA - Royal Mountain
-https://s157.ipcamlive.com/streams/9dfkbpr6wzsypntml/stream.m3u8
-#EXTINF:-1 group-title="worldCam",USA - Sandpiper Cove Beach
-https://s141.ipcamlive.com/streams_storage/8d6jswloksbrnlc2u/stream.m3u8
-#EXTINF:-1 group-title="worldCam",USA - Seneca Lake Pier
-https://s162.ipcamlive.com/streams/a2ixuxswljlrpqz39/stream.m3u8
-#EXTINF:-1 group-title="worldCam",USA - Stone Harbor Beach South
-https://s162.ipcamlive.com/streams/a20i2nmznzelmck1g/stream.m3u8
-#EXTINF:-1 group-title="worldCam",USA - Stone Harbor Yacht Club
-https://s87.ipcamlive.com/streams/570bru7aiv6nwjp4x/stream.m3u8
-#EXTINF:-1 group-title="worldCam",USA - Stuarts Draft Weather
-https://s156.ipcamlive.com/streams/9clwarhpf2rbkjxkg/stream.m3u8
-#EXTINF:-1 group-title="worldCam",USA - Ventura Harbor Entrance
-https://s92.ipcamlive.com/streams_storage/5cnqjslzsobitdc5m/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Valaská Belá Homôlka - wyciag
-https://s168.ipcamlive.com/streams/a8kx9vvdzchyjzqb6/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Weather Cam
-https://s94.ipcamlive.com/streams/5excn3yxm9hoskvrk/stream.m3u8
-#EXTINF:-1 group-title="worldCam",West Topeka
-https://s152.ipcamlive.com/streams/98leoqzhiulxcgzdg/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Wlochy - Diano Marina
-https://s76.ipcamlive.com/streams/4ctyqz9dgi6kqcso4/stream.m3u8
-#EXTINF:-1 group-title="worldCam",Wlochy - Rimini
-https://s166.ipcamlive.com/streams_storage/a6hsxtafovykggm9l/stream.m3u8
-#EXTINF:-1 group-title="spor merkezleri",Court 1
-https://s94.ipcamlive.com/streams/5e3mec6l17fxa0hvs/stream.m3u8
-#EXTINF:-1 group-title="spor merkezleri",Court 2
-https://s2.ipcamlive.com/streams/02v0hicamzpp9gwet/stream.m3u8
-#EXTINF:-1 group-title="spor merkezleri",Court 3
-https://s156.ipcamlive.com/streams/9ccxzlki2v7r1oium/stream.m3u8
-#EXTINF:-1 group-title="spor merkezleri",Court 4
-https://s47.ipcamlive.com/streams/2fjfpyxedi1ckrkj4/stream.m3u8
-#EXTINF:-1 group-title="spor merkezleri",Court 5
-https://s155.ipcamlive.com/streams/9brfmutjw9jezkkhw/stream.m3u8
-#EXTINF:-1 group-title="spor merkezleri",Court 6
-https://s32.ipcamlive.com/streams/20pht7i9ebo3vgfp0/stream.m3u8
-#EXTINF:-1 group-title="spor merkezleri",Court 7
-https://s133.ipcamlive.com/streams/85entgajfsdzqxcwr/stream.m3u8
-#EXTINF:-1 group-title="spor merkezleri",Court 8
-https://s87.ipcamlive.com/streams/57g5zctmni6c7ewjn/stream.m3u8
 #EXTINF:-1 group-title="worldCam",Mountains
 https://webcams.sympact.cz/spindl/cam4/webcam.m3u8
 #EXTINF:-1 group-title="worldCam",Kirgistan - Ala-Too Square
@@ -377,8 +129,6 @@ https://stream1.panocloud.com/marinadivenezia/marinadivenezia.stream/playlist.m3
 https://stream.profnet.com.pl:1936/liverec/rondo.stream/playlist.m3u8
 #EXTINF:-1 group-title="natura polska",Port Keja
 https://stream.mazury24.eu/m_keja/index.m3u8
-#EXTINF:-1 group-title="natura polska",Port PTTK Wilkasy
-https://stream.mazury24.eu/m_wilkasy1/index.m3u8
 #EXTINF:-1 group-title="natura polska",Uzdrowisko Horyniec Sp. z o.o.
 https://stream.mat-sat.pl/str/horynieczdroj.m3u8
 #EXTINF:-1 group-title="polska",Nowy Dwór Gdanski
@@ -399,52 +149,6 @@ https://stream.arkomnet.eu/mrondo/tracks-v1/mono.m3u8
 https://str.metrosan.pl/grodka/hls/live.stream.m3u8
 #EXTINF:-1 group-title="polska",Sanok 2
 https://str.metrosan.pl/rynek/hls/live.stream.m3u8
-#EXTINF:-1 group-title="polska",Zalewo
-https://s1.worldcam.live:8082/zalewo-fontanna/tracks-v1/mono.ts.m3u8?token=628319b0c72f0eee3b3248b60ccb93e5230391cfb21cc2c3669483091671ace1
-#EXTINF:-1 group-title="polska",Grajewo
-https://s1.worldcam.live:8082/grajewo/tracks-v1/mono.ts.m3u8?token=81d82f29b41dd388d3966984cd3e42ac450e8a3646175063b7379577de26fed9
-#EXTINF:-1 group-title="polska",Bydgoszcz - Panorama
-https://s1.worldcam.live:8082/bydgoszcz-panorama/tracks-v1/mono.ts.m3u8?token=bdb95604f731942c78137b4060f049d570e6cb7c9c957158f58dcf7f56f6898e
-#EXTINF:-1 group-title="polska",Cekcyn - Bory Tucholskie
-https://s1.worldcam.live:8082/cekcyn/tracks-v1/mono.ts.m3u8?token=0085db0ef16a3fb504f89cfb42717623377b6394b6c28dcd1c1906174aad3cf4
-#EXTINF:-1 group-title="polska",Gniezno - Rynek
-https://s1.worldcam.live:8082/gniezno3/tracks-v1/mono.ts.m3u8?token=3a9cc27333fde6c597492e6d31d01ace930ca5bc0fa775abda23172856120b36
-#EXTINF:-1 group-title="polska",Glogów
-https://s1.worldcam.live:8082/glogow2/tracks-v1/mono.ts.m3u8?token=0339fdf947f3a933b710da7b2baf12691bd719f12ea5b2724a3ad01a4e3b668a
-#EXTINF:-1 group-title="polska",Rymanów - Rynek
-https://s1.worldcam.live:8082/rymanow/tracks-v1a1/mono.ts.m3u8?token=521940ce015b0545984233173ee32094a8767d61991898431ec129f0c57ec048
-#EXTINF:-1 group-title="polska",Narol
-https://s1.worldcam.live:8082/narol/index.m3u8?token=8fa2696c8dc5d1fd4e90eb5afc9a7774cd79f8c651f4f5c682954e70cc6b5737
-#EXTINF:-1 group-title="polska",Swidnik - Galeria Venus
-https://s1.worldcam.live:8082/swidnik3/tracks-v1/mono.ts.m3u8?token=54a22184369a8e40b10cdea1c5c6461760e09a3b7f7fb0a193b70f888044dcde
-#EXTINF:-1 group-title="polska",Swidnik - Plac Konstytucji 3 Maja
-https://s1.worldcam.live:8082/swidnik/tracks-v1/mono.ts.m3u8?token=02c50470e9b86db80c85e412cee7a15592213e61ccc2023965c38f9bbf0fd3e2
-#EXTINF:-1 group-title="polska",Ostrowiec Swietokrzyski
-https://s1.worldcam.live:8082/ostrowiec-swietokrzyski/tracks-v1/mono.ts.m3u8?token=65b39bceff530d7e2e35ee8f7e9ba0f77cdc82ae104a2543261ef0a505b4f6e2
-#EXTINF:-1 group-title="polska",Zgierz
-https://s1.worldcam.live:8082/zgierzlive2/tracks-v1/mono.ts.m3u8?token=cc4aeb1a93a0f0ca3689941d4ec21e591211e6ceafac7264d045e8d86d407b5e
-#EXTINF:-1 group-title="natura polska",Debowiec - Teznia solankowa
-https://s1.worldcam.live:8082/debowieccn/tracks-v1/mono.ts.m3u8?token=18312537945c67a2590b5233ca41720cec452b0c8ef62d6b7a5221e239eb62da
-#EXTINF:-1 group-title="natura polska",Stowarzyszenie "Szansa dla Bociana" w Kozubszczyznie obok Lublina
-https://s1.worldcam.live:8082/kozubszczyzna1/tracks-v1a1/mono.ts.m3u8?token=1cac79036ba0e4798e2a9f1ed1e3085e7c79380c622d64cae0d7ca82925b86cb
-#EXTINF:-1 group-title="natura polska",Stowarzyszenie "Szansa dla Bociana" w Kozubszczyznie obok Lublina 2
-https://s1.worldcam.live:8082/kozubszczyzna2/tracks-v1a1/mono.ts.m3u8?token=da51c7915c57dc7e0d4bd9c5ae89e3ed2c1d2c62ccd1fe1cd8828169ba5b76ef
-#EXTINF:-1 group-title="natura polska",Pasieka przy ZTPO w Krakowie
-https://s1.worldcam.live:8082/pasieka/tracks-v1a1/mono.ts.m3u8?token=3552a0dbcec7670df9e67743a4b2a8d29ff0709f2a3dd3d68dc295de63f49e71
-#EXTINF:-1 group-title="natura polska",Woliery na zywo - MWG Mazury w Popowie
-https://s1.worldcam.live:8082/mwgmazury/tracks-v1/mono.ts.m3u8?token=fd3319191813fd8fef298e406b9eddc8321010b1defbf7315f8f05a0258eed1d
-#EXTINF:-1 group-title="natura polska",Widok ogólny - MWG Mazury w Popowie
-https://s1.worldcam.live:8082/mwgmazury2/tracks-v1/mono.ts.m3u8?token=895ea737640a5847986b3a787f48af80994923bc926ed522cfbebb9ac8900535
-#EXTINF:-1 group-title="natura polska",Mikuszowice Krakowskie - Bielsko Biala
-https://s1.worldcam.live:8082/neptun/tracks-v1a1/mono.ts.m3u8?token=0b4f27194edaf5d760942c045ccd6eb0cde6b32433b7dab83397cf89b610e236
-#EXTINF:-1 group-title="natura polska",Widok na Lubawke z Domu Weselnego Na Wzgórzu.
-https://s1.worldcam.live:8082/lubawka2/tracks-v1/mono.ts.m3u8?token=bf534b8286975530b21833a6e1a38c4329b550c69f5782811d42c74570c97e67
-#EXTINF:-1 group-title="natura polska",Karpacz - Karkonoskie Tajemnice na zywo
-https://s1.worldcam.live:8082/karpacz/tracks-v1/mono.ts.m3u8?token=4433be2dcd8f57636ac94a82eae38690e9cc4c462f850768a73079ca89ff2328
-#EXTINF:-1 group-title="natura polska",
-https://s1.worldcam.live:8082/strzelce-krajenskie-jezioro-lipie/tracks-v1/mono.ts.m3u8?token=294bc4dfbf5ff3b5b021649a8e87f64fc5c7a0d99fdfe101b37d0abea8248c75
-#EXTINF:-1 group-title="natura polska",Jezioro Wielkie Cekcynskie - Bory Tucholskie
-https://s1.worldcam.live:8082/cekcyn-bory-tucholskie/tracks-v1/mono.ts.m3u8?token=8816bedd2fc33e349d7e00a1065aba6486b232d4456ff5364eab7f8ce3fab212
 #EXTINF:-1 group-title="polska",USTRON - widok na rynek 2
 https://polineo.pl:5443/LiveApp/streams/081774578980195294920958.m3u8
 #EXTINF:-1 group-title="polska",WISLA - widok na centrum
@@ -527,14 +231,6 @@ https://ls.tkchopin.pl/live/jastarnia_plaza_dom_zdrojowy_obrotowa.stream/playlis
 https://ls.tkchopin.pl/live/hel_bulwar_nadmorski_obrotowa.stream/playlist.m3u8
 #EXTINF:-1 group-title="beach",male molo
 https://ls.tkchopin.pl/live/sopot_plaza_male_molo_obrotowa.stream/playlist.m3u8
-#EXTINF:-1 group-title="polska",Barlinek
-https://kl7.tech5.pl:8005/hls/live.stream.m3u8
-#EXTINF:-1 group-title="natura polska",Kamera Skansen Sanok
-https://kl7.tech5.pl:8002/hls/live.stream.m3u8
-#EXTINF:-1 group-title="polska",KOSZALIN - widok na Rynek Staromiejski
-https://kl7.tech5.pl:7999/hls/live.stream.m3u8
-#EXTINF:-1 group-title="natura polska",Koszalin - Park Ksiazat Pomorskich
-https://kl7.tech5.pl:7998/hls/live.stream.m3u8
 #EXTINF:-1 group-title="natura polska",Widok na miejscowosc Czaszyn / Bieszczady
 https://kl6.tech5.pl:8055/hls/live.stream.m3u8
 #EXTINF:-1 group-title="worldCam",Czechy - Mlýnská kolonáda
@@ -575,8 +271,6 @@ https://hoktastream4.webcamera.pl/umgdansk_cam_2e4f1b/umgdansk_cam_2e4f1b.stream
 https://hoktastream4.webcamera.pl/gizycko_cam_82df5c/gizycko_cam_82df5c.stream/playlist.m3u8
 #EXTINF:-1 group-title="polska",GORZÓW WIELKOPOLSKI - panorama na miasto
 https://hoktastream4.webcamera.pl/gorzow_cam_0e7519/gorzow_cam_0e7519.stream/playlist.m3u8
-#EXTINF:-1 group-title="polska",ZIELONA GÓRA - widok na panorame miasta
-https://hoktastream4.webcamera.pl/zielonagora_cam_ed9042/zielonagora_cam_ed9042.stream/playlist.m3u8
 #EXTINF:-1 group-title="polska",Jelenia Góra - widok na Plac Piastowski
 https://hoktastream4.webcamera.pl/jeleniagora_cam_73a10c/jeleniagora_cam_73a10c.stream/playlist.m3u8
 #EXTINF:-1 group-title="polska",Opolska Aleja Gwiazd
@@ -995,8 +689,6 @@ https://hoktastream1.webcamera.pl/pkl_cam_c9ee88/pkl_cam_c9ee88.stream/playlist.
 https://hoktastream1.webcamera.pl/maleciche_cam_779cbc/maleciche_cam_779cbc.stream/playlist.m3u8
 #EXTINF:-1 group-title="kayak merkezleri",Grapa Litwinka Czarna Góra
 https://hoktastream1.webcamera.pl/litwinka_cam_ed1e59/litwinka_cam_ed1e59.stream/playlist.m3u8
-#EXTINF:-1 group-title="kayak merkezleri",RYTER-ski Raj - osrodek narciarski w Rytrze
-https://hoktastream1.webcamera.pl/ryterski_cam_4b4c1b/ryterski_cam_4b4c1b.stream/playlist.m3u8
 #EXTINF:-1 group-title="kayak merkezleri",Slotwiny Arena - widok z górnej stacji
 https://hoktastream1.webcamera.pl/moit_cam_0b9f47/moit_cam_0b9f47.stream/playlist.m3u8
 #EXTINF:-1 group-title="kayak merkezleri",HENRYK - Ski Krynica-Zdrój
@@ -1075,18 +767,6 @@ https://cdn-13-go.toya.net.pl/kamery/prze_placniepodleglosci.m3u8
 https://cdn-13-go.toya.net.pl/kamery/piot_rynektrybunalski.m3u8
 #EXTINF:-1 group-title="polska",Kutno
 https://cdn-13-go.toya.net.pl/kamery/kutn_jp2podrzeczna.m3u8
-#EXTINF:-1 group-title="worldCam",Obrotowa kamera internetowa w centrum Berlina
-https://cdn.livespotting.com/vpu/ehlpzb4g/nkw9elfh_hub.m3u8
-#EXTINF:-1 group-title="worldCam",Stuttgart
-https://cdn.livespotting.com/vpu/drgf25ku/y7g742o6.m3u8
-#EXTINF:-1 group-title="worldCam",Bad Brückenau
-https://cdn.livespotting.com/vpu/to4d3rza/3d2d2tcm.m3u8
-#EXTINF:-1 group-title="worldCam",Düsseldorf Marktplatz 2
-https://cdn.livespotting.com/vpu/a6mam24n/4xbp4z1f.m3u8
-#EXTINF:-1 group-title="worldCam",Chorwacja - Jelsa
-https://cdn.livespotting.com/vpu/ggazg0ll/taelb29k.m3u8
-#EXTINF:-1 group-title="worldCam",Niemcy - Berlin
-https://cdn.livespotting.com/vpu/ehlpzb4g/nkw9elfh.m3u8
 #EXTINF:-1 group-title="worldCam",Kazachstan - Aktau - Szlak wzdluz skalistego wybrzeza
 https://cam.xcom.kz:8081/rockypath/index.m3u8
 #EXTINF:-1 group-title="worldCam",Kazachstan - Aktau
@@ -1183,8 +863,6 @@ https://video-auth1.iol.pt/beachcam/bcbambu/playlist.m3u8
 https://video-auth1.iol.pt/beachcam/bcfozdoarelho/playlist.m3u8
 #EXTINF:-1 group-title="worldCam",France - Windsurf Breizh 22 - Goaz-Trez HD
 http://www.windsurfbreizh22.com/webcamHD/webcam-g13/video.php
-#EXTINF:-1 group-title="latincam",Furadouro
-https://video-auth1.iol.pt/beachcam/furadouro/playlist.m3u8
 #EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 25
 http://ibb-media2.ibb.gov.tr:1935/live/25.stream/playlist.m3u8
 #EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 69
@@ -1267,10 +945,6 @@ http://ibb-media2.ibb.gov.tr:1935/live/610.stream/playlist.m3u8
 http://ibb-media2.ibb.gov.tr:1935/live/611.stream/playlist.m3u8
 #EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 614
 http://ibb-media2.ibb.gov.tr:1935/live/614.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 616
-http://ibb-media2.ibb.gov.tr:1935/live/616.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 624
-http://ibb-media2.ibb.gov.tr:1935/live/624.stream/playlist.m3u8
 #EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 632
 http://ibb-media2.ibb.gov.tr:1935/live/632.stream/playlist.m3u8
 #EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 638
@@ -1283,8 +957,6 @@ http://ibb-media2.ibb.gov.tr:1935/live/659.stream/playlist.m3u8
 http://ibb-media2.ibb.gov.tr:1935/live/661.stream/playlist.m3u8
 #EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 663
 http://ibb-media2.ibb.gov.tr:1935/live/663.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 664
-http://ibb-media2.ibb.gov.tr:1935/live/664.stream/playlist.m3u8
 #EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 665
 http://ibb-media2.ibb.gov.tr:1935/live/665.stream/playlist.m3u8
 #EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 668
@@ -1315,8 +987,6 @@ http://ibb-media2.ibb.gov.tr:1935/live/713.stream/playlist.m3u8
 http://ibb-media2.ibb.gov.tr:1935/live/715.stream/playlist.m3u8
 #EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 725
 http://ibb-media2.ibb.gov.tr:1935/live/725.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 735
-http://ibb-media2.ibb.gov.tr:1935/live/735.stream/playlist.m3u8
 #EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 752
 http://ibb-media2.ibb.gov.tr:1935/live/752.stream/playlist.m3u8
 #EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 765
@@ -1357,8 +1027,6 @@ http://ibb-media2.ibb.gov.tr:1935/live/894.stream/playlist.m3u8
 http://ibb-media2.ibb.gov.tr:1935/live/895.stream/playlist.m3u8
 #EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 898
 http://ibb-media2.ibb.gov.tr:1935/live/898.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 899
-http://ibb-media2.ibb.gov.tr:1935/live/899.stream/playlist.m3u8
 #EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 911
 http://ibb-media2.ibb.gov.tr:1935/live/911.stream/playlist.m3u8
 #EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 912
@@ -1447,8 +1115,6 @@ https://hoktastream1.webcamera.pl/tv_cam_781381/tv_cam_781381.stream/chunks.m3u8
 http://91.224.104.112:80/ujsoly/index.m3u8
 #EXTINF:-1 group-title="polska",Poland - Widok
 http://91.224.104.112:80/wgwidok/index.m3u8
-#EXTINF:-1 group-title="polska",Poland 8
-http://live.kamera24.pl/umolawa/index.m3u8
 #EXTINF:-1 group-title="polska",Poland 15
 https://stream.arkomnet.eu/bacowka_gawel/index.m3u8
 #EXTINF:-1 group-title="polska",Poland 21
@@ -1465,8 +1131,6 @@ https://hls7.webcamera.pl/skywind_cam_1f9295/skywind_cam_1f9295.stream/playlist.
 http://hls8.webcamera.pl/gdynia_cam_b3ccea/gdynia_cam_b3ccea.stream/playlist.m3u8
 #EXTINF:-1 group-title="polska",Polen - Najstarszy d
 https://hls8.webcamera.pl/dab-bartek_cam_187c42/dab-bartek_cam_187c42.stream/playlist.m3u8
-#EXTINF:-1 group-title="portugal",Portinho da Arrábida
-https://video-auth1.iol.pt/beachcam/bcportinho/playlist.m3u8
 #EXTINF:-1 group-title="portugal",Praia da Barra
 https://video-auth1.iol.pt/beachcam/aveiro/playlist.m3u8
 #EXTINF:-1 group-title="latincam",Praia da Cresmina
@@ -1673,7 +1337,5 @@ http://live.idnes.cz/slow/planespotting_720p/HasBahCa.m3u8
 http://live.idnes.cz/slow/planespotting/playlist.m3u8
 #EXTINF:-1 group-title="russia",????? - ????????
 http://live.idnes.cz/slow/hrosi/playlist.m3u8
-#EXTINF:-1 group-title="russia",????? - ?/? ?????? ???????
-http://live.idnes.cz/slow/jaromer/playlist.m3u8
 #EXTINF:-1 group-title="russia",???????
 http://stream02.vikingsecurity.ee:1935/otsep11/cam9108/playlist.m3u8
