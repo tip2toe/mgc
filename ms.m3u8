@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 group-title="beinSPOR1",beinsports1-a
-https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/vavoo/beinsports8kfeed.m3u8
+https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/atom/bein-sports-1.m3u8
 #EXTINF:-1 group-title="beinSPOR1",beinsports1-b
 https://andro.fatherhasarrived.site/checklist/androstreamlivebiraz1.m3u8
 #EXTINF:-1 group-title="beinSPOR1",beinsports1-c
@@ -86,24 +86,45 @@ https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/T%C4
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/T%C4%B0V%C4%B0BU%20SPOR%204-M.m3u8
 
 
+#EXTINF:-1 tvg-id="TabiiSpor.tr" tvg-name="Tabii Spor" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png" tvg-backup="https://kL9mR2vXw7nQ5pY1sH4tJ3gB6.medya.trt.com.tr/master.m3u8" group-title="???? SPOR KANALLARI",Tabii Spor HD
+https://kL9mR2vXw7nQ5pY1sH4tJ3gB6.medya.trt.com.tr/master.m3u8
 
-#EXTINF:-1 group-title="tabiispor",tabiispor
+#EXTINF:-1 tvg-id="TabiiSpor1.tr" tvg-name="Tabii Spor 1" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png" tvg-backup="https://Pz4qT7nW1mR9sH2vL5xK8jG3y.medya.trt.com.tr/master.m3u8" group-title="???? SPOR KANALLARI",Tabii Spor 1 HD
+https://Pz4qT7nW1mR9sH2vL5xK8jG3y.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="TabiiSpor2.tr" tvg-name="Tabii Spor 2" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png" tvg-backup="https://mR8bV4kL1nQ7sH9tW2xP5zJ6g.medya.trt.com.tr/master.m3u8" group-title="???? SPOR KANALLARI",Tabii Spor 2 HD
+https://mR8bV4kL1nQ7sH9tW2xP5zJ6g.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="TabiiSpor3.tr" tvg-name="Tabii Spor 3" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png" tvg-backup="https://mR4vL7nQ2sH9tW5xP1zK3gJ8b.medya.trt.com.tr/master.m3u8" group-title="???? SPOR KANALLARI",Tabii Spor 3 HD
+https://mR4vL7nQ2sH9tW5xP1zK3gJ8b.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="TabiiSpor4.tr" tvg-name="Tabii Spor 4" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png" tvg-backup="https://sH7tQ2nW5mR1vL9xP4zK3gJ8k.medya.trt.com.tr/master.m3u8" group-title="???? SPOR KANALLARI",Tabii Spor 4 HD
+https://sH7tQ2nW5mR1vL9xP4zK3gJ8k.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="TabiiSpor5.tr" tvg-name="Tabii Spor 5" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png" tvg-backup="https://vL2nQ8sH4tW1mR7xP5zK9gJ3y.medya.trt.com.tr/master.m3u8" group-title="???? SPOR KANALLARI",Tabii Spor 5 HD
+https://vL2nQ8sH4tW1mR7xP5zK9gJ3y.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="TabiiSpor6.tr" tvg-name="Tabii Spor 6" tvg-logo="https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tabiispor.png" tvg-backup="https://nW5mR1vL9xP4zK2sH7tQ3gJ6b.medya.trt.com.tr/master.m3u8" group-title="???? SPOR KANALLARI",Tabii Spor 6 HD
+https://nW5mR1vL9xP4zK2sH7tQ3gJ6b.medya.trt.com.tr/master.m3u8
+
+
+#EXTINF:-1 group-title="Tabii Spor",tabiispor
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/TAB%C4%B0%C4%B0%20SPOR-M.m3u8
-#EXTINF:-1 group-title="tabiispor",tabiispor1
+#EXTINF:-1 group-title="Tabii Spor",tabiispor1
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/TAB%C4%B0%C4%B0%20SPOR%201-M.m3u8
-#EXTINF:-1 group-title="tabiispor",tabiispor2
+#EXTINF:-1 group-title="Tabii Spor",tabiispor2
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/TAB%C4%B0%C4%B0%20SPOR%202-M.m3u8
-#EXTINF:-1 group-title="tabiispor",tabiispor3
+#EXTINF:-1 group-title="Tabii Spor",tabiispor3
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/TAB%C4%B0%C4%B0%20SPOR%203-M.m3u8
-#EXTINF:-1 group-title="tabiispor",tabiispor4
+#EXTINF:-1 group-title="Tabii Spor",tabiispor4
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/TAB%C4%B0%C4%B0%20SPOR%204-M.m3u8
-#EXTINF:-1 group-title="tabiispor",tabiispor5
+#EXTINF:-1 group-title="Tabii Spor",tabiispor5
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/TAB%C4%B0%C4%B0%20SPOR%205-M.m3u8
-#EXTINF:-1 group-title="tabiispor",tabiispor6
+#EXTINF:-1 group-title="Tabii Spor",tabiispor6
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/TAB%C4%B0%C4%B0%20SPOR%206-M.m3u8
-#EXTINF:-1 group-title="tabiispor",tabiispor7
+#EXTINF:-1 group-title="Tabii Spor",tabiispor7
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/TAB%C4%B0%C4%B0%20SPOR%207-M.m3u8
-#EXTINF:-1 group-title="tabiispor",tabiispor8
+#EXTINF:-1 group-title="Tabii Spor",tabiispor8
 https://raw.githubusercontent.com/kadirsener1/livetv/refs/heads/main/mahsun/TAB%C4%B0%C4%B0%20SPOR%208-M.m3u8
 
 #EXTINF:-1 group-title="exxenspor",exxen
