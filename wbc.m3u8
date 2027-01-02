@@ -863,196 +863,291 @@ https://video-auth1.iol.pt/beachcam/bcbambu/playlist.m3u8
 https://video-auth1.iol.pt/beachcam/bcfozdoarelho/playlist.m3u8
 #EXTINF:-1 group-title="worldCam",France - Windsurf Breizh 22 - Goaz-Trez HD
 http://www.windsurfbreizh22.com/webcamHD/webcam-g13/video.php
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 25
-http://ibb-media2.ibb.gov.tr:1935/live/25.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 69
-http://ibb-media2.ibb.gov.tr:1935/live/69.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 134
-http://ibb-media2.ibb.gov.tr:1935/live/134.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 264
-http://ibb-media2.ibb.gov.tr:1935/live/264.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 274
-http://ibb-media2.ibb.gov.tr:1935/live/274.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 344
-http://ibb-media2.ibb.gov.tr:1935/live/344.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 376
-http://ibb-media2.ibb.gov.tr:1935/live/376.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 408
-http://ibb-media2.ibb.gov.tr:1935/live/408.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 415
-http://ibb-media2.ibb.gov.tr:1935/live/415.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 417
-http://ibb-media2.ibb.gov.tr:1935/live/417.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 419
-http://ibb-media2.ibb.gov.tr:1935/live/419.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 420
-http://ibb-media2.ibb.gov.tr:1935/live/420.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 427
-http://ibb-media2.ibb.gov.tr:1935/live/427.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 436
-http://ibb-media2.ibb.gov.tr:1935/live/436.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 438
-http://ibb-media2.ibb.gov.tr:1935/live/438.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 450
-http://ibb-media2.ibb.gov.tr:1935/live/450.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 469
-http://ibb-media2.ibb.gov.tr:1935/live/469.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 470
-http://ibb-media2.ibb.gov.tr:1935/live/470.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 480
-http://ibb-media2.ibb.gov.tr:1935/live/480.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 487
-http://ibb-media2.ibb.gov.tr:1935/live/487.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 491
-http://ibb-media2.ibb.gov.tr:1935/live/491.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 511
-http://ibb-media2.ibb.gov.tr:1935/live/511.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 549
-http://ibb-media2.ibb.gov.tr:1935/live/549.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 552
-http://ibb-media2.ibb.gov.tr:1935/live/552.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 558
-http://ibb-media2.ibb.gov.tr:1935/live/558.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 560
-http://ibb-media2.ibb.gov.tr:1935/live/560.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 561
-http://ibb-media2.ibb.gov.tr:1935/live/561.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 564
-http://ibb-media2.ibb.gov.tr:1935/live/564.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 567
-http://ibb-media2.ibb.gov.tr:1935/live/567.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 578
-http://ibb-media2.ibb.gov.tr:1935/live/578.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 580
-http://ibb-media2.ibb.gov.tr:1935/live/580.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 581
-http://ibb-media2.ibb.gov.tr:1935/live/581.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 582
-http://ibb-media2.ibb.gov.tr:1935/live/582.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 583
-http://ibb-media2.ibb.gov.tr:1935/live/583.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 594
-http://ibb-media2.ibb.gov.tr:1935/live/594.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 598
-http://ibb-media2.ibb.gov.tr:1935/live/598.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 602
-http://ibb-media2.ibb.gov.tr:1935/live/602.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 607
-http://ibb-media2.ibb.gov.tr:1935/live/607.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 610
-http://ibb-media2.ibb.gov.tr:1935/live/610.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 611
-http://ibb-media2.ibb.gov.tr:1935/live/611.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 614
-http://ibb-media2.ibb.gov.tr:1935/live/614.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 632
-http://ibb-media2.ibb.gov.tr:1935/live/632.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 638
-http://ibb-media2.ibb.gov.tr:1935/live/638.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 652
-http://ibb-media2.ibb.gov.tr:1935/live/652.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 659
-http://ibb-media2.ibb.gov.tr:1935/live/659.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 661
-http://ibb-media2.ibb.gov.tr:1935/live/661.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 663
-http://ibb-media2.ibb.gov.tr:1935/live/663.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 665
-http://ibb-media2.ibb.gov.tr:1935/live/665.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 668
-http://ibb-media2.ibb.gov.tr:1935/live/668.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 673
-http://ibb-media2.ibb.gov.tr:1935/live/673.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 675
-http://ibb-media2.ibb.gov.tr:1935/live/675.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 677
-http://ibb-media2.ibb.gov.tr:1935/live/677.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 678
-http://ibb-media2.ibb.gov.tr:1935/live/678.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 680
-http://ibb-media2.ibb.gov.tr:1935/live/680.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 686
-http://ibb-media2.ibb.gov.tr:1935/live/686.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 695
-http://ibb-media2.ibb.gov.tr:1935/live/695.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 698
-http://ibb-media2.ibb.gov.tr:1935/live/698.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 701
-http://ibb-media2.ibb.gov.tr:1935/live/701.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 709
-http://ibb-media2.ibb.gov.tr:1935/live/709.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 713
-http://ibb-media2.ibb.gov.tr:1935/live/713.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 715
-http://ibb-media2.ibb.gov.tr:1935/live/715.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 725
-http://ibb-media2.ibb.gov.tr:1935/live/725.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 752
-http://ibb-media2.ibb.gov.tr:1935/live/752.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 765
-http://ibb-media2.ibb.gov.tr:1935/live/765.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 779
-http://ibb-media2.ibb.gov.tr:1935/live/779.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 782
-http://ibb-media2.ibb.gov.tr:1935/live/782.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 783
-http://ibb-media2.ibb.gov.tr:1935/live/783.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 788
-http://ibb-media2.ibb.gov.tr:1935/live/788.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 795
-http://ibb-media2.ibb.gov.tr:1935/live/795.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 842
-http://ibb-media2.ibb.gov.tr:1935/live/842.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 845
-http://ibb-media2.ibb.gov.tr:1935/live/845.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 848
-http://ibb-media2.ibb.gov.tr:1935/live/848.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 853
-http://ibb-media2.ibb.gov.tr:1935/live/853.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 856
-http://ibb-media2.ibb.gov.tr:1935/live/856.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 857
-http://ibb-media2.ibb.gov.tr:1935/live/857.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 886
-http://ibb-media2.ibb.gov.tr:1935/live/886.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 889
-http://ibb-media2.ibb.gov.tr:1935/live/889.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 890
-http://ibb-media2.ibb.gov.tr:1935/live/890.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 892
-http://ibb-media2.ibb.gov.tr:1935/live/892.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 894
-http://ibb-media2.ibb.gov.tr:1935/live/894.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 895
-http://ibb-media2.ibb.gov.tr:1935/live/895.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 898
-http://ibb-media2.ibb.gov.tr:1935/live/898.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 911
-http://ibb-media2.ibb.gov.tr:1935/live/911.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 912
-http://ibb-media2.ibb.gov.tr:1935/live/912.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 914
-http://ibb-media2.ibb.gov.tr:1935/live/914.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 915
-http://ibb-media2.ibb.gov.tr:1935/live/915.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 929
-http://ibb-media2.ibb.gov.tr:1935/live/929.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 930
-http://ibb-media2.ibb.gov.tr:1935/live/930.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 950
-http://ibb-media2.ibb.gov.tr:1935/live/950.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 951
-http://ibb-media2.ibb.gov.tr:1935/live/951.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 960
-http://ibb-media2.ibb.gov.tr:1935/live/960.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 961
-http://ibb-media2.ibb.gov.tr:1935/live/961.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 962
-http://ibb-media2.ibb.gov.tr:1935/live/962.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 981
-http://ibb-media2.ibb.gov.tr:1935/live/981.stream/playlist.m3u8
-#EXTINF:-1 group-title="istanbul trafik",Istanbul_AKOM - 987
-http://ibb-media2.ibb.gov.tr:1935/live/987.stream/playlist.m3u8
+#EXTM3U
+#EXTINF:-1 group-title="istanbul trafik",AKOM
+http://ibb-media4.ibb.gov.tr:1935/live/2.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",AKSARAY
+http://ibb-media4.ibb.gov.tr:1935/live/3.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",S. YOLU GALERIA
+http://ibb-media4.ibb.gov.tr:1935/live/12.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",AYVANSARAY
+http://ibb-media4.ibb.gov.tr:1935/live/14.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",BAGDAT CD. FENERYOLU
+http://ibb-media4.ibb.gov.tr:1935/live/18.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",BAGDAT CD. SASKINBAKKAL
+http://ibb-media4.ibb.gov.tr:1935/live/20.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",BAG. YOLU BAHÇESEHIR
+http://ibb-media4.ibb.gov.tr:1935/live/21.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",BAG. YOLU ESENYURT
+http://ibb-media4.ibb.gov.tr:1935/live/22.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",BAG. YOLU HARAMIDERE
+http://ibb-media4.ibb.gov.tr:1935/live/23.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",BASIN EKSP. IKITELLI 1
+http://ibb-media4.ibb.gov.tr:1935/live/35.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",BASIN EKSP. KUYUMCUKENT
+http://ibb-media4.ibb.gov.tr:1935/live/36.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",BAYRAMPASA OTOGARI
+http://ibb-media4.ibb.gov.tr:1935/live/39.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",EYÜP FESHANE
+http://ibb-media4.ibb.gov.tr:1935/live/45.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",ÇATALCA
+http://ibb-media4.ibb.gov.tr:1935/live/65.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 BÜYÜKÇEKMECE AYMERKEZ
+http://ibb-media4.ibb.gov.tr:1935/live/76.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 BAYRAMOGLU
+http://ibb-media4.ibb.gov.tr:1935/live/77.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 HADIMKÖY
+http://ibb-media4.ibb.gov.tr:1935/live/78.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 BOSTANCI 1
+http://ibb-media4.ibb.gov.tr:1935/live/85.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 BÜYÜKÇEKMECE
+http://ibb-media4.ibb.gov.tr:1935/live/86.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 ÇOBANÇESME
+http://ibb-media4.ibb.gov.tr:1935/live/94.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 GÖZTEPE
+http://ibb-media4.ibb.gov.tr:1935/live/101.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 GÜLSUYU 1
+http://ibb-media4.ibb.gov.tr:1935/live/103.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 GÜZELCE
+http://ibb-media4.ibb.gov.tr:1935/live/106.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 GÜZELSEHIR
+http://ibb-media4.ibb.gov.tr:1935/live/107.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 GÜZELYALI
+http://ibb-media4.ibb.gov.tr:1935/live/108.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",Halicioglu
+http://ibb-media4.ibb.gov.tr:1935/live/110.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 HARAMIDERE 1
+http://ibb-media4.ibb.gov.tr:1935/live/113.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 HÜRRIYET TEPESI
+http://ibb-media4.ibb.gov.tr:1935/live/115.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 INCIRLI 1
+http://ibb-media4.ibb.gov.tr:1935/live/118.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 SEFAKÖY 1
+http://ibb-media4.ibb.gov.tr:1935/live/121.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 AHL
+http://ibb-media4.ibb.gov.tr:1935/live/122.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 KAMILOBA
+http://ibb-media4.ibb.gov.tr:1935/live/123.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",KOSUYOLU
+http://ibb-media4.ibb.gov.tr:1935/live/130.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",Küçükçekmece
+http://ibb-media4.ibb.gov.tr:1935/live/135.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 KÜÇÜKYALI
+http://ibb-media4.ibb.gov.tr:1935/live/136.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 KÜÇÜKYALI 1
+http://ibb-media4.ibb.gov.tr:1935/live/137.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 MALTEPE 1
+http://ibb-media4.ibb.gov.tr:1935/live/139.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 MECIDIYEKÖY
+http://ibb-media4.ibb.gov.tr:1935/live/140.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 MECIDIYEKÖY (samiyen)
+http://ibb-media4.ibb.gov.tr:1935/live/141.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 MERTER
+http://ibb-media4.ibb.gov.tr:1935/live/143.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 MERTER 2
+http://ibb-media4.ibb.gov.tr:1935/live/144.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 OKMEYDANI
+http://ibb-media4.ibb.gov.tr:1935/live/147.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 PENDIK 1
+http://ibb-media4.ibb.gov.tr:1935/live/150.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 SIRINEVLER 1
+http://ibb-media4.ibb.gov.tr:1935/live/162.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",KAGITHANE
+http://ibb-media4.ibb.gov.tr:1935/live/202.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",BAG. YOLU UGUR MUMCU
+http://ibb-media4.ibb.gov.tr:1935/live/205.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",BAG.YOLU SOGANLIK
+http://ibb-media4.ibb.gov.tr:1935/live/207.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",KAVACIK GÖKSU
+http://ibb-media4.ibb.gov.tr:1935/live/210.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",KOZYATAGI ATATÜRK CD.
+http://ibb-media4.ibb.gov.tr:1935/live/216.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",ORTAKÖY MUALLIM NACI
+http://ibb-media4.ibb.gov.tr:1935/live/240.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",OSMANBEY
+http://ibb-media4.ibb.gov.tr:1935/live/241.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",PERSEMBE PAZARI
+http://ibb-media4.ibb.gov.tr:1935/live/246.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",PIYALEPASA BULVARI 2
+http://ibb-media4.ibb.gov.tr:1935/live/248.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",RAMI
+http://ibb-media4.ibb.gov.tr:1935/live/251.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",S. YOLU EMIRGAN
+http://ibb-media4.ibb.gov.tr:1935/live/264.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",S. YOLU ASIYAN
+http://ibb-media4.ibb.gov.tr:1935/live/268.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",SISLI CAMII 1
+http://ibb-media4.ibb.gov.tr:1935/live/293.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",SISLI CAMII 2
+http://ibb-media4.ibb.gov.tr:1935/live/294.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",TARLABASI TRT
+http://ibb-media4.ibb.gov.tr:1935/live/300.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",TEM ATASEHIR 1
+http://ibb-media4.ibb.gov.tr:1935/live/308.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",TEM ÇAMLICA GISELER 1
+http://ibb-media4.ibb.gov.tr:1935/live/322.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",TEM ÇANTA
+http://ibb-media4.ibb.gov.tr:1935/live/323.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",TEM KEMERBURGAZ AYRIMI
+http://ibb-media4.ibb.gov.tr:1935/live/361.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",TEM K. BAKKALKÖY
+http://ibb-media4.ibb.gov.tr:1935/live/365.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",TEM MEHMETÇIK VAKFI
+http://ibb-media4.ibb.gov.tr:1935/live/375.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",TEM ORHANLI
+http://ibb-media4.ibb.gov.tr:1935/live/378.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",TEM SULTANBEYLI ÇESME
+http://ibb-media4.ibb.gov.tr:1935/live/381.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",TEM ÜMRANIYE
+http://ibb-media4.ibb.gov.tr:1935/live/394.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",UNKAPANI
+http://ibb-media4.ibb.gov.tr:1935/live/399.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",ÜMRANIYE KÜÇÜKSU
+http://ibb-media4.ibb.gov.tr:1935/live/401.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",ÜMRANIYE BOSNA BULVARI
+http://ibb-media4.ibb.gov.tr:1935/live/402.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",BAHÇELIEVLER EMNIYET
+http://ibb-media4.ibb.gov.tr:1935/live/416.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 YENIBOSNA
+http://ibb-media4.ibb.gov.tr:1935/live/423.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",3004 ÜMRANIYE ÇEKMEKÖY YOLU
+http://ibb-media4.ibb.gov.tr:1935/live/433.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",15093 SSK GÖZTEPE
+http://ibb-media4.ibb.gov.tr:1935/live/439.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",15063 YILDIZ BAKKAL
+http://ibb-media4.ibb.gov.tr:1935/live/442.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",25048 ALTUNIZADE CAMII
+http://ibb-media4.ibb.gov.tr:1935/live/448.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",34037 TÜRK-IS BLOKLARI
+http://ibb-media4.ibb.gov.tr:1935/live/449.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",25093 BEYLERBEYI ISKELE
+http://ibb-media4.ibb.gov.tr:1935/live/455.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",15096 GÖZTEPE MERDIVENKÖY-2
+http://ibb-media4.ibb.gov.tr:1935/live/456.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",25077 BOSNA BULVARI
+http://ibb-media4.ibb.gov.tr:1935/live/460.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",25055 ACIBADEM FAIKBEY SK.
+http://ibb-media4.ibb.gov.tr:1935/live/463.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",34027 ATASEHIR
+http://ibb-media4.ibb.gov.tr:1935/live/471.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",20065 MELEK ANIL LISESI
+http://ibb-media4.ibb.gov.tr:1935/live/472.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 BÜYÜKYALI KAV.
+http://ibb-media4.ibb.gov.tr:1935/live/475.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",S. YOLU KÜÇÜKYALI
+http://ibb-media4.ibb.gov.tr:1935/live/477.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",RIVA YOLU A. CANEFE VIY.
+http://ibb-media4.ibb.gov.tr:1935/live/478.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",SILE YOLU SERINDERE
+http://ibb-media4.ibb.gov.tr:1935/live/481.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",YENI RIVAYOLU ELMALI
+http://ibb-media4.ibb.gov.tr:1935/live/486.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",12024 KIZTASI FATIH
+http://ibb-media4.ibb.gov.tr:1935/live/493.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",03033 ATAKÖY 3
+http://ibb-media4.ibb.gov.tr:1935/live/501.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",11042 VEYSEL KARANI CAMII
+http://ibb-media4.ibb.gov.tr:1935/live/512.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",35012 IKITELLI 3 NOLU KAV.
+http://ibb-media4.ibb.gov.tr:1935/live/518.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",11027 ALIBEYKÖY IGDAS
+http://ibb-media4.ibb.gov.tr:1935/live/520.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 TAVSANTEPE 1
+http://ibb-media4.ibb.gov.tr:1935/live/522.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",22016 PANGALTI
+http://ibb-media4.ibb.gov.tr:1935/live/530.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",09033 SISHANE
+http://ibb-media4.ibb.gov.tr:1935/live/536.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",07011 BESIKTAS SEHITLER TEPESI
+http://ibb-media4.ibb.gov.tr:1935/live/539.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",12430 PAZARTEKKE
+http://ibb-media4.ibb.gov.tr:1935/live/553.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",09405 MALIYE
+http://ibb-media4.ibb.gov.tr:1935/live/556.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",TEM MAHMUTBEY
+http://ibb-media4.ibb.gov.tr:1935/live/579.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",ISTOÇ ARKA YOL
+http://ibb-media4.ibb.gov.tr:1935/live/593.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D.BAHÇE TAKSIM INIS 2
+http://ibb-media4.ibb.gov.tr:1935/live/595.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",11032 ALIBEYKÖY YAVUZ SELIM CD.
+http://ibb-media4.ibb.gov.tr:1935/live/604.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 BEYLIKDÜZÜ CUMHURIYET
+http://ibb-media4.ibb.gov.tr:1935/live/613.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 BEYLIKDÜZÜ TÜYAP
+http://ibb-media4.ibb.gov.tr:1935/live/615.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D020 KARAYOLLARI DENETIM ISTASYONU
+http://ibb-media4.ibb.gov.tr:1935/live/636.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",BAG. YOLU KARAYOLLARI
+http://ibb-media4.ibb.gov.tr:1935/live/644.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",VATAN CAD. IGDAS 1
+http://ibb-media4.ibb.gov.tr:1935/live/646.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",TEM K.BAKKALKOY 1
+http://ibb-media4.ibb.gov.tr:1935/live/650.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",KCO POYRAZ
+http://ibb-media4.ibb.gov.tr:1935/live/671.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",KCO RIVA TIR PARKI
+http://ibb-media4.ibb.gov.tr:1935/live/674.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",KCO RIVA TÜNELI GÜNEY
+http://ibb-media4.ibb.gov.tr:1935/live/676.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",11072 GÖKTÜRK GIRIS
+http://ibb-media4.ibb.gov.tr:1935/live/717.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",11026 NECATI MOLDER
+http://ibb-media4.ibb.gov.tr:1935/live/738.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",11039 ALIBEYKÖY AKSEMSETTIN BULVARI
+http://ibb-media4.ibb.gov.tr:1935/live/742.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",S. YOLU YENIKAPI 1
+http://ibb-media4.ibb.gov.tr:1935/live/744.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",15102 INTAS
+http://ibb-media4.ibb.gov.tr:1935/live/760.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",15072 ZEAMET SOKAK
+http://ibb-media4.ibb.gov.tr:1935/live/761.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",KCO YSS AVRUPA
+http://ibb-media4.ibb.gov.tr:1935/live/768.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",09032 SISHANE TEPEBASI
+http://ibb-media4.ibb.gov.tr:1935/live/785.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",Bilinmeyen Kamera (789)
+http://ibb-media4.ibb.gov.tr:1935/live/789.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",TEM KUCUKKOY 1
+http://ibb-media4.ibb.gov.tr:1935/live/792.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",KCO SULTANBEYLI MECIDIYE KAV.
+http://ibb-media4.ibb.gov.tr:1935/live/820.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",KCO ISIKLAR
+http://ibb-media4.ibb.gov.tr:1935/live/830.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",D100 S RAMPASI 2-1
+http://ibb-media4.ibb.gov.tr:1935/live/852.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",Bilinmeyen Kamera (860)
+http://ibb-media4.ibb.gov.tr:1935/live/860.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",TEM ÇAKMAK KÖP. 1
+http://ibb-media4.ibb.gov.tr:1935/live/861.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",TEM ÜMRANIYE 1
+http://ibb-media4.ibb.gov.tr:1935/live/863.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",KCO HÜSEYINLI KÖMÜRLÜK 3
+http://ibb-media4.ibb.gov.tr:1935/live/891.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",21025 BOGAZIÇI KÜLTÜR MERKEZI
+http://ibb-media4.ibb.gov.tr:1935/live/928.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",O-3 BAYRAMPASA ALTINTEPSI
+http://ibb-media4.ibb.gov.tr:1935/live/949.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",YENIDOGAN DÖRTYOL
+http://ibb-media4.ibb.gov.tr:1935/live/965.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",Kagithane Tünel çikis
+http://ibb-media4.ibb.gov.tr:1935/live/967.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",O-3 BAGCILAR YÜZYIL
+http://ibb-media4.ibb.gov.tr:1935/live/973.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",34083 ATASEHIR DEREYOLU CAD.
+http://ibb-media4.ibb.gov.tr:1935/live/974.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",TEM KEMERBURGAZ AYRIMI 1
+http://ibb-media4.ibb.gov.tr:1935/live/988.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",MALTEPE MEKTEP CAD 1
+http://ibb-media4.ibb.gov.tr:1935/live/995.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",H.U TUNELI BEYKOZ GIRISI
+http://ibb-media4.ibb.gov.tr:1935/live/1020.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",polenezköy riva kavsak
+http://ibb-media4.ibb.gov.tr:1935/live/1021.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",Bilinmeyen Kamera (1028)
+http://ibb-media4.ibb.gov.tr:1935/live/1028.stream/chunklist.m3u8
+#EXTINF:-1 group-title="istanbul trafik",V.RECEP YAZICIOGLU SIRINTEPE GIRISI
+http://ibb-media4.ibb.gov.tr:1935/live/1030.stream/chunklist.m3u8
 #EXTINF:-1 group-title="germany",Klagenfurt Neuer Platz
 http://stream1.panocloud.com/KlagenfurtNeuerPlatz/KlagenfurtNeuerPlatz.stream/.m3u8
 #EXTINF:-1 group-title="portugal",Lagoa de Albufeira
